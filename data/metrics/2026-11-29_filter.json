@@ -1,0 +1,13 @@
+{
+  "total_raw": 304,
+  "dup_title": 161,
+  "no_date": 0,
+  "too_old": 119,
+  "gate1_fail": 6,
+  "gate2_fail": 2,
+  "passed": 16,
+  "gate2_samples": [
+    "CommScope Holding Company, Inc. (CM9.F) Seasonal returns chart - Yahoo Finance UK",
+    "Ericsson demos counter-drone and air-defense systems over 5G"
+  ]
+}
