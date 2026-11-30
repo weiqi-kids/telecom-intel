@@ -1,0 +1,212 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T20:41:46.867554Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nokia-2026-11-30-014",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Eurobites: GenAI making its mark on mobile network traffic – Ericsson",
+      "companies": [
+        "nokia",
+        "ericsson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.lightreading.com/ai-machine-learning/eurobites-genai-making-its-mark-on-mobile-network-traffic-ericsson"
+    },
+    {
+      "rank": 2,
+      "event_id": "nokia-2026-11-30-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Nokia Targets 10M IoT Devices With Dutch Network Deal - TradingView",
+      "companies": [
+        "nokia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY0tlaUhBeHhNWU9aaFpkUDhlVWM5aUxFNGZVVzRzOUxpZ1BmUkVubUgxNGc4VUl1SXNhR0V6clZDM0FJaGhhYUoyb181bjBzOTItWkQ0N2p1dTI5OThzVlktZ19iSGktVjJfSFU0ZmdjTG9TeGVackRCdXY3Rk9zM0hiZ1FuUzNqZ2hXZjluY25tN0hINlRrLU4yQURTUjhMVU50dXk3VUFLRFVTVk5hdVV3?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-11-30-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "A Dutch utility network could expand to support up to 10 million devices - Stock Titan",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTWJVa2trQzRpcW1mNEtkOHNTMG1rcUctTGc0OVVXNnVBZlZ3bWV6ZndwMjZ1UnhMRWhHWjdCcHJONzh0R3dyMXVLQUlRektKNWhBYktqMGptUkdyN2FqOGMtUzh2eEJkTVJsWmxBdlNoTTdZVENNRzUzUWZpeHF5NWpIZ1laNFpwOXVnd0RUOHZhNFI0ZmxjM21yb3lsZjd2SWpkVDZGTXgwdk5mYzVEMzRWUG1fX2hCbXc?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "deutsche_telekom-2026-11-30-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Deutsche Telekom AG (DTE) Bought 3.35M Shares in Buyback Program - TradingView",
+      "companies": [
+        "deutsche_telekom"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMy12YU04YWZScEFCbXFtZ0FxM3h2OUdNYVBBdnZDLWxKRGx5UEo4X3hzWmlpXzR0dXNPTV9JeHAwaFcwaXFRNnJWc3NCeUhnbEQ5NEtIbko5eGNVSU8zMzk4NU5JUjdNTUdnN3RJcWVWbFQ3VnNQeVJwRWY1WG56LV9BazdBSFZHUjNIUTdwaGxJQWZvTVZNdEtKOGZGX295UnJWVUVsSUd1bEM4WUgzRjhTUDc2OGY4UEVqTFNEcUxaQQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "deutsche_telekom-2026-11-30-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Deutsche Telekom instals 273,180 fibre lines in October, reaching 14.6 million with 2 Gbps plans - Telecompaper",
+      "companies": [
+        "deutsche_telekom"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOakhJNGhISXQ3clJSbEFURnlaZENYckgtM3BtNEs0emRnZlVWMjd3cm9xby1Lb182TkVOQ25YdU5jc3o4c3dQNk16UUdmVTRxa1VXb2JyX2wzUHYzUlVUbkxmTUpWOWg5RjB4OXc0MjB4d0hFQm5ub2k4dWNGNlJ1djh0RnVRcEtCYjBLcy1pM1NQb3VfQnBKYnNCd0NkektENFkzN3dud1pwYjBTbDdwSGYxM0ZtbFlCdGtOeXdSbzF0X0RXNG54dWY5QXBXZ1dtSmc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 30,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "fiber_buildout": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 32,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 29,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "nokia",
+        "count": 2
+      },
+      {
+        "id": "deutsche_telekom",
+        "count": 2
+      },
+      {
+        "id": "equinix",
+        "count": 2
+      },
+      {
+        "id": "verizon",
+        "count": 2
+      },
+      {
+        "id": "ericsson",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 30
+      },
+      {
+        "id": "fiber_buildout",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 312,
+    "dup_title": 161,
+    "too_old": 100,
+    "gate1_blocked": 7,
+    "gate2_blocked": 4,
+    "passed": 40,
+    "pass_rate": "26.5%",
+    "gate2_block_rate": "2.6%",
+    "gate2_samples": [
+      "Weekly Recap: 800 Gb/s link record and Brodie Gage to leave Ciena - TradingView",
+      "Deutsche Telekom Lobbying Profile, 2006 - OpenSecrets",
+      "Deutsche Telekom’s T.Capital Invests €100 Million In Mistral To Advance Sovereign AI In Germany - Pu",
+      "Ericsson demos counter-drone and air-defense systems over 5G"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 32 則事件，焦點為諾基亞、德國電信、Equinix相關動態：「Eurobites: GenAI making its mark on mobile network traffi...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Eurobites: GenAI making its mark on mobile network traffic – Ericsson（產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Nokia Targets 10M IoT Devices With Dutch Network Deal - TradingView（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

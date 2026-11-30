@@ -1,0 +1,15 @@
+{
+  "total_raw": 312,
+  "dup_title": 161,
+  "no_date": 0,
+  "too_old": 100,
+  "gate1_fail": 7,
+  "gate2_fail": 4,
+  "passed": 40,
+  "gate2_samples": [
+    "Weekly Recap: 800 Gb/s link record and Brodie Gage to leave Ciena - TradingView",
+    "Deutsche Telekom Lobbying Profile, 2006 - OpenSecrets",
+    "Deutsche Telekom’s T.Capital Invests €100 Million In Mistral To Advance Sovereign AI In Germany - Pu",
+    "Ericsson demos counter-drone and air-defense systems over 5G"
+  ]
+}

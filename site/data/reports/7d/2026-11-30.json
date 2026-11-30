@@ -1,0 +1,182 @@
+{
+  "date": "2026-11-30",
+  "date_range": {
+    "start": "2026-11-24",
+    "end": "2026-11-30"
+  },
+  "generated_at": "2026-11-30T20:41:47.009984Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "equinix-2026-11-26-023",
+      "date": "2026-11-26",
+      "title": "How Are Record Bookings Pushing Equinix (NASDAQ:EQIX) to Raise Its Outlook Again? - Kalkine Media",
+      "importance_score": 0.9
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 6,
+      "last_week": 9,
+      "week_over_week_change": "-33%",
+      "sentiment_this_week": 0.08
+    },
+    "industry_general": {
+      "this_week": 113,
+      "last_week": 133,
+      "week_over_week_change": "-15%",
+      "sentiment_this_week": 0.05
+    },
+    "fiber_buildout": {
+      "this_week": 6,
+      "last_week": 7,
+      "week_over_week_change": "-14%",
+      "sentiment_this_week": 0.09
+    },
+    "5g_deployment": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "spectrum_auction": {
+      "this_week": 1,
+      "last_week": 2,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "nokia": {
+      "event_count": 9,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "ceragon": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "ciena": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "deutsche_telekom": {
+      "event_count": 5,
+      "sentiment_avg": 0.1,
+      "rank": 4
+    },
+    "softbank": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    },
+    "american_tower": {
+      "event_count": 14,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "sba_comm": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "ericsson": {
+      "event_count": 5,
+      "sentiment_avg": 0.1,
+      "rank": 6
+    },
+    "tmobile": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "chunghwa": {
+      "event_count": 1,
+      "sentiment_avg": 1.0,
+      "rank": 12
+    },
+    "equinix": {
+      "event_count": 4,
+      "sentiment_avg": 0.12,
+      "rank": 7
+    },
+    "verizon": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "zte": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 13
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 171,
+        "last": 211,
+        "change_pct": -19.0
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-24",
+      "event_count": 51,
+      "sentiment_avg": 0.04
+    },
+    {
+      "date": "2026-11-25",
+      "event_count": 30,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-11-26",
+      "event_count": 26,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-11-27",
+      "event_count": 17,
+      "sentiment_avg": 0.1
+    },
+    {
+      "date": "2026-11-28",
+      "event_count": 6,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-11-29",
+      "event_count": 9,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "event_count": 32,
+      "sentiment_avg": 0.02
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-24 ~ 2026-11-30）共 171 則事件，重點為「How Are Record Bookings Pushing Equinix (NASDAQ...」。Chunghwa Telecom表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "諾基亞",
+        "reason": "本週出現 9 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "Ceragon",
+        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "Ciena",
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
