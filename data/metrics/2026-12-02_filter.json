@@ -1,0 +1,14 @@
+{
+  "total_raw": 277,
+  "dup_title": 145,
+  "no_date": 0,
+  "too_old": 77,
+  "gate1_fail": 8,
+  "gate2_fail": 3,
+  "passed": 44,
+  "gate2_samples": [
+    "Nokia Corporation’s Financial Calendar for 2027 - Nokia",
+    "Deutsche Telekom AG: Release of a capital market information - MarketScreener",
+    "Ericsson demos counter-drone and air-defense systems over 5G"
+  ]
+}

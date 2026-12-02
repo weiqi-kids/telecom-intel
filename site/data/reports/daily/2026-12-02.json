@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:16:17.547228Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-02-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Telcos gross revenue rises 12.7% to ₹1.12 lakh crore; licence fee collection climbs 9% in Sept quarter - ET Telecom",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUFExc1gwNWFvOVFhb1Z1UV9xcGhHRXBtdFdwZGo2Q3NVT29XUjhzakwwejVkVk5qWVRKTk1fdUJlMnlJUkJmYjR1XzNuaWt4elhicjV5UXpYMjBZRy11eEwyMENkWk5rcGctcEVVeVoxTlJ1bVA5aU1rbEZrSzNCdGZhcWtBTXlacm85T3oweFhGdW41VUt5aVdieHVjbi1WbnhYX09iSzY3X04yNUcycmtna0tSQ0xGd2JFY1BjM2pld3M5Q1cweDltNlVtazZ2eG9iNlZjeVBSLWxQWU5UdlV4Mkh5ZmhZWVlVSFVud0FNZHdkVDZB0gH8AUFVX3lxTE93RF9raHBOUC1POWFpSkJVSEoyM2x6VEdZX3R4TERoeTNrT2FCeGtzTHFhSk14VXVxejU1VURPUFVNa01kM0RoYUVWQnUyaGxMWnhIamdFdnJEV2s3Z1RabzZXaVllcjBIbldOVUtOWGpjNkR3QXVNS09Hbzh4ZW16SzR4UnpnazB6YXVLNWtrN2FtRmZfMEFHSkI2MUdJV1I2VG1zajZjbFY5SWcwLVktX2tFNW1tcDE0dHVpR25oa0xYeEYtQ3VkZU11UXNwbFdSTW5SemppTl9hZVpzd2RaTW01NVdiU3JveTZ0dlFyVndwQ1poVVROM0lySg?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-02-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Telecom revenue climbs 12.7 percent as data use, FWA keep growing - Communications Today",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVVo2WHRGWnd1VWFJSzNneElKWkZGbU9ydXE1blJ6YXdIZ05TY2lLaVU1MzVUQ3U5THZBY2RQS2hpNkFFU0JNMHBYdlhRMU1wSkxtOGJzTjl4NllUNFRJTVY1dk53ZlU4TDBaM2FSV2pIcDNjTmhiNWE2OGl5LVItVUdBU2J1MWE2N1ZrM0tDMncwNHhla19aRFNDVENkbUFGVk5fbHZ3?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "industry_general",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 277,
+    "dup_title": 145,
+    "too_old": 77,
+    "gate1_blocked": 8,
+    "gate2_blocked": 3,
+    "passed": 44,
+    "pass_rate": "33.3%",
+    "gate2_block_rate": "2.3%",
+    "gate2_samples": [
+      "Nokia Corporation’s Financial Calendar for 2027 - Nokia",
+      "Deutsche Telekom AG: Release of a capital market information - MarketScreener",
+      "Ericsson demos counter-drone and air-defense systems over 5G"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為法說會、產業通用相關動態：「Telcos gross revenue rises 12.7% to ₹1.12 lakh crore; lic...」。主要關注主題為法說會、產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Telcos gross revenue rises 12.7% to ₹1.12 lakh crore; licence fee collection ...（法說會、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Telecom revenue climbs 12.7 percent as data use, FWA keep growing - Communica...（法說會、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
