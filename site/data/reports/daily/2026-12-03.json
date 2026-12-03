@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:40:19.395269Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "deutsche_telekom-2026-12-03-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Staying aligned in wind and heat: New multiband antenna adjusts automatically - Deutsche Telekom",
+      "companies": [
+        "deutsche_telekom"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZUotbV9JcXM4bTd2ZjV6X0RndDBsNzBjNTctMXBMeGI1akFqRzI2MEx2VTB2aWF4RHI5SmRBWDF4VU9KMkZZdFo4UUZXc19Sb2J1V2I1bXhWRFJTYW5hTWt6WVhhYTdIYWIyQ1FCdzI4djIwWnNNQl8tcGNzb1dlYTRQOWtXdklPdi03M3hWSFZaTXpfNDNHVmNqbGtYVU1yWGdHdTRCaGJMVFBrWUV3U3RXSnAzNjdJRWRrdlZTZ0xOQW9vQ0g0MGFQRGdnR3Z6TDZHcl9obUFGV2lqRDZIZTRvLWpSbm9Y?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-03-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Greenwatch: Telcos plan for more extreme weather as climate talks stall",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.lightreading.com/sustainability/greenwatch-telcos-plan-for-more-extreme-weather-as-climate-action-stalls"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-03-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "6G kitchen menaced by RAT infestation",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.lightreading.com/6g/6g-kitchen-menaced-by-rat-infestation"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-03-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Viettel, FPT Telecom roll out Starlink Internet services in Vietnam",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "fiber_buildout",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.lightreading.com/satellite/viettel-fpt-telecom-roll-out-starlink-internet-services-in-vietnam"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-03-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Telcos must ensure 5G network slicing does not affect regular users: TRAI's AK Lahoti - ET Telecom",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObGthcVJaREo4dFJaMlB0WWJwX1Z5dXBBZ2pxdEtac0ZHTndBM004Y1N1Ti1yLUFPRFFBb1FxUWxYNnlzbzNvbk9lZUl4R3JXZHFpZzVXcThJMzBic3hBMHc5Mm0yZ2g1Qzh4c042cGVaMUhDcGdJNzFsRGRQeklHdGVUNklMdGF2N3M2REQwclQ5SlZuMnZrdXhnWnAzNVFvekNxN3ozaThQNHlzaXl5bVVmemVvWVNHVkdjMGk3aUtwRkZIVldLNE11UkxhZV9VYTY3eENqWmVlTE1xdHoxOF9qMTbSAeoBQVVfeXFMUHNzVFd2WUNCQi1Ha0dTVWhJaU0xMkFBZERqMm9xYk93SEI4UUxqQ19TakFjWTBMRGRSNEk4blRlZjFoM2lMQ09fd25jc21vU0NYY09NRDRoZlNVUkE5XzdDM0xiM2NlTTBpLXFFTlBBZ1VYRm52U1dEc3FzUXdBYlk4dy1nYWtSMEJZQU85RjRwMjB6MEY3YjV0TjltZnIwQWlxTFYxLXpPZUI4X0tRTDJ5SjlodGZOMGQzN3o3dUQ4Ti1BelpqQTE3N2hleW82eU1wZlRFMnlDakozVXl3a0hWY1o3Q0pycml3?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "fiber_buildout": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 7,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 7,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "deutsche_telekom",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 7
+      },
+      {
+        "id": "fiber_buildout",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 277,
+    "dup_title": 133,
+    "too_old": 103,
+    "gate1_blocked": 7,
+    "gate2_blocked": 2,
+    "passed": 32,
+    "pass_rate": "22.2%",
+    "gate2_block_rate": "1.4%",
+    "gate2_samples": [
+      "Diversity Takes the Field: Sports Year 2026 - Deutsche Telekom",
+      "Equinix scales Bloom Energy fuel cells beyond 100 MW - ET Datacenters"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 7 則事件，焦點為德國電信相關動態：「Staying aligned in wind and heat: New multiband antenna a...」。主要關注主題為產業通用、光纖建設，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Staying aligned in wind and heat: New multiband antenna adjusts automatically...（產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Greenwatch: Telcos plan for more extreme weather as climate talks stall（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
