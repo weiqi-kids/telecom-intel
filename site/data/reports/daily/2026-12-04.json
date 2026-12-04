@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T16:34:40.541561Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "ericsson-2026-12-04-028",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Telecom news: Ericsson, Leonardo, TSMC, Broadband Equipment Revenue - TelecomLead",
+      "companies": [
+        "ericsson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "fiber_buildout",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0FkZkF6a2wxSnZpTTNUTWt1cUJaSnQ3Z3hZck90aS1hSi1hY04xaXlhLTR1QkJ5RUtsZWNFbkVTT1lTSHBFRlRJc1llZnNtQkRab3FpeDNjLUJ2NFhhNEVoX0pWR09DTTJfc3h5cWRMU3lDVFc2SHRGbllwd1p5OXowY0h5VG9HWUpacnRYbDBZbTRzQzByMjhEb0dBYm540gGoAUFVX3lxTE5IZFI5bUh1V0xwTUdUNUxHOGlRbHVqTGpCcE5GQTllNVRFM2UybWtGdS1GV1lpRnlkNkZHRTF3MGNXUE1xS0FQMFlJS1RJVGF6WXdZNDV2ZzJLcEN4QUFZSE04Y0lVVnd6WGxMa3hsQW5rSk8zdVNQdXVNc0ZUN3JlYTlKZGRUTVcyOUhiNGpsSmpUdldYTjJ6NWFKdFBMR0xtSVc1MldVWA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "ciena-2026-12-04-001",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Ciena declines 9% amid technology-sector retreat (CIEN:NYSE) - Seeking Alpha",
+      "companies": [
+        "ciena"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaXN0dWNzb3c4a3JQV3NyUzh0RUdkRVJVeTk5b3V5MXZPU0VneFEwTVE0dF8wQnlUZ2dMb256SEVnS3hvcmxkZHVpTlBnYVd4NEFCYzdXUDN3TEpMVEJjNEJ2SzlyMEJQXzRqMDhxMGtaNHVZMmtMZU9RRmQ5T1ZFMlV5UVJGOVFTZ0N3b3hn?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-04-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "AAOI vs CIEN stock comparison - side by side - Quantisnow",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WTkNGTXN5OUVIbTFnT1V2ZVZBV2ZuQ2JWUks2RXVLZ3JoQ1RpeGZHZlBjWDhpeWR5ZlpPX2g0Szd6cklFNWQ3Zm1YSGoxUk0wbHpKUEUyRzhDUHM?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "softbank-2026-12-04-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry - Bloomberg.com",
+      "companies": [
+        "softbank"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeml4NDJ3RE1PX0tTcExOcW5Ia2g4TXphNFpIMjhmelByY1E1Zm9IcEV0UEJzR3IxekVuOVBvVk5Uc05aMjE2aXVmZktZd1dfZ0I5UlA3YlBBNzFGNnVCRzZYMkp6VENnLXQwZjg2QjUzQjdwWUNVbzAzRkNob1dpWmM5REMtZzlxenpkaDFkRTRpQzZoMlB1TW11NHNGeEllTHVjLUJXamtXT09McjVDbDV1Zw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "american_tower-2026-12-04-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "American Tower Corporation Announces Board Leadership Transition and Declares Quarterly Distribution - Nasdaq",
+      "companies": [
+        "american_tower"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb01ES1E2Rzg3enlEZFpUcHZJeDdvT2lLZ1ZGemgxQU44ODJzakluSmJqQ0c3blVzYVltNHF4VEZOYVdjVWJtQzNuRzBEZ29SZ2EtUHVsTkdPaVpNZWRQYWdxazh0UEJKRXQ4YU5KckZPb256QU5rSXc5bzRPLXFpakxqdEpkeGJ0Y3E4TkVITWljVDFOUjBIV0t2OTNRQnRJbjdjdUg1eHBQVDkxQkVNRncxMlB6UlBKS0lB?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 28,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "spectrum_auction": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "fiber_buildout": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 29,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 27,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "american_tower",
+        "count": 17
+      },
+      {
+        "id": "ericsson",
+        "count": 3
+      },
+      {
+        "id": "ciena",
+        "count": 1
+      },
+      {
+        "id": "softbank",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 28
+      },
+      {
+        "id": "fiber_buildout",
+        "count": 3
+      },
+      {
+        "id": "spectrum_auction",
+        "count": 1
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 296,
+    "dup_title": 141,
+    "too_old": 89,
+    "gate1_blocked": 6,
+    "gate2_blocked": 3,
+    "passed": 57,
+    "pass_rate": "36.8%",
+    "gate2_block_rate": "1.9%",
+    "gate2_samples": [
+      "Diversity Takes the Field: Sports Year 2026 - Deutsche Telekom",
+      "SBA Communications Corporation (0KYZ.IL) Seasonal returns chart - Yahoo Finance UK",
+      "Equinix scales Bloom Energy fuel cells beyond 100 MW - ET Datacenters"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 29 則事件，焦點為AMT、愛立信、Ciena相關動態：「Telecom news: Ericsson, Leonardo, TSMC, Broadband Equipme...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Telecom news: Ericsson, Leonardo, TSMC, Broadband Equipment Revenue - Telecom...（光纖建設、法說會、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Ciena declines 9% amid technology-sector retreat (CIEN:NYSE) - Seeking Alpha",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

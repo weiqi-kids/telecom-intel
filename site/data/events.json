@@ -1,5 +1,574 @@
 [
   {
+    "id": "ciena-2026-12-04-001",
+    "date": "2026-12-04",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Ciena declines 9% amid technology-sector retreat (CIEN:NYSE) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPaXN0dWNzb3c4a3JQV3NyUzh0RUdkRVJVeTk5b3V5MXZPU0VneFEwTVE0dF8wQnlUZ2dMb256SEVnS3hvcmxkZHVpTlBnYVd4NEFCYzdXUDN3TEpMVEJjNEJ2SzlyMEJQXzRqMDhxMG",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaXN0dWNzb3c4a3JQV3NyUzh0RUdkRVJVeTk5b3V5MXZPU0VneFEwTVE0dF8wQnlUZ2dMb256SEVnS3hvcmxkZHVpTlBnYVd4NEFCYzdXUDN3TEpMVEJjNEJ2SzlyMEJQXzRqMDhxMGtaNHVZMmtMZU9RRmQ5T1ZFMlV5UVJGOVFTZ0N3b3hn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-002",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AAOI vs CIEN stock comparison - side by side - Quantisnow",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WTkNGTXN5OUVIbTFnT1V2ZVZBV2ZuQ2JWUks2RXVLZ3JoQ1RpeGZHZlBjWDhpeWR5ZlpPX2g0Szd6cklFNWQ3Zm1YSGoxUk0wbHpKUEUyRzhDUHM?oc=5\" target=\"_blank\">AAOI",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WTkNGTXN5OUVIbTFnT1V2ZVZBV2ZuQ2JWUks2RXVLZ3JoQ1RpeGZHZlBjWDhpeWR5ZlpPX2g0Szd6cklFNWQ3Zm1YSGoxUk0wbHpKUEUyRzhDUHM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "softbank-2026-12-04-003",
+    "date": "2026-12-04",
+    "companies": [
+      "softbank"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry - Bloomberg.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPeml4NDJ3RE1PX0tTcExOcW5Ia2g4TXphNFpIMjhmelByY1E1Zm9IcEV0UEJzR3IxekVuOVBvVk5Uc05aMjE2aXVmZktZd1dfZ0I5UlA3YlBBNzFGNnVCRzZYMkp6VENnLXQwZjg2Qj",
+    "sources": [
+      {
+        "name": "softbank",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeml4NDJ3RE1PX0tTcExOcW5Ia2g4TXphNFpIMjhmelByY1E1Zm9IcEV0UEJzR3IxekVuOVBvVk5Uc05aMjE2aXVmZktZd1dfZ0I5UlA3YlBBNzFGNnVCRzZYMkp6VENnLXQwZjg2QjUzQjdwWUNVbzAzRkNob1dpWmM5REMtZzlxenpkaDFkRTRpQzZoMlB1TW11NHNGeEllTHVjLUJXamtXT09McjVDbDV1Zw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-004",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower Corporation Announces Board Leadership Transition and Declares Quarterly Distribution - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb01ES1E2Rzg3enlEZFpUcHZJeDdvT2lLZ1ZGemgxQU44ODJzakluSmJqQ0c3blVzYVltNHF4VEZOYVdjVWJtQzNuRzBEZ29SZ2EtUHVsTkdPaVpNZWRQYWdxazh0UEJKRXQ4YU5Kck",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb01ES1E2Rzg3enlEZFpUcHZJeDdvT2lLZ1ZGemgxQU44ODJzakluSmJqQ0c3blVzYVltNHF4VEZOYVdjVWJtQzNuRzBEZ29SZ2EtUHVsTkdPaVpNZWRQYWdxazh0UEJKRXQ4YU5KckZPb256QU5rSXc5bzRPLXFpakxqdEpkeGJ0Y3E4TkVITWljVDFOUjBIV0t2OTNRQnRJbjdjdUg1eHBQVDkxQkVNRncxMlB6UlBKS0lB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-005",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Is American Tower Stock Underperforming the S&P 500? - Barchart.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxONVpHOVJLS0RJQ1hNMnFzNkZzekFaa29EVHloeW53M04ySGFfYXNfZ05mb294eXJjbTQ5NGlyMXBrbXFlNDR1T1NjUnJpemZrTlN5TFFPck5LSTRodnVvVHVwbmFGQmZna0R1TmhhTW",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONVpHOVJLS0RJQ1hNMnFzNkZzekFaa29EVHloeW53M04ySGFfYXNfZ05mb294eXJjbTQ5NGlyMXBrbXFlNDR1T1NjUnJpemZrTlN5TFFPck5LSTRodnVvVHVwbmFGQmZna0R1TmhhTWJxUnZrNWZPNUZrU3FsVHcwby1jWHN6MTBDYWJjVW9hdWlQdDYtQ19raWk0QQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-006",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "spectrum_auction",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kenneth Frank appointed chair of American Tower - Light Reading",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOUEZ1MDBYdDBGTWdSS0JUdEhaRjlKT2p3UnFJNl9yc21QcEVyYldhUEdBUEVHc3NvUnNCcXEwaDFWenA0T1dDTlZHUjVmYUtQMG1rZWptMHBTSGhtUzdvT0hhSWI3UjMwNzl3YlVWU3",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUEZ1MDBYdDBGTWdSS0JUdEhaRjlKT2p3UnFJNl9yc21QcEVyYldhUEdBUEVHc3NvUnNCcXEwaDFWenA0T1dDTlZHUjVmYUtQMG1rZWptMHBTSGhtUzdvT0hhSWI3UjMwNzl3YlVWU3RmVXg3LWlaQTdYSFJhX1VvVmIwc3pWUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-007",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower Appoints Kenneth R. Frank as Board Chair - citybiz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlNtbzBmci1MMUVERExZT1RDblI5M2IxM09tQWdpZkw1UzZpX3JrNkNoYkJWekZNX2drdEJielFORTRnTUVTRDE2d1N0Z0tmUk1PdFFmSDlLWGU0ZjhJTU85QlVTUjlmMVF4MzQzdl",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlNtbzBmci1MMUVERExZT1RDblI5M2IxM09tQWdpZkw1UzZpX3JrNkNoYkJWekZNX2drdEJielFORTRnTUVTRDE2d1N0Z0tmUk1PdFFmSDlLWGU0ZjhJTU85QlVTUjlmMVF4MzQzdlgxYURuQ3M1VEJnYmx3SW4yWGFBeS1OTzlrODY2NEk0QnVZRFM4REZtZQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-008",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower Names Kenneth R. Frank Chair, Sets $1.79 Quarterly Payout - Briefs Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOcTB2cTIzV3hyeExrWnpTWWlXcmgtbjlOUEpvZENtLTBhZFlrLXljWEhMMWlkZVVtVURSclZkbUtJbC1aRkFKamNYdVkyTzFmajZTUmZ4RVRyLThHcDFUVWg5QnZwNEs0d0NaWGpxTD",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcTB2cTIzV3hyeExrWnpTWWlXcmgtbjlOUEpvZENtLTBhZFlrLXljWEhMMWlkZVVtVURSclZkbUtJbC1aRkFKamNYdVkyTzFmajZTUmZ4RVRyLThHcDFUVWg5QnZwNEs0d0NaWGpxTDhTMG9rSXZWNnUzYVU3UG84T0VybWJjeG12dFhQME9acjh0Zw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-009",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower names new board chair, declares $1.79 dividend - Investing.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOWjByQjBJU0RaUkpFaENraTByd3hZc0JIYzlNUmZlNk5ZS2R1c3Fibm5ZRDhyS3hfMDB0NEM5bWFrNGNRZDViWVBPZjdyOGpwYnI0TzhiRXg1RkdzMWxiTEctRndCMWVpM1Q3MnRSbW",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWjByQjBJU0RaUkpFaENraTByd3hZc0JIYzlNUmZlNk5ZS2R1c3Fibm5ZRDhyS3hfMDB0NEM5bWFrNGNRZDViWVBPZjdyOGpwYnI0TzhiRXg1RkdzMWxiTEctRndCMWVpM1Q3MnRSbWw4SnFvOHcwV3hzZVFFS1BKU3Y0bmVPQUllWFpmUzhmTmw3X1lKdlpNbXl4RUo5blhDbW1OQU1QMDk3MDhyV2hiY3RFMHRGQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-010",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower Corporation Announces Board Changes - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPblZZU0RIOVRMbFFzLU5RQ1dYbVkxYnhzS1VKS1hqc1dJWjVVY0ZXeXh6Rkt6U2IyRmdfVU5yRzlQaGtlME1PTU5NdldTTUlsZy1wNnY5SS0tYmJvNmV2SEUxUU5WM21kaVdhZDEwUm",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPblZZU0RIOVRMbFFzLU5RQ1dYbVkxYnhzS1VKS1hqc1dJWjVVY0ZXeXh6Rkt6U2IyRmdfVU5yRzlQaGtlME1PTU5NdldTTUlsZy1wNnY5SS0tYmJvNmV2SEUxUU5WM21kaVdhZDEwUmFnYVV1UkxYLW9OWEtTSXJ5STJQLXBUeHN6eF9RVlJrRFRGMU5vZjRCWjgtVU8tN2pKYkJXbi1R?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-011",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower chair Reeve to step down at AGM, Frank named new chair - Telecompaper",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNa2c2UUd5emtxWm91dXlDMkVrN0JBMzA2ZFNTTXc5N0tTX0wzTUVjQzZiZXFEcnJWeVlZTHNfV2VMU0U1TUVmOFk4ZHVRX21CcWFDbE9mZDV0Y0NMLTZmOVZOV0VGRTZRdnJSV243N1",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa2c2UUd5emtxWm91dXlDMkVrN0JBMzA2ZFNTTXc5N0tTX0wzTUVjQzZiZXFEcnJWeVlZTHNfV2VMU0U1TUVmOFk4ZHVRX21CcWFDbE9mZDV0Y0NMLTZmOVZOV0VGRTZRdnJSV243N1hzR0JSenNVNXJhMEowZEIxMzVYcm53WUZZWUpWV0Q1RTR5WkJmbi1zMndpRHNhU1NxM3hDMWpUZHJ1UWMwQWpzbQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-012",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower Corporation Announces Board Leadership Transition and Declares Quarterly Distribution - Business Wire",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdTcwZGhHQXd1bkhvX21QTXdUNkpPWllUWWdGamhMZnhzek9KQjJvdm5VTlhLQjUxRDc5Q2I1SnlqZ3JoSWpLeTdrczBfUUxSU2lwcFRyaEhCWmo5Wm9NTEhzZjdweTFKMVJqMktFTX",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdTcwZGhHQXd1bkhvX21QTXdUNkpPWllUWWdGamhMZnhzek9KQjJvdm5VTlhLQjUxRDc5Q2I1SnlqZ3JoSWpLeTdrczBfUUxSU2lwcFRyaEhCWmo5Wm9NTEhzZjdweTFKMVJqMktFTXhISWZZMGRwQUQ3OHhDVm01YkNoajNTblhGak8xTnZEd2xrM0tITUxrSy1GREQ3VXlrQ3gtV0dNTWE5cTFXbjBrOWlvTy1oLWFjNXpZSWRmSVpsVWp6NUx4ZjdkOFRXaXY4RzExaTJIaTZLWkNrWms2MXFXOFU5ZklodkxuMTBn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-013",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower names new board chair, declares $1.79 quarterly dividend - StreetInsider",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQRmsySlN5eHAtcEdVSlhUM2h5eXlBdG9rNG56bzgya2hfTlpoSHUya183WGlycUI5d1FaRUNzajdWekhralZyMlVDR0xrazhMQS1BMGRoc1JKeXpPdFA2YzdiM3dxNVMwODEzZGY3U3",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRmsySlN5eHAtcEdVSlhUM2h5eXlBdG9rNG56bzgya2hfTlpoSHUya183WGlycUI5d1FaRUNzajdWekhralZyMlVDR0xrazhMQS1BMGRoc1JKeXpPdFA2YzdiM3dxNVMwODEzZGY3U3piNjZIcTVmaElaMmQ1OGpjelpPZkh2a0FtYlRWY0NfaGFJaXY0SUcxNExkTS1semtYOV9RNVVUS0tKanN0MDZTT0tZV3BITEhIaE1nZ2NxX01qcnMzYWY2Ul9pZ2FYQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-014",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AMT: American Tower Corporation (REIT) filed SEC Form 8-K... - Quantisnow",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ1l1OUVUZ19TdjFGazVsMjE2ODc2UkVJdWViVkR0WlYwLTBwUThjcjV4c005emdnRjVPMVJGNkFyTzBZdmg3MjVUOHM5OEVDbU5ia2twdWhTdWx3R3p4X3RBZDRJM3VGYXZGTFNHdj",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ1l1OUVUZ19TdjFGazVsMjE2ODc2UkVJdWViVkR0WlYwLTBwUThjcjV4c005emdnRjVPMVJGNkFyTzBZdmg3MjVUOHM5OEVDbU5ia2twdWhTdWx3R3p4X3RBZDRJM3VGYXZGTFNHdjl1bmYwU0p6dTVRY0xySzB4MWtKZzJiRlBTbmlId3hUWU5oTjFfNGxkc1J6cGVQVUlqQ1dodHdRdGZDZ0pTQkRzUg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-015",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower Names New Chair, Sets $1.79 Dividend - Briefs Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPdG5fNmVCdENtRzJmSTdXTV8tY18xVklZTW1rLWRGYlZHQ19ySWpJdm1vYmpmY3g5Rlc5c1N5V3pOZGNJUlBtZUdLWFJ4Z0VlYVNxNGZyU3pSNWNtZ3pxSkJGVDl3VDYwR1NPaGs3cm",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdG5fNmVCdENtRzJmSTdXTV8tY18xVklZTW1rLWRGYlZHQ19ySWpJdm1vYmpmY3g5Rlc5c1N5V3pOZGNJUlBtZUdLWFJ4Z0VlYVNxNGZyU3pSNWNtZ3pxSkJGVDl3VDYwR1NPaGs3cmxvaDVqaEpubEp1M3V6ZFhJRXlkSVNtU0NVd0dkOHYtUWtwZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-016",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "A $400,000 Portfolio in Simon Property, Dominion and American Tower Pays $15,681 a Year in Dividends. Here’s What Happens if One Cuts - TIKR.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc3VhNDNwSkhONlEtN0J4VFBPOU9SWlNhVnU3QjdnUkFZQVlYTnBQMS1PYnp1SkVBQktMS1NmdkQtUjQ2anpES1lTRU1DUmNyY21NdHpxc21ibkl1bl9lUS1JQkFVYW93MHZBT2hfLT",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc3VhNDNwSkhONlEtN0J4VFBPOU9SWlNhVnU3QjdnUkFZQVlYTnBQMS1PYnp1SkVBQktMS1NmdkQtUjQ2anpES1lTRU1DUmNyY21NdHpxc21ibkl1bl9lUS1JQkFVYW93MHZBT2hfLTBUUmJiOUVDMDFPSE9BNDkzX09aNUJaVnl6anVqQkY0dzdINzJOOGJKMnRSbnhYU1lhSEl4TzFMQUFhaUlXQ0NDMXpUZzN5ck85VVVqbUxyYkxoR091UFlhQzdMV0d2VGh3WWRscUtITE5PLUZpYUt4eXhXQnRmVXM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-017",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower Corporation Declares Quarterly Cash Distribution, Payable on February 1, 2027 - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxONTU0LUhQamdSWmx0bDJjaVFpbXcyS2c0STVMbjZYUW1HTk5YM05qaWs5cnFUYU0zdXdvMDZYakpfTnNnNWpwMU5xQUJQRUsxejFWMUY5V25aVTVUdW1nOVVuX0NscWFoOFRpX19hSn",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONTU0LUhQamdSWmx0bDJjaVFpbXcyS2c0STVMbjZYUW1HTk5YM05qaWs5cnFUYU0zdXdvMDZYakpfTnNnNWpwMU5xQUJQRUsxejFWMUY5V25aVTVUdW1nOVVuX0NscWFoOFRpX19hSnJuanFYd0stelJvVUxMb2VlbWZDdEhnaGF5WXlTQnplWUZ6RExhV0Q4aDFvakxObW1tUVNqVVpaQTJSbjJiTEFhM2cwZzhlMWk3cDhtRUR5Q094ZklzeXVISGlZT0t0cVFhZy1jNkdxSGFTN2c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-018",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower names new board chair, declares $1.79 dividend By Investing.com - Investing.com Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdElpNzFrbkhyMG9vNURWSnpISXJPQlFGV1RmR0ltSDMzZ1lvY3JpelpfSjRQT0NNWG1pN1M2VWxnZURxc1lqT1BrdWM5OFVleHpvdUM3TWp4eHVVcmtoU0s3TFRPaVREcEF4N21vX0",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdElpNzFrbkhyMG9vNURWSnpISXJPQlFGV1RmR0ltSDMzZ1lvY3JpelpfSjRQT0NNWG1pN1M2VWxnZURxc1lqT1BrdWM5OFVleHpvdUM3TWp4eHVVcmtoU0s3TFRPaVREcEF4N21vX0EzellYVGVNV3dDQ3VlbGM5UkJhTjBIcmNZS3JKVGJXSXpySzlWd2pGWDN6OThqdk16bUc1VWNQa1cxVVhjdk14WmFzQ09uY2ZMMHpz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-019",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Form 8K American Tower Corp For: 4 December By Investing.com - Investing.com UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOLXVneHJPeGxza21PVEs2ZjdtRVRWc3VjZm1fM2FKZUdoTFlFaG12WDlLN2xtcTdjdGNIQnMwaFR1Ty1vSm5HbEJFanFkcVlnVGFhdnZOQVNBcVMxT3pxY2xYQnJUS2Jqekt1SDktMj",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLXVneHJPeGxza21PVEs2ZjdtRVRWc3VjZm1fM2FKZUdoTFlFaG12WDlLN2xtcTdjdGNIQnMwaFR1Ty1vSm5HbEJFanFkcVlnVGFhdnZOQVNBcVMxT3pxY2xYQnJUS2Jqekt1SDktMjVPbVZMeWRSNlgyLWI5SHRuNXBRYk1XMUdNbVB5dXdUNzlORHhmajBnVGtzM1ZiZm5HVWltUy1B?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-020",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kenneth Frank appointed chair of American Tower",
+    "summary": "Kenneth Frank has been tapped as board chairman for American Tower, replacing Pamela Reeve, who won't stand for reelection. Frank joined the company board in 2021. #pressrelease",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/5g/kenneth-frank-appointed-chair-of-american-tower",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-021",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "fiber_buildout",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cable One preps for bankruptcy as Mega Broadband fight drags on – report",
+    "summary": "Cable One has reportedly reached out to law firms as its Mega Broadband deal remains tied up in a court battle with lender CoBank, which argues Cable One is already insolvent.",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/finance/cable-one-preps-for-bankruptcy-as-mega-broadband-fight-drags-on-report",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-022",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "fiber_buildout",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "The Buildout: Frontier Internet signs BEAD award in Indiana",
+    "summary": "This week in broadband builds: More ISPs sign BEAD agreements in Indiana and New Mexico; Comcast expands in Connecticut, California and New Hampshire; Spectrum marks milestone in Lake County, Florida ",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/broadband/the-buildout-frontier-internet-signs-bead-award-in-indiana",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ericsson-2026-12-04-023",
+    "date": "2026-12-04",
+    "companies": [
+      "ericsson"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Eurobites: Ericsson and Orange go AI-native on 5G RAN in Spain",
+    "summary": "Also in today's EMEA regional roundup: Eutelsat sends up 32 more LEO satellites; Arelion invests in European infrastructure; BBC wants to milk the streamers.",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/5g/eurobites-ericsson-and-orange-go-ai-native-on-5g-ran-in-spain",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-024",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Smart City Networks: Harnessing Fiber and 5G - Telecompaper",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNNENDMWpOQXZOd1pSY2FPNnlPOGUxTVpUZTBUOWJ4T1lYRFBZUXhXT2piOUNjM3BwLWtwYTRCaHpOM3BvZXhfemJwdm1tVEdzQy1BdkIzSmo2b2c3b0Z5VU5lTUttOThUb3NMX09fcH",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNENDMWpOQXZOd1pSY2FPNnlPOGUxTVpUZTBUOWJ4T1lYRFBZUXhXT2piOUNjM3BwLWtwYTRCaHpOM3BvZXhfemJwdm1tVEdzQy1BdkIzSmo2b2c3b0Z5VU5lTUttOThUb3NMX09fcHFyZTYtUDFrdHluQmp5N2RQMTl2ZmFqcDB1VGd4RjU5cU5LeDdjeUNBY0xPMTItQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-025",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "5G Networks Go Live, but Services Remain Experimental and Business Models Elusive - IT조선",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9MS3lXd0NzYlNCZk9qTDd1NEZhOElaY2dUQlFqUkx2NXk5eFIwdjFsUTg2ZkRQalFhcUR2S3g5aE5NN0R5aktsUmN4ajh2dXAxTGVCeGNvTEdnUkFJeTJ0T0xKRzV6cnRzVlFsLWhRMk",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MS3lXd0NzYlNCZk9qTDd1NEZhOElaY2dUQlFqUkx2NXk5eFIwdjFsUTg2ZkRQalFhcUR2S3g5aE5NN0R5aktsUmN4ajh2dXAxTGVCeGNvTEdnUkFJeTJ0T0xKRzV6cnRzVlFsLWhRMkHSAXRBVV95cUxOZHFvOElsOFNJeW5ZTUh5NGhQYzBjOFhtMXd2QWl4c1l2X05QMVFzX3ZRTXo4SjRoTWN0VTVFb1cxOGxjb2JrX0J1R0c1RTJVck9rUDJ0eldBUjYxZGJaR3AtS1JKelY4dm5tTzFvZFN1Vzh5MQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-026",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Iez! telecom hits 1 Gbps in first 5G SA trial - Telecompaper",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPZzQyN2RoMGtJck40MmVMUDd6RXNsS3c1SGNzUzBMa3lrdTQteEV0UGtaSjVha1FfbmV6cXhWU2QzanF4Y0VTWHZoUU5uRzd5WnVXMjJUT2pVQjZKQ1Y4RU9URkkyVnFDQmFwSUtESD",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZzQyN2RoMGtJck40MmVMUDd6RXNsS3c1SGNzUzBMa3lrdTQteEV0UGtaSjVha1FfbmV6cXhWU2QzanF4Y0VTWHZoUU5uRzd5WnVXMjJUT2pVQjZKQ1Y4RU9URkkyVnFDQmFwSUtESDloN0xjTjFkaE4zOE1HYzNxZk1pOHBJZXYwNVd4YVRYbUc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ericsson-2026-12-04-027",
+    "date": "2026-12-04",
+    "companies": [
+      "ericsson"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Bouygues Telecom boosts 5G performance with Ericsson AI radio scheduler - Telecompaper",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOdGljVkhLNDNLQUZKbjFSTmcycXM5a054S2E5R2gxamkwRXlTaU9oeUFIOWVQWW9IQTBPTXlPTkpyQlVjbkFVU1BSc25zOHdieFRYd2dzOU9ZeG9xZF9ZY3dqQ2hnTzZUaHlxYVNONX",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdGljVkhLNDNLQUZKbjFSTmcycXM5a054S2E5R2gxamkwRXlTaU9oeUFIOWVQWW9IQTBPTXlPTkpyQlVjbkFVU1BSc25zOHdieFRYd2dzOU9ZeG9xZF9ZY3dqQ2hnTzZUaHlxYVNONXpYV0MyQ09iZzJUTHg4WUxFMDc3QUZIZG1MYVltdzdGZVN3dnE2LXh6bEpOMUt5cE5qVlVGTzJzanF4MzlGWmVHaFJJLVM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ericsson-2026-12-04-028",
+    "date": "2026-12-04",
+    "companies": [
+      "ericsson"
+    ],
+    "topics": [
+      "fiber_buildout",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Telecom news: Ericsson, Leonardo, TSMC, Broadband Equipment Revenue - TelecomLead",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0FkZkF6a2wxSnZpTTNUTWt1cUJaSnQ3Z3hZck90aS1hSi1hY04xaXlhLTR1QkJ5RUtsZWNFbkVTT1lTSHBFRlRJc1llZnNtQkRab3FpeDNjLUJ2NFhhNEVoX0pWR09DTTJfc3h5cW",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0FkZkF6a2wxSnZpTTNUTWt1cUJaSnQ3Z3hZck90aS1hSi1hY04xaXlhLTR1QkJ5RUtsZWNFbkVTT1lTSHBFRlRJc1llZnNtQkRab3FpeDNjLUJ2NFhhNEVoX0pWR09DTTJfc3h5cWRMU3lDVFc2SHRGbllwd1p5OXowY0h5VG9HWUpacnRYbDBZbTRzQzByMjhEb0dBYm540gGoAUFVX3lxTE5IZFI5bUh1V0xwTUdUNUxHOGlRbHVqTGpCcE5GQTllNVRFM2UybWtGdS1GV1lpRnlkNkZHRTF3MGNXUE1xS0FQMFlJS1RJVGF6WXdZNDV2ZzJLcEN4QUFZSE04Y0lVVnd6WGxMa3hsQW5rSk8zdVNQdXVNc0ZUN3JlYTlKZGRUTVcyOUhiNGpsSmpUdldYTjJ6NWFKdFBMR0xtSVc1MldVWA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-029",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hormuud Telecom Somalia delegation visits Kenya's Communications Authority for regulatory insights - Tech Review Africa",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbXBIbXFnWTM1Q3A4Ukl2SVNQNWNiUno0bkhWdjdBLWRnellZU1IwcHRTWTEwNXdMTG1GaE51UDBUQ1VoeDQzRFNtcFhHMnhLMHdwRWxEZmdrRE44XzAyTGwwQzRMZU9qREh2eml0c0",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbXBIbXFnWTM1Q3A4Ukl2SVNQNWNiUno0bkhWdjdBLWRnellZU1IwcHRTWTEwNXdMTG1GaE51UDBUQ1VoeDQzRFNtcFhHMnhLMHdwRWxEZmdrRE44XzAyTGwwQzRMZU9qREh2eml0c0I1WTN6QXlYNGtxNDFFTC1va2IyekxYRnNrX2J1cldsY1ZZdkI4V2RJUmRJczl4b0d0cUJlMWFWbnNFTEFvcGNNZGFNLUZGLXVlelBGRzI5U0dYMktIbWtrMnhmUEYxcURJU1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "deutsche_telekom-2026-12-03-001",
     "date": "2026-12-03",
     "companies": [
@@ -124,6 +693,347 @@
       {
         "name": "google_news_5g",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdU5VOWw0LTlVTS1tcnpQOHc4SDJaU3BHTUY2ejMzYnZUeEFsc3BVSmw1SU96ek1aenM2Vll3X2YzdlZYTHlPVVlIQ2NiY2JpWFJMZzRPZ1JzekpDMGlld0VVcW9yM01CTmZqV01BUDFDR001dWczTEJ2V2FieXdaUWQ5T1k2WmV3Skx1dnVMS1IwZFVFQzdfVVp5cEHSAaQBQVVfeXFMT3FHTDFuLTRuYXg2RFVwSjVnamRKTV9FdmNhMGhvZVhvZ2xNQjNLREJKWFIwM19MMklYRk9ydXBkbUJfaElzRE5LNVYzMWFRSXN2SzB2anN6TWJvWkJFMG1HSUxkUzZUM0E2aGJ6VU9nelRzTzlyMzlBSU1ORGxfaGpaY1RoRlhQZFhMM0lWSFNTZ0tNRTdmZlU2c0lySjd4elpUMWw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-03-008",
+    "date": "2026-12-03",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ciena CEO Gary B. Smith Sells 2,952 Shares on Dec 1 - kalkine.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNWGE1Rm82eVQ0ejl4THBGYXQ0ekdWYnQ3eHN6cGN3UTZrbjEwbUFQYmtrb2ZaYjhQUFdaZ2NCdUg1TDA4UUdvWUE4RFQ4dFREZXl2MFhscjVWMkFYWGF0WGdEM1l5eEZha0huQ2kzX3",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWGE1Rm82eVQ0ejl4THBGYXQ0ekdWYnQ3eHN6cGN3UTZrbjEwbUFQYmtrb2ZaYjhQUFdaZ2NCdUg1TDA4UUdvWUE4RFQ4dFREZXl2MFhscjVWMkFYWGF0WGdEM1l5eEZha0huQ2kzX3J3VXNXX1B1aFBVSmE3Sk5LQTZIcjdweHdoenJrNVhvUlFLZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nokia-2026-12-03-009",
+    "date": "2026-12-03",
+    "companies": [
+      "nokia",
+      "deutsche_telekom"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Eurobites: Deutsche Telekom tests Nokia's auto-adjusting antenna - Light Reading",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNbW9BdjhIbmwxeG90M2d4VVRTenBjNlhocldOYjNISDJ2RjRrMWNiem5NNUFNZlFpWnRKa2tNOVZodjRoUERBSVFXYVh4MkZGM1hySkR2YVFaekh1cEdKamZKN1NLZ01idHRONlh5Z2",
+    "sources": [
+      {
+        "name": "deutsche_telekom",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbW9BdjhIbmwxeG90M2d4VVRTenBjNlhocldOYjNISDJ2RjRrMWNiem5NNUFNZlFpWnRKa2tNOVZodjRoUERBSVFXYVh4MkZGM1hySkR2YVFaekh1cEdKamZKN1NLZ01idHRONlh5Z2xKTnNRUnhvSEliNjRlX2VIN1ppbDA1NEZWRnpwMDJ1R3dyYUlzLUVkUzB2cDBGdDhvNWxv?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "deutsche_telekom-2026-12-03-010",
+    "date": "2026-12-03",
+    "companies": [
+      "deutsche_telekom"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Telekom and Vanea Defence use AI supported dazzling technology to counter drones - Deutsche Telekom",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxPejg5NnBpbEdUZGliQmZkZGRJa3BXb1Qyd3M3NUQtTTRHZU45NFhhanFEb2luVmlpaW41QXhfaGVwZ3Njd2hTX01XWVIteVV5bEhERlJIOWxjYkZKMEpBZ3NpcnRiZjdTX3pLMC1GeV",
+    "sources": [
+      {
+        "name": "deutsche_telekom",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPejg5NnBpbEdUZGliQmZkZGRJa3BXb1Qyd3M3NUQtTTRHZU45NFhhanFEb2luVmlpaW41QXhfaGVwZ3Njd2hTX01XWVIteVV5bEhERlJIOWxjYkZKMEpBZ3NpcnRiZjdTX3pLMC1GeVRQQ0FSZG16SzNzVlJ3aFQwU0hvWUxRdFI4dXptd0FvV3RteGRyRkh5ZnVRYkNHRkU1c0Mzc0hwdUtfay13c1NnTVhhdnFKVjFqWm92Q00tS0pyblk2aVBjU3pOWjdvRWlSakh0YkJYYi1OZ0ozTi12aUNRd3E4aWFDMXFLd3Fn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "deutsche_telekom-2026-12-03-011",
+    "date": "2026-12-03",
+    "companies": [
+      "deutsche_telekom"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Vanea AG shares soar 19% after Deutsche Telekom drone deal - Investing.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVmJFMjYyN3lURXc2OUd2bmxGQzFSOEVrRHFERVdDNHVTaGtNZHlUWE1JSmlpUHdmR2lRQmE3MTBVcWJnSnQ2d05zTlJ3dVhrOW9zWkozTndRdEFld3RRN1U5a0ZsU0EyZEd1ZzJMRz",
+    "sources": [
+      {
+        "name": "deutsche_telekom",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVmJFMjYyN3lURXc2OUd2bmxGQzFSOEVrRHFERVdDNHVTaGtNZHlUWE1JSmlpUHdmR2lRQmE3MTBVcWJnSnQ2d05zTlJ3dVhrOW9zWkozTndRdEFld3RRN1U5a0ZsU0EyZEd1ZzJMRzZ4MGZsYmlDVnc5Rkl1YlFaNlBXQ185X3F1MTFRS2paQjZKVHR1MGxQU1Nab1VCZnFIMUV4NmJ1allBRm05c3Fta0VWclItdk1ORXpZ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "softbank-2026-12-03-012",
+    "date": "2026-12-03",
+    "companies": [
+      "softbank"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "SoftBank Accused of Propping Up Arm With $800 Million Related-Party Payments as AI Debt Load Draws Scrutiny - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE55QmdpQmRKWllBZmx1UHpQRnJwS1dtSDg1RUhpbjg2cF9SNzROcnBFVE9wR1hvejQ5NTBWQ05obmZnaDlENkNrVll6akJpQmJ4ZDF6Q1dyQTF5VDRWTFhJT3pqcC1ZZExqMmF4ZE9RY3",
+    "sources": [
+      {
+        "name": "softbank",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55QmdpQmRKWllBZmx1UHpQRnJwS1dtSDg1RUhpbjg2cF9SNzROcnBFVE9wR1hvejQ5NTBWQ05obmZnaDlENkNrVll6akJpQmJ4ZDF6Q1dyQTF5VDRWTFhJT3pqcC1ZZExqMmF4ZE9RY3VJRlJzcGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-013",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Every AI Chatbot Answer Starts in These Buildings: $90,000 Across These 3 Data Center Stocks Pays More Than $2,500 a Year - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUWJqUmlUTUVtN2kxdzA4dEQydnVoR0JGelBKUGpPMHpMV1k5RnBLVGdkU0RKRkVtSVZHQ1J2MF9lNlhRRnVTTFVRcGRwZlgxaUZjS2dmcDdtSW5WRVd2Q3Q0aU5CVXVWMXBNYjI3M0",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUWJqUmlUTUVtN2kxdzA4dEQydnVoR0JGelBKUGpPMHpMV1k5RnBLVGdkU0RKRkVtSVZHQ1J2MF9lNlhRRnVTTFVRcGRwZlgxaUZjS2dmcDdtSW5WRVd2Q3Q0aU5CVXVWMXBNYjI3M05ySVJrQm12R2YtV2h3MDVpNkhXcnUtcFlKYk8xSDI4dmJvbmZOQnJLdlU4cWJBRzVWZkZITDgyeWJhTzdUamIweXRjRTQ1U0k1TUM2eXBSbWxyUmhheGdPT2YzTFZmaktKbzJIUEc1cDJ6Y2pzWjR3d3daZTNpVEJ6UXVSdktHSFdJdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "equinix-2026-12-03-014",
+    "date": "2026-12-03",
+    "companies": [
+      "equinix"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Equinix (NASDAQ:EQIX) Advances Sustainable Financing For Data Center Growth - Kalkine Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZHZMMlZiU3VkOEZ0OER4UzItOHE4d01mS3ZvT0U0bVZDekdoTGVQdC1laUxSa1B2ckMyME0xb0tGTlBOMWVfVGxoZTMtWFAyVkdibFNNTTRTTEplU3A4dU1aNmhqalR0TmZzSkZjcU",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZHZMMlZiU3VkOEZ0OER4UzItOHE4d01mS3ZvT0U0bVZDekdoTGVQdC1laUxSa1B2ckMyME0xb0tGTlBOMWVfVGxoZTMtWFAyVkdibFNNTTRTTEplU3A4dU1aNmhqalR0TmZzSkZjcUhPRklNUXU0QXE3LTBmY19NLVcyZTFkMmxSQlJFYnlBZTE0LXZmNlRJTW02dUZZTTNqN05nTnFhX0RTZkk5djZtcV9GWHhKc3hrTlFSemx3dlRENGw1UjFQR0hqOHYyUE5tZmZVbA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-015",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cape Town’s data centre fight is a test for SA’s AI ambitions - Business Day",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNdWVkRXBCRWdGbmh1dHJQNjIxdjRWcFN6MzlvRmZyTE4yTE1QcDJxTlFOMF9UZXVjRXh6V2xmOG8tMXlBY2FIVUVXUWFNcFRSSnFMSGdqc2NDYmlISjQxOVhZQkRock5aWHdEM0YtMW",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdWVkRXBCRWdGbmh1dHJQNjIxdjRWcFN6MzlvRmZyTE4yTE1QcDJxTlFOMF9UZXVjRXh6V2xmOG8tMXlBY2FIVUVXUWFNcFRSSnFMSGdqc2NDYmlISjQxOVhZQkRock5aWHdEM0YtMWRwUXd5MWxZYlQ0LWhCbmJTSHZGNWk2dkdjbTlsalBXQVhibmx1eXJ4N2xfX2J0Zw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-016",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "fiber_buildout",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Amazon Leo snares 120-launch contract with Jeff Bezos' Blue Origin",
+    "summary": "Amazon Leo locked in an incremental 120 Blue Origin New Glenn launches to deploy 5,000-plus broadband and D2D satellites. As New Glenn looks to return to flight, the deal will fill an important capaci",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/satellite/amazon-leo-snares-120-launch-contract-with-jeff-bezos-blue-origin",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-017",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Spectrum, Comcast make push to consolidate and cull industry orgs and events",
+    "summary": "Spectrum and Comcast have proposed a sweeping restructuring of cable's trade organizations and events that would include the merging of several organizations into a new 'Foundation Co' entity that wou",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/cable-technology/spectrum-comcast-make-push-to-consolidate-and-cull-industry-orgs-and-events",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nokia-2026-12-03-018",
+    "date": "2026-12-03",
+    "companies": [
+      "nokia",
+      "deutsche_telekom"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Eurobites: Deutsche Telekom tests Nokia's auto-adjusting antenna",
+    "summary": "Also in today's EMEA regional roundup: Vodafone announces executive shake-up; Finland's DNA builds new fiber link; we're all doomed, confirms Nokia.",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/wireless/eurobites-deutsche-telekom-tests-nokia-s-auto-adjusting-antenna",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tmobile-2026-12-03-019",
+    "date": "2026-12-03",
+    "companies": [
+      "tmobile"
+    ],
+    "topics": [
+      "arpu",
+      "fiber_buildout",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Carriers moved their bad Q3 numbers out of the spotlight",
+    "summary": "T-Mobile wouldn't give its Q3 postpaid phone churn. Recon Analytics puts it at 0.98%, up from 0.85%, and says phone accounts, not broadband, drove the increase.",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/smartphones-devices/carriers-moved-their-bad-q3-numbers-out-of-the-spotlight",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-020",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Metro Bytes: Boldyn, Hiawatha, CC Communications, Clearwave",
+    "summary": "Four regional and metro network projects from around the US: &#8230; [visit site to read more]",
+    "sources": [
+      {
+        "name": "telecom_ramblings",
+        "url": "https://www.telecomramblings.com/2026/12/metro-bytes-boldyn-hiawatha-cc-communications-clearwave/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-021",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Top Telecom Antenna Manufacturers in 2027: 5G, Massive MIMO, Customers and Network Projects - TelecomLead",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNjRqdGFKazA0a2tzSElfR1gwWGpmRDVCdWFGaUVCTDJWMW9rSnRYLTFHV0pkd1lKLTYyWVJKVk1mNm1wcGp1N1BTUjR3OUFUM0tIcGctdnRPQWNIWjAxQmJoZXVLbmg0NWdXWk9UWG",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNjRqdGFKazA0a2tzSElfR1gwWGpmRDVCdWFGaUVCTDJWMW9rSnRYLTFHV0pkd1lKLTYyWVJKVk1mNm1wcGp1N1BTUjR3OUFUM0tIcGctdnRPQWNIWjAxQmJoZXVLbmg0NWdXWk9UWGNpSU5zOEpFQW02aXJFYWdROGVBcWU2S2RVSHVLRllBRFY3OVhLc1VtOWNuUTM3RGt0SzdRb21xUm9KZnNCdXROc3BQVUtLVEFyU1RQaTJ1dS1IODhJX2VFWUlxU1lyc25rRGcw0gHbAUFVX3lxTE15ZmlkMkJRSUZtenB0eFZPbjBYam44UlpDS0V3MXp5NlFvNXRGRmMwb040MTJEYTh3TVRGZDVmNzlLeTRBN3ZKYjNMajRqTEY5emZkZHpkc1hWbGE4R1dPMEhwTm42MHVlQnVuRTIwMXBXanBBTHpnRVJiNzdicXBWaktoWDF2N0dTV05VTVhzcFRSZmI4LXZtMmVTTFAyc09UT2dJRFdfMmtoSDBFcS15UlViZUtCbU1SWkxvYnlBcmpjQ0hzbk5pa2dORXdfS21zU0VCa1puNHhKZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-022",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Telecom Generator Market To 2035: 5G Expansion, Network Reliability and Data Center Growth Drive Growth - SNS Insider",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE44ZURYdmR1MWRsZUgySkFMN3N0TmdoRVg5OTdPZXpxZGlmUHVMU1hwTGFGeUlDMlJqTVUtTGxaaExVWklQQnpvWG93WlA3S3oxUkRuTWw0dW9GLVNNRENtWFJwdHhEa2JscDFUTjJOXz",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44ZURYdmR1MWRsZUgySkFMN3N0TmdoRVg5OTdPZXpxZGlmUHVMU1hwTGFGeUlDMlJqTVUtTGxaaExVWklQQnpvWG93WlA3S3oxUkRuTWw0dW9GLVNNRENtWFJwdHhEa2JscDFUTjJOXzlCUDJaXy1kdU1yTEg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-023",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Top Telecom Power Management IC Manufacturers in 2026: Customers, 5G Projects and AI Infrastructure Investments - TelecomLead",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdWZQMXI1QXFNRTBMMWktUEdMZW51RjhwemU0SWtXOWZNRGx5VEJ3T2xtZngxeUUyOFlVN0Q2aWpoTEZTZjV2dlpISFlZNHA2ZW5TNldTY2ZOZ2dPZXBBcm9ISDQyX29FUkZ6UnpOb3",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdWZQMXI1QXFNRTBMMWktUEdMZW51RjhwemU0SWtXOWZNRGx5VEJ3T2xtZngxeUUyOFlVN0Q2aWpoTEZTZjV2dlpISFlZNHA2ZW5TNldTY2ZOZ2dPZXBBcm9ISDQyX29FUkZ6UnpOb3haSXNONldXbVN5Q0o3VDM3cmZCYmhHRnRvYjc0Vk9yWnFLVk5fMlJ0RnhKTjJFc2tFeFhlWUhDUHlRSi1lRTNhME1JOFBZcWxFWEJvTkV2NjFJYkhMLUNhYTEyV0VobWFjQVkxamlXVHJYUVhOMktsOWw1cGN6ekcxQXNKYXZYd9IB9wFBVV95cUxOaW9aWlhWVld6MTBzV0hsckkybVZTc21SUnBVRWFkNi16YjBPME9QUVM1SG1ob2pfaVF5cC1sZi1CVGZWOG5VQWNYMVBzbC1EeDBfZzhfTVp1RVVXREdIWUdhVlhlakhzMjRSUlBvU3pxVzUzUS1OSmxtUWIxSTBlQzdXN0ZJUjcxTzZlU3duc2VhVkQ0alEtZHpwU3NyanM5YUJwUTF5Z1hLMlY5V3l5cDZlZ2JOQ2RQeGcycTFTenU4dEVNVzNNdjVZSFMxNlduVjNDdGsyUDh0blg3WFJKV25mOGdjbWdZR3ViRkpfaWwwaEtkdEJ3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-024",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AI-RAN gives mobile operators something they haven’t had in years: a new product to sell - Network World",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaTFoWU9MMjdVLTFoX0RNU0JIaTI4eEJ5SXU0eEVxekZXbldlSUVnaUxRazhkWnpfSXRwVzEtQkh0ckkzTUF3bjZFR1RJNW5TZ1p5WUNhSzluOTNoNXNKNmpoS0k1dnRRb0VGZlJrN0",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaTFoWU9MMjdVLTFoX0RNU0JIaTI4eEJ5SXU0eEVxekZXbldlSUVnaUxRazhkWnpfSXRwVzEtQkh0ckkzTUF3bjZFR1RJNW5TZ1p5WUNhSzluOTNoNXNKNmpoS0k1dnRRb0VGZlJrN052a0xRUkVyYk9WTHgzMUpsb2UyMXdQeU00UzZnbDBEUlp5eEQyQnF0RGlBQ1Z4bXpXUHFTckYwX1dNWGFUWVMwRUNLaG1xcUtqTjZ4bHgxZlZhdXU3M19nSGJxaUF0blB5Z1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-025",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Elisa's Buy Rating Kept as Berenberg Notes Easing Finnish Telecom Market Competition; Price Target Down - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa3RVNEMybk1pSjc3S0pUTk1TVWhvR3Y1b3o5aU9OM2IzTE1zcHNWRmNFajFxcnQzS3RJWkZjQVVNOG95RHdjUHRHRlFVV2g2NE9Ca0YybnlUZk02RHhJNWF0TkZVc2FKYmpoMFd0Sn",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa3RVNEMybk1pSjc3S0pUTk1TVWhvR3Y1b3o5aU9OM2IzTE1zcHNWRmNFajFxcnQzS3RJWkZjQVVNOG95RHdjUHRHRlFVV2g2NE9Ca0YybnlUZk02RHhJNWF0TkZVc2FKYmpoMFd0SnJ6ZmlmZUYtaDJDTW9RTEZBYXlWTzh0U3ZFSnAxN1FOR1Z3a1UtbzVvZ3VlVWRraFZCY3RqVTZqVm1sZE1VcnFKREdWQ1VLX09DSFpqaTM5WEJmLWxsb216OWFTVGVyM2t0d0hPZFVicUU5cHR6MGpzVDRUeTVqV1U?oc=5",
         "type": "rss"
       }
     ]
@@ -566,6 +1476,120 @@
       {
         "name": "google_news_5g",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGlyU2pOTWxzMFFZN1ZxWlpGa3djVjUxZTJ6bUZZeENEc3VZcjJYbWVEWUdlN1JxcjFiSThqZTJMLUctNkUtNklJcE5KOXh5ZlFXbVBPUVRCWDc4eE5GQjZPcTMzRjNPZ0txVHZHaVRydUJSckM4VnRGbl9QZk9BZm9IV1NteDdUblZWcHN1TXDSAZgBQVVfeXFMTlhQcXJsTjRId2tQSlVtSHRkQ0ZlaWpXTjFwaGhXOTZZc2tmd1pVSFZZdl9rQ19JZUtXOGRfZk9wYzhKTDk1REcwSFdnVDdfRUNaX3A0Q0VQUEQ1aldEOE1OMEY4RzN2dTNNM21SR041WE94TFdiekxmQmotTzNEeXNUNk50OGFGdV94QVdNaTNxRGJkbURlc2I?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sba_comm-2026-12-02-024",
+    "date": "2026-12-02",
+    "companies": [
+      "sba_comm"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "SBA Communications (SBAC) Down 4.5% Since Last Earnings Report: Can It Rebound? - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXZUVUFhSHFJOGt2djZfRC1tMXFENXV6T2tab042WlpQTjBfWDF2MHFEOGI5QlVIMEt1YzduaXR3WHBnQmtPeDlVSkFWZGhGWHFlUm04d2FlejQxZE9YNld5UU5qOTR4R0pvdzFfRn",
+    "sources": [
+      {
+        "name": "sba_comm",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXZUVUFhSHFJOGt2djZfRC1tMXFENXV6T2tab042WlpQTjBfWDF2MHFEOGI5QlVIMEt1YzduaXR3WHBnQmtPeDlVSkFWZGhGWHFlUm04d2FlejQxZE9YNld5UU5qOTR4R0pvdzFfRnkwMjRPTk95SjhyV1l2bTkySGhlVGR3eUVWcWU5Wk5VSUdiSDNfOFFmNWswVmlUT3FT?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "equinix-2026-12-02-025",
+    "date": "2026-12-02",
+    "companies": [
+      "equinix"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kuwait’s KIA buys 80% of Equinix’s European data center venture in a test for Gulf capital - EnterpriseAM",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQbG40dlZKQ2diUXRHcVV0ZlE5dUVsUWxuMjJJbUhMOXlrLU5JMmNYVlpoWVRjcDA5SUIzYnp5Z0FMZkloN2RMTjRhaHRuRzg0UGdUNURVdmRtM2doa29ZbmdqOU9tWlBVTGtkQWNSYj",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbG40dlZKQ2diUXRHcVV0ZlE5dUVsUWxuMjJJbUhMOXlrLU5JMmNYVlpoWVRjcDA5SUIzYnp5Z0FMZkloN2RMTjRhaHRuRzg0UGdUNURVdmRtM2doa29ZbmdqOU9tWlBVTGtkQWNSYjVoY1ZiWTIwYjJjaEF3Y2ZzbXljazloaDg5Yk4tZkhhT19ZUUc5OXpJMGdVdXd2emlSQ2V3ZkxoeFhYYlRteDFJa3A5U1lwNTk1UlRjRXBNWWJmXzdYa19F?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "equinix-2026-12-02-026",
+    "date": "2026-12-02",
+    "companies": [
+      "equinix"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Lobby groups appeal approval of proposed Equinix data centre near CT International - EWN",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFgtOGdhSVNmLUpBTGx3d0Q1SUZKdEFqcWU4VGd6NGE5VVFfVmlmUGdvZFdDTmxHajJNMzN0VTM0Vk1tMWF5ZHRCa1l5Zjg5N3UwSWEtaUpxYXFCWWRMUm16cHhfLWFGcjY4N3J4b0",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFgtOGdhSVNmLUpBTGx3d0Q1SUZKdEFqcWU4VGd6NGE5VVFfVmlmUGdvZFdDTmxHajJNMzN0VTM0Vk1tMWF5ZHRCa1l5Zjg5N3UwSWEtaUpxYXFCWWRMUm16cHhfLWFGcjY4N3J4b0lwZ0RMbGdwZXBEQW9TaTY5cFktVVFqUWptN1BPRHdONEo1VGFibjFBSnZQZXBTcjlSOUNnUTJFc3k?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-027",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AI and data centre demand to drive APAC power investment in 2027 - ET Datacenters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbUZvSjh1ZGVUWERTX0FzMzdIMzdSM2Y1QkhZNktidUp5dUczcDl4alloZkt4cWgxcG5JMEVvdVh0cm9xbFlJVmdpUkh5MlpUVEV2VXdHc29YcXpDb0pTbUxaS1AxZVRKejNVQjRzSX",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbUZvSjh1ZGVUWERTX0FzMzdIMzdSM2Y1QkhZNktidUp5dUczcDl4alloZkt4cWgxcG5JMEVvdVh0cm9xbFlJVmdpUkh5MlpUVEV2VXdHc29YcXpDb0pTbUxaS1AxZVRKejNVQjRzSXEzcGJfNFNvTHI0SlRSUlczYTMwZUNpMHlqWGJkRDktdnB6T2IwUFhjSXZJazdLXzBsWTAwa180d0dKYmNZN3Zma0ZvelhfaVpPSU43TEF3WFM0UnNyMFp6XzZkV1F6ay02ZTF2aXpFaTZIVmJNYWUxUzlGTmJDQXlOSkdrOHhid9IB9AFBVV95cUxNSE9aYmFmQU5zeWlEMzM0b19mZDRNSWlMdER1TzYyVXQ3OUkwb1JZSi1FTnlHOUtJRzdHRmtDbDRuZzh1NUVreHZ0WDFLLWJBYy02NmJLd0NCejIyZlB6UGZ0ZGZaRWV1UnBHNVpncWJESWFDQXJoMEM3NHRsVEdGdGdtRzhSRnhic2hFemM1VWh6cldnRldjQUpNcXM2RjJfQkJWU0hjVDlWTXEtWmR4Vjgxb2Nic1lSV3E4Q0M0VXBBZmgwa2VST0ZSWkd3WVJfN3ZtRXlEbGhXVll4V21rRkZ6R0VHb1I0TlMzcDJ5VjAtcWNV?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-028",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Telcoin Network Mainnet Is Live: The Telecom Industry's Trust Layer for Money and AI - PR Newswire",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS1dpdHhHakRPUjRwMUpsQkZsSVhJWXZocGRicHdaUHZYX3ZPaEJoS0ZQYjQ5THVhZUlUZXhFelh6N2hSSXBtRk0xTnU3b1FMcmI0QWF6cUJhVmVnQVMyb1FhQUUyalNEUEdISXdzOT",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS1dpdHhHakRPUjRwMUpsQkZsSVhJWXZocGRicHdaUHZYX3ZPaEJoS0ZQYjQ5THVhZUlUZXhFelh6N2hSSXBtRk0xTnU3b1FMcmI0QWF6cUJhVmVnQVMyb1FhQUUyalNEUEdISXdzOTZYNjRVVlZnUEIwSHY3eE95dmFvREpOVVZ0bGE3ZjNqd2N5R0ZUTkROczlpQXc1bXlXWnkwNGVEbmRfbkx0S1h5bWdLMXdfTUVxMDFFQXFVRlB2Z093WFNtWjdvOU1yM2ZqTXJaSw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-029",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Vietnam’s Fixed Communication Market Set for Modest Growth Through 2031 - Telecom Review Asia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNUjEzRmJ2aTBoZ3NOT0hLQUpLdkFZYnRKU1dsSXg1VmFPYU9fZGVaUVNkTk1pZTExQ0VYSUtGeGFSeFhQR1hGR2pTT2R1Qk0xdVNGSDJNU3A5T1F0T0trR2dhQVVmTGNidHNNejFtV1",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUjEzRmJ2aTBoZ3NOT0hLQUpLdkFZYnRKU1dsSXg1VmFPYU9fZGVaUVNkTk1pZTExQ0VYSUtGeGFSeFhQR1hGR2pTT2R1Qk0xdVNGSDJNU3A5T1F0T0trR2dhQVVmTGNidHNNejFtV1JYc2VEdTdYZkxyTURWT1FteHdzTGhFY3BNVXBMYTVNSXFOTlpzU1Z3TDg2bjhWUkc5aS02UWNRbXF4Qm9hZTA2ckZoUy15Ni04SFRjbXQzRWJNQ3FFMHRtVVR3?oc=5",
         "type": "rss"
       }
     ]
@@ -1330,6 +2354,44 @@
     ]
   },
   {
+    "id": "sba_comm-2026-12-01-041",
+    "date": "2026-12-01",
+    "companies": [
+      "sba_comm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SBA Communications (NASDAQ:SBAC) Stock Slips as Yields Rise and an EchoStar Lease Claim Weighs - kalkine.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPOTBOSHZVaVNPTy12TGhYaGRWa0VfeWNubXhjeExGT3BJNmJSU3BVdXdzSE5QVWgwbFAxc2EyZHZUR1V1VUpNUHBXZGpyeGU3c3NyQjFEQllIeHcyeW5oNkM1NXVDT1JrNUxfck1BcG",
+    "sources": [
+      {
+        "name": "sba_comm",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOTBOSHZVaVNPTy12TGhYaGRWa0VfeWNubXhjeExGT3BJNmJSU3BVdXdzSE5QVWgwbFAxc2EyZHZUR1V1VUpNUHBXZGpyeGU3c3NyQjFEQllIeHcyeW5oNkM1NXVDT1JrNUxfck1BcGQ5ejUxQmJWVVhQYXNsdFV5dFN1UUtiNWNadkZxa21ac2k3Tk1KMUpCSUYzNFktMFd2OUhHOUlGNUFaVkRiTFNaZ0E5Y3lHeVo2RnpvNlh0ZHVHUENzZjA4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-042",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Buying a new mobile plan? TRAI now asks telecom operators to show network coverage and typical 4G, 5G speeds - Business Today",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWjF4LVM4WUsxclVWRjltalRoY0RReVJVSklBSjN2Y3RYOHpQclZJX0JLSFdubzlUVFJoVEthQkZWZGpac2RRcHczejdYVVNFLXBIbW93LUJOckFnUjhjdUswRjZJNmpVdzF2QnMxNm",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWjF4LVM4WUsxclVWRjltalRoY0RReVJVSklBSjN2Y3RYOHpQclZJX0JLSFdubzlUVFJoVEthQkZWZGpac2RRcHczejdYVVNFLXBIbW93LUJOckFnUjhjdUswRjZJNmpVdzF2QnMxNm1TUzdGWTVjOXdhc3pacG91R0d4aktSZGlLeFBEUG14ZHRvMUlUY2EwdlV2Snh1ZHM0dHF0VmFOTmhLNG43LVRWa0o1X2pvQkZ4eXQyazVOUXNfdTd5ZndCTlNsanZSdWtGa1c1MnVORVhkWm9EUmJYc29FQS1ad0FMOUZqcDJIcUZvR2d4VU9fVXBwUDFwVTDSAYQCQVVfeXFMTjM2OGhGQUJzclNOZFhPYWZJMFhJLVBNYU9SZnR2QlFKaDFrc1JtN3RLLTJEckt3OTJvT0VuLXJIZnFCeTN5cWlla2g3Q2tlcERNS3V3OFFUSEwzbmg5Q1R6Umpvd1NYY2ZXTUlXb05xRFdNT2xRbTJZcndwTTdMV1NHZXhTSTJoMXFvWDRWWHl5V0ZVeE9qeE52WUcwWU1tMEE3TDRnY1dsNGpjRC1WTHhESEM3T0ZWaTU0cE9icjA1RkJtRkNqZE1nQmk2ZnZKOW9CTGhOUHB5d1Bfd2s4QUVIaDBLeW1MMFE5RndLMmFrMktTTXIwZXB5di1WdWRLNW9Mc3M?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "nokia-2026-11-30-001",
     "date": "2026-11-30",
     "companies": [
@@ -2023,6 +3085,46 @@
       {
         "name": "equinix",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVVlRTkFDbGdJNmtsZV83THVXT2J1RTJ6SXRLMndfaC02ZGwyQy0ycXd3eDRCSlFZM3hSMkFNck85ZDY0bFNPdkdwbE5xSUtUYkFvd2dXaW1xQnlFQTlhUnVoWEtZX0Ntd0NtVlVFcGxCNVBHeFJzdTJCSURNU0VMTG9Bc25FTjlBdDk4bVUyUmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "deutsche_telekom-2026-11-30-038",
+    "date": "2026-11-30",
+    "companies": [
+      "deutsche_telekom"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Deutsche Telekom completes the acquisition of Fiberhost and INEA - Deutsche Telekom",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaERFaGdDU0ZKOUl4RUJjNF9uM01UR0phcVlPVEpvVm42RXlsSjhLRnhxM2o5MGlOeW9DbmZGX3VCOThJQzRwZ19GZ2cyV25EZHFPLXJ2X3JOenh1LTZ4dU8wZWIyXzc2VnhwU0k1eU",
+    "sources": [
+      {
+        "name": "deutsche_telekom",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaERFaGdDU0ZKOUl4RUJjNF9uM01UR0phcVlPVEpvVm42RXlsSjhLRnhxM2o5MGlOeW9DbmZGX3VCOThJQzRwZ19GZ2cyV25EZHFPLXJ2X3JOenh1LTZ4dU8wZWIyXzc2VnhwU0k1eU9MSXFJWFg2cG0xT0tVX3JWRjladDFZdmctSTEtM1JKOWJKZk5iT0lvdkoyVkFvOG9Hb2ViQWZKYjVNY0RyMFJPZTlBVGVuRjNoOHJMQW5RU3ZXQlpjVjRqeE9qbkJyZUxrblBJeGg4OVI?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sba_comm-2026-11-30-039",
+    "date": "2026-11-30",
+    "companies": [
+      "sba_comm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SBA's finance chief is scheduled to speak at a UBS conference in New York - Stock Titan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNNGF2SDJYNFVKN1V6YmNlZndPX01GeWcyTVFUQ2hVYjRrWG9QaU51c2tvMFN1NTA0MlRtZTlHeXBsRG5oZ3E3VWZSdzU5XzlfT1Y0eEhNcDc3RTRTR3BTTXdWX2RkTm5yYlJzaHRtZX",
+    "sources": [
+      {
+        "name": "sba_comm",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNGF2SDJYNFVKN1V6YmNlZndPX01GeWcyTVFUQ2hVYjRrWG9QaU51c2tvMFN1NTA0MlRtZTlHeXBsRG5oZ3E3VWZSdzU5XzlfT1Y0eEhNcDc3RTRTR3BTTXdWX2RkTm5yYlJzaHRtZXhBOHo5R0xSS3lMOVgwMzhRRlhhXzBJWHdTcWUwWFFRbERwQk1JNjJQVm5TZ1lRSHlKWURhX2RveFNBamhyeFB3cElXM0YwQjA1bkZUY2pjZw?oc=5",
         "type": "rss"
       }
     ]

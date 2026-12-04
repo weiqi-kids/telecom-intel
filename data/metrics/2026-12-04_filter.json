@@ -1,0 +1,14 @@
+{
+  "total_raw": 296,
+  "dup_title": 141,
+  "no_date": 0,
+  "too_old": 89,
+  "gate1_fail": 6,
+  "gate2_fail": 3,
+  "passed": 57,
+  "gate2_samples": [
+    "Diversity Takes the Field: Sports Year 2026 - Deutsche Telekom",
+    "SBA Communications Corporation (0KYZ.IL) Seasonal returns chart - Yahoo Finance UK",
+    "Equinix scales Bloom Energy fuel cells beyond 100 MW - ET Datacenters"
+  ]
+}
