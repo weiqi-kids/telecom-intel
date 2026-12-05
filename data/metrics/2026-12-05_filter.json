@@ -1,0 +1,16 @@
+{
+  "total_raw": 298,
+  "dup_title": 183,
+  "no_date": 0,
+  "too_old": 78,
+  "gate1_fail": 6,
+  "gate2_fail": 5,
+  "passed": 26,
+  "gate2_samples": [
+    "Nokia Corporation's Financial Calendar for 2027 - Moomoo",
+    "Deutsche Telekom AG (DTEA.HM) Seasonal returns chart - Yahoo Finance UK",
+    "Diversity Takes the Field: Sports Year 2026 - Deutsche Telekom",
+    "SBA Communications Corporation (S1BA34.SA) Seasonal returns chart - Yahoo Finance - Yahoo Finance Si",
+    "SBA Communications Corporation (0KYZ.IL) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:44:14.592779Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "softbank-2026-12-05-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "SoftBank Corp. R (3AG1.DU) Q4 FY2026 earnings call transcript - Yahoo Finance",
+      "companies": [
+        "softbank"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGhwUUl1RUJKWG5mX1NjbDItTjcxcUY5dUd4MGVaaG5CMGJETlZQZ3NnTXFGZEhLa3JOYjNZdmdVdUU3ZTh0a1RVZGNyaWUxV3NNOFVXLU5HdUVZZDNRLWc5WFVYU0EyYVJPTjNTam1XOWFNUkxEYlU4S0RfSHozZzVVLXNYUUxxQTRGeS1EbDdGNXdM?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "deutsche_telekom-2026-12-05-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Deutsche Telekom (XTRA:DTE) Stock Still Looks Undervalued Following Its 104% Run - Yahoo Finance",
+      "companies": [
+        "deutsche_telekom"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRkpDUFhmbWNTZER5amdzWUttZVFrTkdoWW5LWnBZX19CSi1FZ2VvUzBYZ1FQUE5VdEZCdk81bDFhSldrZFBoOGpRUlR2cGp6b2xtQXNLc09FR2VoLTNZamNIUFZ4MDJObUl4OWplaW43NE54X1RJdGNtTklXNnhwcFMzVG9fYlphSGhWZjA5a1pGbHM4Ri1mZG5aenM?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "deutsche_telekom-2026-12-05-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "How AI Drone Defense Deal Will Impact Deutsche Telekom Stock Investors - Simply Wall St",
+      "companies": [
+        "deutsche_telekom"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOem9Tc3NvNUpZdldxQkFIbExGNG1rb2l4ZS1OcHo4TFE5WWRCdGgxaEsyOTNiZWN3b0JuOXQ0dXlFM3Q1VVdJS3U2UGpsVVVoS2RwUmwxV1FSMEhoY1ZhOW1fY19xbUJMRjNIckUzMW5GMEZwRXg2cUNkblA1V1VRMTFxVnJ5a0pySWVQRmo4dDdEVVE0aDVlMU1kQjNXRUxFRkdieGZtNi1sVjBnVFdrdkJidzNzVEZzbURFNktmWGVhWjBEbGI1Q1JsczZRTnpnLVQ00gHYAUFVX3lxTE43cnU1bHM0Wk00Yk9GRzRSNmZLc21tcEZtSWpZekJXSEJndTlKTFJ5S2NSR2FTYjA3ZDZvaE5wUVBDWU1FNmRhMDl4eTV3NTNscEJQd0JoRW5SOGtZSFdxRnllUnlmaWYtdjdOTWptSzNSYjBQa1ZMemxyMlVSeGlfSWkwV1ppdm1SZ2U1My1hbWE2SlBiWGVEcjl0bXBzWW9uNGlTTktUQU9tX1VoZHpqYVlDY2F5S1hyU3VYbVVBTTRqVXBmMGZWSmtjMjZLYmJGQTBiSGZtbQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "american_tower-2026-12-05-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "American Tower (AMT) Names A New Chair, Is The Stock Still Cheap? - Simply Wall St",
+      "companies": [
+        "american_tower"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM3duejRIb3kzVE5vQWhBYWRqaUtxd2xxQV84UmRiZ1pmalZpUVBJQUdxZWwtUUk3VHdIUkJQU05CU0FualZFVHZMcWVsME1ZeTlsaHNaWF9ZRG9UQmVQYkw4cEdrZms4V0pxWU9HWmp3ZHdlVW1HUTRVM2xzUHlsNWNXa2JsZFNjLWpxYVV4QzJRcXRZamU2OVgzTTAyNzNseDBSSUx1OExIU1Jnb25tVnpaQ0dGbnBudXVIMHdjS1N6TEhFSVNjQjhxd1ZlUdIB0wFBVV95cUxQRFpOb05ZdFlraHBMWVZ4VTBCLXE1N29JNUUzY2F0dWdNNU5MLXc3UGZuNWc4VXgzR3hGd2FuSlBTa2F0RlpfZ1l4YXNDWjdoVWEyZ2dzczhqR2xiT2toWDhZWkhqMU00QnpNUFpQZTM5QXJLb3RQeWVrdElzR3dwV1VZZldrUjRWSTk1c1U0OW1CMm9GSGlrLWlseUR5aVV5ZWhHX2prZFg2dGF4WTF5NlIxUDRfeWJLeFJDa1FmQkJHbkMtRG1hUkFyenQ1MmJKbDNJ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-05-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "3 Stocks Building The AI Data Center Boom Beyond Nvidia - Simply Wall St",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU0NRSlBvU2prYnNxaE1WaC1adlJUWThqWXFjWXNvdXdmYXJUaVl0Y3ZaZURDdEtIcFZleWZXMzg3LW9MdlFTbEhuOW1zd3kxalFNQmZqNXpoS3ZSR0JYZHVqdnB2Nkhwa1h0N20wVmN5MG1NeFN5YXpBYWZRa19wOFlQdjRqOHN3WXJRdkppOENHS0J0dVV5TWJUQkw1aDVkWDZKdUhTYlQ5WXFYam9wWUFOVm5IaDlIRUQ0NFpZVGxCQdIBxwFBVV95cUxNYnJrNEdfa3hGZmgyTzVQOFRmZlVrQ0FnMHNYV2lsQTVpczMxdHdzYkxaRlFfOF9IZjBLbTJTUUhxVmV6QXYycE44V3NWYnB5RzMyUHpzZVNHOWdMXzN2NTF5ZS1NcjVSR2lBMUVqeG1KWHJxdHVIdlc0MWNhT3libjlFZmp5blpEalZBMHNPTksxYkJnN0xsbll4ak9kYzc4WHdlbnVNcHFYTzU5MkR0TTZTRVdYMFhyR2xtLVRPNXprX1VLby1N?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 6,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "deutsche_telekom",
+        "count": 2
+      },
+      {
+        "id": "softbank",
+        "count": 1
+      },
+      {
+        "id": "american_tower",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 6
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 298,
+    "dup_title": 183,
+    "too_old": 78,
+    "gate1_blocked": 6,
+    "gate2_blocked": 5,
+    "passed": 26,
+    "pass_rate": "22.6%",
+    "gate2_block_rate": "4.3%",
+    "gate2_samples": [
+      "Nokia Corporation's Financial Calendar for 2027 - Moomoo",
+      "Deutsche Telekom AG (DTEA.HM) Seasonal returns chart - Yahoo Finance UK",
+      "Diversity Takes the Field: Sports Year 2026 - Deutsche Telekom",
+      "SBA Communications Corporation (S1BA34.SA) Seasonal returns chart - Yahoo Finance - Yahoo Finance Si",
+      "SBA Communications Corporation (0KYZ.IL) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為德國電信、軟銀、AMT相關動態：「SoftBank Corp. R (3AG1.DU) Q4 FY2026 earnings call transc...」。主要關注主題為產業通用、法說會，市場情緒中性。",
+    "signals": [
+      {
+        "text": "SoftBank Corp. R (3AG1.DU) Q4 FY2026 earnings call transcript - Yahoo Finance（法說會、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Deutsche Telekom (XTRA:DTE) Stock Still Looks Undervalued Following Its 104% ...（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
