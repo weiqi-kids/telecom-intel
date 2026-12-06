@@ -1,0 +1,15 @@
+{
+  "total_raw": 297,
+  "dup_title": 200,
+  "no_date": 0,
+  "too_old": 80,
+  "gate1_fail": 5,
+  "gate2_fail": 4,
+  "passed": 8,
+  "gate2_samples": [
+    "Nokia Corporation's Financial Calendar for 2027 - Moomoo",
+    "ETF investissant dans des actions Ciena Corporation - TradingView",
+    "Deutsche Telekom AG (DTEA.HM) Seasonal returns chart - Yahoo Finance UK",
+    "SBA Communications Corporation (S1BA34.SA) Seasonal returns chart - Yahoo Finance - Yahoo Finance Si"
+  ]
+}
