@@ -1,116 +1,116 @@
 {
   "ericsson": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-04",
-    "count": 6772,
+    "latest": "2026-12-07",
+    "count": 6773,
     "history_complete": true
   },
   "nokia": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-04",
-    "count": 6772,
+    "latest": "2026-12-07",
+    "count": 6773,
     "history_complete": true
   },
   "zte": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-04",
-    "count": 6648,
+    "latest": "2026-12-07",
+    "count": 6649,
     "history_complete": true
   },
   "ceragon": {
     "earliest": "2000-08-04",
-    "latest": "2026-12-04",
-    "count": 6623,
+    "latest": "2026-12-07",
+    "count": 6624,
     "history_complete": true
   },
   "ciena": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-04",
-    "count": 6772,
+    "latest": "2026-12-07",
+    "count": 6773,
     "history_complete": true
   },
   "calix": {
     "earliest": "2010-03-24",
-    "latest": "2026-12-04",
-    "count": 4202,
+    "latest": "2026-12-07",
+    "count": 4203,
     "history_complete": true
   },
   "att": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-04",
-    "count": 6772,
+    "latest": "2026-12-07",
+    "count": 6773,
     "history_complete": true
   },
   "verizon": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-04",
-    "count": 6772,
+    "latest": "2026-12-07",
+    "count": 6773,
     "history_complete": true
   },
   "tmobile": {
     "earliest": "2007-04-19",
-    "latest": "2026-12-04",
-    "count": 4940,
+    "latest": "2026-12-07",
+    "count": 4941,
     "history_complete": true
   },
   "chunghwa": {
     "earliest": "2000-11-15",
-    "latest": "2026-12-04",
-    "count": 6469,
+    "latest": "2026-12-07",
+    "count": 6470,
     "history_complete": true
   },
   "taiwan_mobile": {
     "earliest": "2002-08-27",
-    "latest": "2026-12-04",
-    "count": 6005,
+    "latest": "2026-12-07",
+    "count": 6006,
     "history_complete": true
   },
   "fareastone": {
     "earliest": "2005-08-24",
-    "latest": "2026-12-04",
-    "count": 5224,
+    "latest": "2026-12-07",
+    "count": 5225,
     "history_complete": true
   },
   "deutsche_telekom": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-04",
-    "count": 6882,
+    "latest": "2026-12-07",
+    "count": 6883,
     "history_complete": true
   },
   "softbank": {
     "earliest": "2018-12-19",
-    "latest": "2026-12-04",
-    "count": 1939,
+    "latest": "2026-12-07",
+    "count": 1940,
     "history_complete": true
   },
   "american_tower": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-04",
-    "count": 6772,
+    "latest": "2026-12-07",
+    "count": 6773,
     "history_complete": true
   },
   "crown_castle": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-04",
-    "count": 6772,
+    "latest": "2026-12-07",
+    "count": 6773,
     "history_complete": true
   },
   "sba_comm": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-04",
-    "count": 6772,
+    "latest": "2026-12-07",
+    "count": 6773,
     "history_complete": true
   },
   "equinix": {
     "earliest": "2000-08-11",
-    "latest": "2026-12-04",
-    "count": 6618,
+    "latest": "2026-12-07",
+    "count": 6619,
     "history_complete": true
   },
   "etf_iyz": {
     "earliest": "2000-05-26",
-    "latest": "2026-12-04",
-    "count": 6671,
+    "latest": "2026-12-07",
+    "count": 6672,
     "history_complete": true
   },
   "etf_fivg": {

@@ -1,0 +1,16 @@
+{
+  "total_raw": 304,
+  "dup_title": 181,
+  "no_date": 0,
+  "too_old": 74,
+  "gate1_fail": 4,
+  "gate2_fail": 8,
+  "passed": 37,
+  "gate2_samples": [
+    "Nokia Corporation's Financial Calendar for 2027 - Moomoo",
+    "Ciena (CIEN) Q4 2026 Preview: EPS Est. $2.08, Reports December 10 - AlphaStreet",
+    "Ciena Corporation (0HYA.L) Seasonal returns chart - Yahoo Finance UK",
+    "ETF investissant dans des actions Ciena Corporation - TradingView",
+    "Goldman cuts Deutsche Telekom to 'Neutral' - target €30 - www.marketscreener.com"
+  ]
+}
