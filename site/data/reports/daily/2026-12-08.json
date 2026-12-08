@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:56:41.849517Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "ciena-2026-12-08-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Ciena Corporation expected to post earnings of $2.09 a share - Earnings Preview - TradingView",
+      "companies": [
+        "ciena"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWmU3RllDZkswdE9XR19zd3VQbHg5azNoTFFoY1JhUS02SnFQQUE0RUZUQ0hDNEtwMG9KOFZiQndWWmc5anVCYUlMT0VkYWNPcDMwQnRjS2pnNmtxRmxpcmVqLUxBbWpTSTdLTE1iNm9TT2VGSFBuR19SaXc5RThCNWhLeU0zai1EaWJuMERiVk45cXlDYk1qa3poNjhWQzlDcDlkQk9ydzM2THJ2WHV2R2Qtd1REaG96Mm53cWZGUTR5SHVBX2dqTjdZemZ4NlFZckh5NzFlVGFrRFduYWJn?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-08-020",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Spectrum dropping projects that 'aren't directly tied to Internet growth' – CEO",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "fiber_buildout",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.lightreading.com/cable-technology/spectrum-dropping-projects-that-aren-t-directly-tied-to-internet-growth-ceo"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-08-025",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "5G Network Investment Dilemma: Rising Data Traffic, Falling Revenue per GB and Capex Priorities for 2027 - TelecomLead",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVzJhVi1xVFpaVWJNYzZqUUQ0MlFnaHE4blpTTTBMVnlCVExsZEJ1TWlzVHZXeUZ2WDBfSHN1M1MwanBkZkJjcE1EbzBYYnFfaEh4S190bGQ2X1NYUWM4SlpEWFN6RjdzdThBR0lqMEkweUw5bG1NOHBEUTZlcjlvUDIwNDE0S2FXVTBaNHFvMEpVdFgxWjlfU09qU0lYWUptWHdYTkIwTXk2cjNva1RkdnR2ODJNTmJhZk1JaUtDOEVNMW1Famx0c2FuYTFrZDZId0HSAdoBQVVfeXFMTnBQWnBMelFaMUVreURyQkVleGI5NGZrVk1YY0V6c0ZmdVV6NVdDaXBtSUNDT2Fqb2dTaGo4TlRyWkxnbVR2NjhFNmpmUzNaVVdvelRwWGtoYm11ZV9uNFhBVWhKX3hmQ2o1eHdrRG92RUNicTZSWE1PakFja01Od09sN0JTR0N2NUZqbzdndXd1RGFOd0lNWVg4LUFvSVM4X2JkTkZzZ2MxQU13MVhRYXBKMmpMVmtUOXhucUhkWE5iajlkNTBoYllaMmk5MGwtal85bi1RNzhCd3c?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "deutsche_telekom-2026-12-08-005",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Goldman Downgrades Deutsche Telekom Over Starlink’s Threat to T-Mobile. Verizon and AT&T Face It Too - TIKR.com",
+      "companies": [
+        "deutsche_telekom",
+        "tmobile",
+        "att",
+        "verizon"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLTJXY2xzamhQNTVNZnN0RV83ZHVRdXdYVGxKblBxUFQySHZvdldIUDRMMDJBTHNpSXdqZDI5dGdhbGIwcG5UdkFyQ2k0WlBuR25kSjQ0N1k1SDdlaFc5ZDdxYjhlVUY5TWo0V1djck14VFhrQXk4NkFHS2MwV3NSbTJJRGt5LWh1eGR2MWloOHNMUkVRNkJCS3BydXgxRXRGU2dQYUdSVXlaaUM5U3BPNEc1Yy1QQWxoMXlMdTNLUXc?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "nokia-2026-12-08-023",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Nokia loses at Telefónica Germany in 5G core as Ericsson wins",
+      "companies": [
+        "nokia",
+        "ericsson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.lightreading.com/mobile-core/nokia-loses-at-telef-nica-germany-in-5g-core-as-ericsson-wins"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 25,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "fiber_buildout": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "tower_consolidation": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "5g_deployment": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "spectrum_auction": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 29,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 26,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "sba_comm",
+        "count": 5
+      },
+      {
+        "id": "nokia",
+        "count": 3
+      },
+      {
+        "id": "verizon",
+        "count": 3
+      },
+      {
+        "id": "american_tower",
+        "count": 3
+      },
+      {
+        "id": "ciena",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 25
+      },
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "fiber_buildout",
+        "count": 3
+      },
+      {
+        "id": "tower_consolidation",
+        "count": 1
+      },
+      {
+        "id": "5g_deployment",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 305,
+    "dup_title": 182,
+    "too_old": 71,
+    "gate1_blocked": 4,
+    "gate2_blocked": 9,
+    "passed": 39,
+    "pass_rate": "31.7%",
+    "gate2_block_rate": "7.3%",
+    "gate2_samples": [
+      "Nokia Corporation's Financial Calendar for 2027 - Moomoo",
+      "3 Reasons Growth Investors Will Love Ciena (CIEN) - Yahoo Finance",
+      "Ciena (CIEN) Q4 2026 Preview: EPS Est. $2.08, Reports December 10 - AlphaStreet",
+      "Ciena Corporation (0HYA.L) Seasonal returns chart - Yahoo Finance UK",
+      "ETF investissant dans des actions Ciena Corporation - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 29 則事件，焦點為SBA、諾基亞、Verizon相關動態：「Ciena Corporation expected to post earnings of $2.09 a sh...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Ciena Corporation expected to post earnings of $2.09 a share - Earnings Previ...（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "Spectrum dropping projects that 'aren't directly tied to Internet growth' – CEO（光纖建設、法說會、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

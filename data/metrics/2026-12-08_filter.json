@@ -1,0 +1,16 @@
+{
+  "total_raw": 305,
+  "dup_title": 182,
+  "no_date": 0,
+  "too_old": 71,
+  "gate1_fail": 4,
+  "gate2_fail": 9,
+  "passed": 39,
+  "gate2_samples": [
+    "Nokia Corporation's Financial Calendar for 2027 - Moomoo",
+    "3 Reasons Growth Investors Will Love Ciena (CIEN) - Yahoo Finance",
+    "Ciena (CIEN) Q4 2026 Preview: EPS Est. $2.08, Reports December 10 - AlphaStreet",
+    "Ciena Corporation (0HYA.L) Seasonal returns chart - Yahoo Finance UK",
+    "ETF investissant dans des actions Ciena Corporation - TradingView"
+  ]
+}
