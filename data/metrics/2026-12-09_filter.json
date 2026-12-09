@@ -1,0 +1,16 @@
+{
+  "total_raw": 297,
+  "dup_title": 178,
+  "no_date": 0,
+  "too_old": 76,
+  "gate1_fail": 2,
+  "gate2_fail": 8,
+  "passed": 33,
+  "gate2_samples": [
+    "Form 6-K NOKIA CORP For: Dec 08 - StreetInsider",
+    "Ciena (CIEN) Q4 2026 Preview: EPS Est. $2.08, Reports December 10 - AlphaStreet",
+    "Ciena Corporation (CIEN.MX) Seasonal returns chart - Yahoo Finance UK",
+    "Ciena Corporation (0HYA.L) Seasonal returns chart - Yahoo Finance UK",
+    "SBA Communications: 3 Key Takeaways for Long-Term Investors - Yahoo Finance"
+  ]
+}

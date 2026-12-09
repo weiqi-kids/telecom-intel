@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T22:59:39.082849Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-09-021",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Telecom Network Modernization Challenges: 5G and Fiber Deployment Delays, Capex Risks and Operator Performance in 2027 - TelecomLead",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "fiber_buildout",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeVFRSjI5dzVsbHd1OXVIU0lZOTRjTTU0bjBrNUJ5VVNEUE1MVVJlNEo2bWNNaE9DVDhJcEZHRDZBT0x1bnR4QTh0NWh0YldxN255VTVwTHNxV2Vmd2QyV2hUNTUxY1gya1JVbFhWdFBpQ1lIdDVnMkRYckJsMW1yUnVUT3RFT2Z3WnBWck9NTDdCZjh6MG9vQnowZzVNQVBENUtRWDUtWUpFQlFHZGl3SXNvQU94NEY2clZKUkN0cFBMSm9RQTg0Ry13cjZGV2dNeUd5NkQyOXMtamVHSVJGREtaTnpEVTA1SndVbGhvN284am01Nk1la9IBgAJBVV95cUxNSWgtcTRKMVlfbktwQnp6cVUyQ0xVWVdUQWJWZTlKdFM0UnFaNHJ1NUhveVllakE5ZDNHWlVxblRPQmVxczdsVktSOEx5eG9Sd3V5cC1zRFFBMjZGVEdGQUxiUjRQNmR4YzFydTZDZU05THU0RHd5YnRQakNaN1VxSTNqMVNtcWFuR1pLQ19HalFVeWh0YV9DNnBMN0IwYkZObFVYaHVDR21VQjI4TjU0dmVfV3hxSFNrMm1jeU5kellESmdBd2hyQi04LUp4SFAzSTNoOXFUV3FraU9tNzZsbG5SOFFkM05HR3B4X1Bwb29hbUlzSEVwSFpSMzBEU19l?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "ericsson-2026-12-09-018",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Eurobites: Nokia tests digital-twin tech with SK Telecom, Nvidia",
+      "companies": [
+        "ericsson",
+        "nokia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.lightreading.com/virtualization/eurobites-nokia-tests-digital-twin-tech-with-sk-telecom-nvidia"
+    },
+    {
+      "rank": 3,
+      "event_id": "softbank-2026-12-09-006",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "SoftBank Perpetual Bond Spread Hits Record on Redemption Doubts - Bloomberg",
+      "companies": [
+        "softbank"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT3VuT3M4LU4tUklkVDdJcFVvRVdFLVFSYkRQNVhzLUl1d3hNQWVlUG5GcGVxN2gtcWVxV2RHUGcyWWNMM2JfWEI3LVhRMFFsSU1NVlZGR1d4am9sUEIyTjBRN0swQ2FWeHhQSmNrWm1OVUdhbV96VGNzVWRWaTJxNElWSWVUeS1saVg3NDdlc2RmamM4RjFNaW1BRTVCSE5UQWNpcmx3ajRLcXhaWVRPX0s1TlM?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-09-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "NVIDIA technology powers a virtual 5G network copy for testing changes before deployment. - Stock Titan",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbnhvVWYyeG9qcUE3cm5sN3RYX2tUNE5wWDFhV2VFc185WFhIMXNRc2xYRUVXLUoydjR0c3pLNHZRSkJtRkl4cnVTUnZJWlJvNzNfaHVxR0xVX25ZdUFRbUhQTmhoX2xEOEdrUEJVRDdMbEJ4c21RRjltYlBmQjlsczJ0Z2Z5TjVBUmgzbVNTSkpJczFRWFZHVzM5SnEycWZuYXIxT1VPQUNKNi1jc2dHd2FLdFhLeHdCcklZ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "ciena-2026-12-09-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Costco, Ciena On Deck Thursday As Membership, AI Demand Face Test - Benzinga",
+      "companies": [
+        "ciena"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdVNlRjZweUJIUXIxbW94a1NWRWE0dUVJOG95WjZmNTFFYm1neHJNWEhEakdjMFdERUFmdC1JbWVrd0EzTmNNM0RYX3o2b3ZpeTZnMVJYejlDazhnM2pyWHpfZjVpQ3VUY2kxNVhEVmYwT0VDTDk5MWNhSFJlMXptak8tck1vRmg1QVNSaGFDZzhfZDZxLWZTNmUzYjNqQlJ1MkVJWF9RMmRMNHZk?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 23,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "arpu": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "fiber_buildout": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 26,
+    "sentiment_distribution": {
+      "positive": 5,
+      "neutral": 18,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "american_tower",
+        "count": 5
+      },
+      {
+        "id": "nokia",
+        "count": 3
+      },
+      {
+        "id": "softbank",
+        "count": 2
+      },
+      {
+        "id": "ericsson",
+        "count": 2
+      },
+      {
+        "id": "verizon",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 23
+      },
+      {
+        "id": "fiber_buildout",
+        "count": 4
+      },
+      {
+        "id": "arpu",
+        "count": 1
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 297,
+    "dup_title": 178,
+    "too_old": 76,
+    "gate1_blocked": 2,
+    "gate2_blocked": 8,
+    "passed": 33,
+    "pass_rate": "27.7%",
+    "gate2_block_rate": "6.7%",
+    "gate2_samples": [
+      "Form 6-K NOKIA CORP For: Dec 08 - StreetInsider",
+      "Ciena (CIEN) Q4 2026 Preview: EPS Est. $2.08, Reports December 10 - AlphaStreet",
+      "Ciena Corporation (CIEN.MX) Seasonal returns chart - Yahoo Finance UK",
+      "Ciena Corporation (0HYA.L) Seasonal returns chart - Yahoo Finance UK",
+      "SBA Communications: 3 Key Takeaways for Long-Term Investors - Yahoo Finance"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 26 則事件，焦點為AMT、諾基亞、軟銀相關動態：「Telecom Network Modernization Challenges: 5G and Fiber De...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Telecom Network Modernization Challenges: 5G and Fiber Deployment Delays, Cap...（光纖建設、法說會、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Eurobites: Nokia tests digital-twin tech with SK Telecom, Nvidia（產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

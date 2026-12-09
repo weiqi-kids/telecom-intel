@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-09",
+  "total_events": 26,
+  "by_company": {
+    "ciena": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "tmobile": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "deutsche_telekom": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "softbank": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    },
+    "american_tower": {
+      "count": 5,
+      "sentiment_avg": 0.3
+    },
+    "ericsson": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    },
+    "nokia": {
+      "count": 3,
+      "sentiment_avg": 0.17
+    },
+    "verizon": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 23,
+      "sentiment_avg": 0.02
+    },
+    "arpu": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "fiber_buildout": {
+      "count": 4,
+      "sentiment_avg": -0.25
+    },
+    "earnings": {
+      "count": 1,
+      "sentiment_avg": -0.5
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
