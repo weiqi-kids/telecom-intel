@@ -1,5 +1,891 @@
 [
   {
+    "id": "ceragon-2026-12-10-001",
+    "date": "2026-12-10",
+    "companies": [
+      "ceragon"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "CRNT - Ceragon Networks Ltd Dilution - Finviz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yY2VJcHY2anZuMlF2OFFwUGoxY0pZN19IZXFaN2dURWIxSGVXdEh1T0xtNUdKQ2ttWFRPdnVxdGJyZUxzZUR0WF9nVURuUldhRnB4b1NvYWhHQQ?oc=5\" target=\"_blank\">CRNT ",
+    "sources": [
+      {
+        "name": "ceragon",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yY2VJcHY2anZuMlF2OFFwUGoxY0pZN19IZXFaN2dURWIxSGVXdEh1T0xtNUdKQ2ttWFRPdnVxdGJyZUxzZUR0WF9nVURuUldhRnB4b1NvYWhHQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-002",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Ciena (CIEN) Misses Q4 Earnings Estimates - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ1poZUNhTUNNZ09JdEtNNTBjajVmUjh0clB3RDZYTXpkMGFzRjZSZFdoNWFHVVRqVmh1WWdwcFZRRFJlVE5VT3lFVEZvazdCOERWejBnNGlaY1ZEa0RORnhDS2F4ZHBXaXFSWDlZOH",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ1poZUNhTUNNZ09JdEtNNTBjajVmUjh0clB3RDZYTXpkMGFzRjZSZFdoNWFHVVRqVmh1WWdwcFZRRFJlVE5VT3lFVEZvazdCOERWejBnNGlaY1ZEa0RORnhDS2F4ZHBXaXFSWDlZOHlvLXhsUlJ5NXU4MUVyNy1SZ1ZUcWRGeC1XVGlTc2hOWUtEbHB5Nnk4amR3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-003",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Ciena tumbles amid mixed Q4 results; company announces new $5B buyback (CIEN:NYSE) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGpFSXlYREpNc3BUbVFFcFczSW1BOXpsSEl6ZmxfSmZrOGZteW5COC1BM254dk15ZjhzTEw3SDA2MldDQTNZQVBtZDZCckVQLVIzdTg2eWxtYUtwVV8xSDJYRG9WUzFtNUZtLXRhQm",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGpFSXlYREpNc3BUbVFFcFczSW1BOXpsSEl6ZmxfSmZrOGZteW5COC1BM254dk15ZjhzTEw3SDA2MldDQTNZQVBtZDZCckVQLVIzdTg2eWxtYUtwVV8xSDJYRG9WUzFtNUZtLXRhQml6SFlvYkRnN19OcDdxalRFR25HMFpCNGk1U3Z1VFFIUHI5NmNuaUNYWEhUUERCRVBUd3oyeWxtQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-004",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Gold Down Over 1%; Ciena Shares Tumble After Q4 Results - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPNlM1VXVOcTJWRHNBYnBBUlFpZnBBOUV3bWs5YVY4RXlDRVJvcE9WTU1jLS0tRFZPQkJRRV8yMVUtRTB5dEh3MTZnQ0xHdmZHbUNnd1V1NWZOb3ZIZkVuTkVzUFAzNi1DYzhLcjFkd1",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNlM1VXVOcTJWRHNBYnBBUlFpZnBBOUV3bWs5YVY4RXlDRVJvcE9WTU1jLS0tRFZPQkJRRV8yMVUtRTB5dEh3MTZnQ0xHdmZHbUNnd1V1NWZOb3ZIZkVuTkVzUFAzNi1DYzhLcjFkd1doMVZvSlFQX3NxMVFZTlJRaG1MaXU3SlNNUENSZ09DWW1JTlN1VXp5czFGN0VRTHRWQ2pIRF9maTF1MGZYUnd4UDZxR0xOX1U?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-005",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ciena beats on revenue and lifts 2027 guidance, but earnings miss sends shares lower - Proactive financial news",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTXQxMzNCUm5wLWFjVzZIbFo4ZWRNSmhteTFGNWJfNjdfbHlhVTFOd2ZsNjhNSmFwUlF6N05QZkdnSWtUZV91MTVTeGE4OFdPS1JWT2VmWjJSZW9VdVRmN0FTZk1ndmJhY0RqZ0VPZz",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTXQxMzNCUm5wLWFjVzZIbFo4ZWRNSmhteTFGNWJfNjdfbHlhVTFOd2ZsNjhNSmFwUlF6N05QZkdnSWtUZV91MTVTeGE4OFdPS1JWT2VmWjJSZW9VdVRmN0FTZk1ndmJhY0RqZ0VPZzdDbElrRWcxa2Y5OHpSMUViQm1IM3VFbzdjZFJ5SUpKSUhpU0sxTl9iSnE0MDJZZXJtMUhYdDBaTnJjb0tLbU9IcC1rTHNSalB4MllPZ2k1VWFrTWlfV3hoZkxkcGFMdEdWTHpfcXBYSjA0LXpfQVNqMFpqc3p6VEhZcEE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-006",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "What Ciena (CIEN) Said on Its Q4 Earnings Call - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPYVh2ZDdUMmZkTUJYaEUzNWp1OGI4ekxuU0NyMGZEUTkzX0lZSEhqbDhIN2M3cWtvT20yTDZFRXVsLVdfQmF5aDF3SHk1c2hUc0ZFN2ZTdmI4aGJYZnhRbDhlZEs1UmpWQk4xZnNUVm",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYVh2ZDdUMmZkTUJYaEUzNWp1OGI4ekxuU0NyMGZEUTkzX0lZSEhqbDhIN2M3cWtvT20yTDZFRXVsLVdfQmF5aDF3SHk1c2hUc0ZFN2ZTdmI4aGJYZnhRbDhlZEs1UmpWQk4xZnNUVml3VTN5blc0UEVxOVZpN1FoZ3JTcjljdmhoM3ZFZUhJVzlZZmlpV0hR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-007",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Ciena Reports Fiscal Fourth Quarter 2026 and Year-End Financial Results - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2NSbGRBOWZZZ2lKVlZVUU5sSlVtczZTVlZULTdOTUpGbUlWZG5UQnZwN0dFbGdoUEZpQXRDMGplS0FzUHdFLXZCYTF1Y2xHMG5fb2plcFFOT19pZVRsbmxKbHNFbEZNY1lTcWhpMW",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2NSbGRBOWZZZ2lKVlZVUU5sSlVtczZTVlZULTdOTUpGbUlWZG5UQnZwN0dFbGdoUEZpQXRDMGplS0FzUHdFLXZCYTF1Y2xHMG5fb2plcFFOT19pZVRsbmxKbHNFbEZNY1lTcWhpMWMzNGVHdldtWTdPN3VjOWNaR1drRHloakF0bXd6WDdNTldtQ2NtME02dGFnd2FVZ0VxNXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-008",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Here's What Key Metrics Tell Us About Ciena (CIEN) Q4 Earnings - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOZWc3NlhNY0c3UUNENFc4RURsNzl0YUJQTFBhMERSNjhzNGZqNzRjQTYyUXdHSzE4dE93dU1lRlFpUnhfSlNLS2N4bV9nZ2p3RE5lb01xRTBpZXBjZ1lJZGU5c3NqSTdNUW1ibHlJWG",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZWc3NlhNY0c3UUNENFc4RURsNzl0YUJQTFBhMERSNjhzNGZqNzRjQTYyUXdHSzE4dE93dU1lRlFpUnhfSlNLS2N4bV9nZ2p3RE5lb01xRTBpZXBjZ1lJZGU5c3NqSTdNUW1ibHlJWGNuS3NwNHoxcEFjekw4OEZUUTVyNWpnWjlJTGZpRkZERm5UQm5I?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-009",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "CIEN Q4 Earnings Miss as Inventory Charge Weighs on Margins - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNdzRJVHNTd0VKcU9VejZFMWFmczYtNndKTHh5V1dBeVRub0RDVlAzLWtYRWl1RzlvTld4Z1dQRXZ3WU5NUFhBNkd6cTY3ZUdPV3ZLaDVRRXplX3EwaDlheUwweGpEdmMyand4Slo0WW",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdzRJVHNTd0VKcU9VejZFMWFmczYtNndKTHh5V1dBeVRub0RDVlAzLWtYRWl1RzlvTld4Z1dQRXZ3WU5NUFhBNkd6cTY3ZUdPV3ZLaDVRRXplX3EwaDlheUwweGpEdmMyand4Slo0WWxmUXlPTTNpSldHS2VrQ2JjRUxncEFEY1FkTnJyUnYwWjl2NXEtMmNXdm83NkU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-010",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Ciena Corporation Q4 2026 Earnings Call Summary - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGhncTF4STd5X1lCdThwallFaDVMb2J3V1dJVGZjeDhFaXdSOTlyQVN0YlhrSVdrWWFRWTZmXzB4Ylh1aFRhbWpTWDVRaEY4QjBXVkxWNUoxRnVvUzlDd00ySmtuT19BV29XOUwtRF",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGhncTF4STd5X1lCdThwallFaDVMb2J3V1dJVGZjeDhFaXdSOTlyQVN0YlhrSVdrWWFRWTZmXzB4Ylh1aFRhbWpTWDVRaEY4QjBXVkxWNUoxRnVvUzlDd00ySmtuT19BV29XOUwtRF94ZE1MZ29QOVlKR0tiWTFmb3N6YTd0NmdNMlE3WDM4djRHLU9UamloaDRMVGtFUnJM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-011",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Ciena Corporation Reports Fiscal Fourth Quarter 2026 and Year-End Financial Results Announces new share repurchase program of up to $5.0 billion - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOck1kbGptU2hXV1labEFJc1RFTHNEbklNM0t1VTFfcGNuMkdna1M3azhQZWxkZE1ySU1xVzAtQktBZEZ5WFRnSFNLejFLYWN6cXY3cmtrdkJ0WkJ3QV9FNkhkLXlhY21vVHBySEZMV0",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOck1kbGptU2hXV1labEFJc1RFTHNEbklNM0t1VTFfcGNuMkdna1M3azhQZWxkZE1ySU1xVzAtQktBZEZ5WFRnSFNLejFLYWN6cXY3cmtrdkJ0WkJ3QV9FNkhkLXlhY21vVHBySEZMV0tEQjBHZmJfSUtvMlRBU0Z2Z2NiRXpqUjVtclFzTHhXei1tOTBXdEtVY19XWVdIcXpYY3ZkZVQ2N2xiYmNJOV9vOWJxUDdFZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-012",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ciena Corporation Stock 12‑Month Price Target Cut to $472.15, Implies 79% Upside - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbHUxZVBod2lYQnFhUXlWWHBEajJlSXZJbWNzNnJLdzZkbTRWdkpFQkYzNC1GU1RUbjNzNzNLb3lSeERzQnBYdzNJREdNMlZwUVdWWTJzX29DaXNHdEJCamVuMDcwYnBsTXM2NjdGc0",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbHUxZVBod2lYQnFhUXlWWHBEajJlSXZJbWNzNnJLdzZkbTRWdkpFQkYzNC1GU1RUbjNzNzNLb3lSeERzQnBYdzNJREdNMlZwUVdWWTJzX29DaXNHdEJCamVuMDcwYnBsTXM2NjdGc0g5S1pNWGpoUzh3UWw4V0ptQTEzbWRxQUZGaVhWRmVTcTE0cnBIYkVOX1JTNUN5WWRrN3lna1FTSkJWRU0tRk44TU1YZk11Y0F3U0xBSnRfZEotRU54a2ZtRWRsX1BPYlloTDQyWXFB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-013",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Ciena Corporation 2026 Q4 - Results - Earnings Call Presentation (NYSE:CIEN) 2026-12-10 - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGhvX29lbTdiejJLTTA5c1FqeUYwdmx1OTc3UEdlbVRQV3FzekRnNVltVWVGaFdxZDBnazczb2o1bXN4Y09jZXZob2UwcUg2dUJIck54VFV5RTI2RGdIakM0dGJiekZjaUZraV91X0",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGhvX29lbTdiejJLTTA5c1FqeUYwdmx1OTc3UEdlbVRQV3FzekRnNVltVWVGaFdxZDBnazczb2o1bXN4Y09jZXZob2UwcUg2dUJIck54VFV5RTI2RGdIakM0dGJiekZjaUZraV91X0lZTzQySGFOVm5ybVVmdnFXZ1Z2NUphNFVHSGxpOE5TX1c5bDJ0bUFUWC1QaFJjM3BLbEIw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-014",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Earnings Flash (CIEN) Ciena Corporation Posts Q4 Adjusted EPS $1.89 per Share, vs. FactSet Est of $2.08 - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc1duUHJUMWZyNWNGS2U1TGE0N01VWEZUT0xXX1pYaVZtZ1hPVFpzNjZIc1RLZHdnZlRlY2tMNXhuQV9lMV9jN1YwZVFheGNZZG5qY1NMLTBPZnhIYmNNZFh6QkZsakZVa2JncmJ5VU",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc1duUHJUMWZyNWNGS2U1TGE0N01VWEZUT0xXX1pYaVZtZ1hPVFpzNjZIc1RLZHdnZlRlY2tMNXhuQV9lMV9jN1YwZVFheGNZZG5qY1NMLTBPZnhIYmNNZFh6QkZsakZVa2JncmJ5VU13ay02eHJRT3pwZ0hCVzZiRksxSXpMNWptWkhpWjNMNzZpZ3ZFbHZNZEJLT0RqQXB3UUZhbUtkOHhnZlg2WF9heTVDTGhtVXBidFVlRU9DZkxMdzEyTmNqNFFXVGFGTWl4RU1nODRVa3RycHBPbHl5bA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-015",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Own the iShares Telecom ETF? Ciena’s 11% Plunge Just Hit About 2.6% of Your Fund - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ29pUWNHcGExcmZWdzB5MmNEMlJPOXNpYlhPYnRCZ2JzNVd0d2FibG9KcnRUZkxXUzRKaUp5aEF0RUFiUFppSm1nR3h2TFF3Mm9acGM3X1QxZkxTNmtOblRheE1IVlFFZVRKamg2RX",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ29pUWNHcGExcmZWdzB5MmNEMlJPOXNpYlhPYnRCZ2JzNVd0d2FibG9KcnRUZkxXUzRKaUp5aEF0RUFiUFppSm1nR3h2TFF3Mm9acGM3X1QxZkxTNmtOblRheE1IVlFFZVRKamg2RXdEczFsdmFRQzJydXB3OTFDdUNBaHpxSFBqekI1Zk5JY1lSRWVRWG1UUjRZTzlBcVk5TEY2cUpNYUV2RGRfY2xuS2o5TkV4UGJ4ZWhGa2VrakN4UQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-016",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "Ciena Plunges 11.5% After B. Riley Securities Maintains Neutral - AlphaStreet",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXdrMHROdU8wYXdTWDI4cUlRRkI5MS1mMnJQWVpqZDhXOUVZWWxEM0NaUnROWXBuVktFM2VmTEE4TzhydXdxN29Zdm9uMUp3czJRVkVraXgtSGkwRDlJVkRydjZzNFI0TjA5R0NZVE",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXdrMHROdU8wYXdTWDI4cUlRRkI5MS1mMnJQWVpqZDhXOUVZWWxEM0NaUnROWXBuVktFM2VmTEE4TzhydXdxN29Zdm9uMUp3czJRVkVraXgtSGkwRDlJVkRydjZzNFI0TjA5R0NZVElEOTNsV2VXU0p3dVBTX1hPVjFsN0JGaTlVbmdESUJDTTBFUjhrdUHSAZYBQVVfeXFMT0F3azB0TnVPMGF3U1gyOHFJUUZCOTEtZjJyUFlaamQ4VzlFWVlsRDNDWlJ0TllwblZLRTNlZkxBOE84cnV3cTdvWXZvbjFKd3MyUVZFa2l4LUhpMEQ5SVZEcnY2czRSNE4wOUdDWVRJRDkzbFdlV1NKd3VQU19YT1YxbDdCRmk5VW5nRElCQ00wRVI4a3VB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-017",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "What Ciena (CIEN) Said on Its Q4 Earnings Call - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbGZjWlF2TFBFU3NhcEstc2lFR19TTVQtc2dsbjY2U2ViTEhad2ZHY19rbV9abnljdkVkdUlNUnFZckxMcEZ1aWp6LUhzbGhMdHZWMFB6M2pfLVNFMzZEcFN3V3gxdzljQTZaUmxzYm",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbGZjWlF2TFBFU3NhcEstc2lFR19TTVQtc2dsbjY2U2ViTEhad2ZHY19rbV9abnljdkVkdUlNUnFZckxMcEZ1aWp6LUhzbGhMdHZWMFB6M2pfLVNFMzZEcFN3V3gxdzljQTZaUmxzYm53eWptaXg3MHFhMm1GTEpEcUNpMWF0RFBvLXZxN1I3QmxnWXQ5a0dsMkYxQl9Uek1TX0ppd043bmk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-018",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ciena Gears Up For Q4 Print; Here Are The Recent Forecast Changes From Wall Street's Most Accurate Analysts - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwJBVV95cUxPZ2gyX3g5TXpnQjdwZm81cl9WOWdEVHktWDVZZlBwYlM4OUhnQmF4dVFBTEVZeFh2bzFRNWRpdFdIekpDRXRESUYwTENsUjJEQXFGQkt3VDJ2dmxPUXR3RDFIa3RNeXY4clRKUWtORl",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZ2gyX3g5TXpnQjdwZm81cl9WOWdEVHktWDVZZlBwYlM4OUhnQmF4dVFBTEVZeFh2bzFRNWRpdFdIekpDRXRESUYwTENsUjJEQXFGQkt3VDJ2dmxPUXR3RDFIa3RNeXY4clRKUWtORlVtaFVtWEVaQ2tiUHV2TmNSdDFpOWRuQ04xR3J1RFRZeEs5MktNaWllWDBTRGNJYVFDQTEybjVkaGhfcGozYzJpeTl2WW9MLVBna0VPRGp6ejE2eEtQUHlGZXNhbXdIRVBPNmN2M094MTVGZ3c4cnlaSXFnZFNuVW9ZT2hMNzk3cXVyTnZDTmhEVjdPLVRUMzZmemdSNFNzal9ZdU9RN0Rr?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-019",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Ciena Corporation reports results for the quarter ended October 31 - Earnings Summary - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNT25xY2VNdE0wdExhcXZkNEF2RmF0dE8td3pzYlNOVktQU3JXZHhTeXp6X0hyb3lDTlhwWnZvU28wUk5YM3ZCNEtCamZKa1FZSGJfbmJocXZLOHRsUndnZjdfR3hDNEtoNi1qVzFTUk",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNT25xY2VNdE0wdExhcXZkNEF2RmF0dE8td3pzYlNOVktQU3JXZHhTeXp6X0hyb3lDTlhwWnZvU28wUk5YM3ZCNEtCamZKa1FZSGJfbmJocXZLOHRsUndnZjdfR3hDNEtoNi1qVzFTUkgtcHg4TFlUUllXTU4yWllpYXV2aklRMzdPWExza3h2STBvbDdJcFVFQUc2SzZhYTRGTjBidjQ4NDg2THVoNUFBSWROUjdqYVg2Q0ZrSHVjbEdDd0FBbEFkZXFrSmFtOFlHU0VZMnU1NUtWU2cxZTNfTzBfOV9Dc0Fj?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-10-020",
+    "date": "2026-12-10",
+    "companies": [
+      "american_tower",
+      "sba_comm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower Has More Than 3 Times SBA’s Communications Sites, but Bigger Isn’t Necessarily Better - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQdl9NNTU1dnRTNURBR2RmUVRYREZuaHlmMXZEbG1VQmZMR3FmbFEzNXFjN1VyQkhUQkRST3hwV0tpekhCRXVVd016ZEFNVnhHZ2FaekpXZHNTWXRYWldVN0duTV8xWkw1TG5DcDBiem",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdl9NNTU1dnRTNURBR2RmUVRYREZuaHlmMXZEbG1VQmZMR3FmbFEzNXFjN1VyQkhUQkRST3hwV0tpekhCRXVVd016ZEFNVnhHZ2FaekpXZHNTWXRYWldVN0duTV8xWkw1TG5DcDBiemVWZTlHMkpGcXJmM2dpdHRpTG5tZEYwRlU3MmpnOV9VZFRPa1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-10-021",
+    "date": "2026-12-10",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "American Tower Sees Growth Rebound as DISH Drag Fades - Inside Towers",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQVm5OTXRDcjVFUDBtUGk5MkxhVnVhM19TenhQZndobHdHNEZ6cVlSeGxlVVRIbUwxOVEzRHNKUXBfeUFLbGU5eXVNQ0dXblFuRENBSnhvajlZckZ4TmxXbVoxNTB4SVFQWnd4SEFBUz",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVm5OTXRDcjVFUDBtUGk5MkxhVnVhM19TenhQZndobHdHNEZ6cVlSeGxlVVRIbUwxOVEzRHNKUXBfeUFLbGU5eXVNQ0dXblFuRENBSnhvajlZckZ4TmxXbVoxNTB4SVFQWnd4SEFBUzE5MXMyTE1iSUl5dldNMW1vV0tUd2JJZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-10-022",
+    "date": "2026-12-10",
+    "companies": [
+      "american_tower",
+      "sba_comm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower Has More Than 3 Times SBA’s Communications Sites, but Bigger Isn’t Necessarily Better - The Globe and Mail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwJBVV95cUxPblhnQzlzems0VG9rUGd2Zkx2QkxuR01ONjhCR2VPalNiY3lSM2VESDdJSzNFeW5CaktWV3JXN0JQemluTDVVQl9ZNTFleEw3QjFyZHc4U19PMFM5cTR0a3dMMDdsZi1maWlLS2FuUG",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPblhnQzlzems0VG9rUGd2Zkx2QkxuR01ONjhCR2VPalNiY3lSM2VESDdJSzNFeW5CaktWV3JXN0JQemluTDVVQl9ZNTFleEw3QjFyZHc4U19PMFM5cTR0a3dMMDdsZi1maWlLS2FuUGpBb1RUQjFHaFpFeXFCaFNPOUNKVzhJeUpPWjZUaXBsc3RDVTZZM3ZxVTlMZ3RxbXlidzZabGFpeHBmTUhRVTZKSks1eU1heGRmX0hYSmt4NWxBQWFybk1kYVdab280cFdQcUhhcURhaWZ0b3E4ekVWN2d0TEo1b1gzVHVQLXRYZnVDRW56c2h1SWxqU0lEbmRIUGNQaXhOdHRNYmdvSGFN?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-10-023",
+    "date": "2026-12-10",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower well-prepped for European telco mergers, says chief - Telco Titans",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNY0ZCUG84TTZ6OER0a0Vlc1FUX1VnRWxGZHRGaHBzNmh2bWU4TW53bXFtVDFNLWh1UFYyUTBPbFBGZE85YzdkcGJGeGd2aTVaSjVNX3ZYdkVPQWowdjIwSERWc0xibG9XX0FvbTdPdk",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY0ZCUG84TTZ6OER0a0Vlc1FUX1VnRWxGZHRGaHBzNmh2bWU4TW53bXFtVDFNLWh1UFYyUTBPbFBGZE85YzdkcGJGeGd2aTVaSjVNX3ZYdkVPQWowdjIwSERWc0xibG9XX0FvbTdPdk5mQ09pbVRBcXdBVnN4NV9GUWpCWk5YNlV0TE11cTc2UUp5dGg4T3FJbDdRVVhFcnU2RDJBd3d2S3NMRXRFM0FyMUhaWXhzV3dHc3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "crown_castle-2026-12-10-024",
+    "date": "2026-12-10",
+    "companies": [
+      "crown_castle"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Crown Castle on the Rival Threat: “The Short Answer Is No.” Tower Bears, Take Note - TIKR.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeUpnMjZiTVNjWG5Jc25QZU95X185dWRqanFMRXJpQ0hCNlo1alBEa241aVFjaXY4bERKNERTMThrTWc0ZkRBYllQQ3k0X3BKZDRZWlBveXdrNXZhcHd2UjdwSEZaZ2dEQS1xbXpEM1",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeUpnMjZiTVNjWG5Jc25QZU95X185dWRqanFMRXJpQ0hCNlo1alBEa241aVFjaXY4bERKNERTMThrTWc0ZkRBYllQQ3k0X3BKZDRZWlBveXdrNXZhcHd2UjdwSEZaZ2dEQS1xbXpEM1NiYjZxNU1JeWNEaDZKWWdWS2swWWZwWnFpdlVORmlPeWF2VllsazFtN043WWFPNGNvcXBfSTJjbmNBd0xZMlBWaDNiY0xieEI2eUluZGFmZDR5aExxOW5VUmJoME1vT2lqZWMzQUg0THhpSF9I?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sba_comm-2026-12-10-025",
+    "date": "2026-12-10",
+    "companies": [
+      "sba_comm"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "SBA Communications appoints Nicki Palmer to board, effective Jan. 1 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxORHpTYkh3M1FydFg1RUNDQlNMQ1ZhNWx6T0I1Q3dIc3k2MGdMMFJUeDN2dDRYM2xwYkNMcm12SEFwRUYxLWJYSEpSUHJyVFMxc29zdm56STF1TWUwQllJS2JJV3o4REQwZkJNMUJwNS",
+    "sources": [
+      {
+        "name": "sba_comm",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHpTYkh3M1FydFg1RUNDQlNMQ1ZhNWx6T0I1Q3dIc3k2MGdMMFJUeDN2dDRYM2xwYkNMcm12SEFwRUYxLWJYSEpSUHJyVFMxc29zdm56STF1TWUwQllJS2JJV3o4REQwZkJNMUJwNS1BNHk3ODhCZnFjV2psX1RtZHFqb0F1Y2hPSFhYRGhBdl9uaVd3c04teU9zTlZrbW5SZkxwZHZFaDA4QmlTbGQyMU13RFNWU2lSTVBBLTFwLUFWbVJjckE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sba_comm-2026-12-10-026",
+    "date": "2026-12-10",
+    "companies": [
+      "sba_comm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SBA Communications adds telecom veteran to its board By Investing.com - Investing.com UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPLXA3VXItUEZMQ1dlX2NEamRueXlwT3YtVE1BQkZDMXFTMjZMUTFQUkp3cDA1SnltUlowOTY2c3JObnhSVlFMQnRBRzQ1cFhUdGdpeFB4TWJYVjFiN1JzYUdsNVNxbHkyRnhpNjZ1NG",
+    "sources": [
+      {
+        "name": "sba_comm",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLXA3VXItUEZMQ1dlX2NEamRueXlwT3YtVE1BQkZDMXFTMjZMUTFQUkp3cDA1SnltUlowOTY2c3JObnhSVlFMQnRBRzQ1cFhUdGdpeFB4TWJYVjFiN1JzYUdsNVNxbHkyRnhpNjZ1NGluQ1FCRzdNNDQ1UFZQVkl5YjN1WDRTLU9oRk16cDVUblRnTmhKYmo0QWE5cXVqMVlVSVlCUVdUMmpidFVJMWI0TkN6WQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sba_comm-2026-12-10-027",
+    "date": "2026-12-10",
+    "companies": [
+      "sba_comm"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "SBA Communications Appoints Nicki Palmer to Board of Directors - Quantisnow",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXcwbXl1VGgwSV9IWnA2bmNYVnNtRm9ZeDBWOEJHUFFvUGlQazJUWWVXZTZDRTdIM2dpS1BMaE9fM2t0WDZZZWQ2UVNWcENfbUhKbHgtZmtfay1TbWxSdU9POVgtVWNrVjVvcUkxWE",
+    "sources": [
+      {
+        "name": "sba_comm",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXcwbXl1VGgwSV9IWnA2bmNYVnNtRm9ZeDBWOEJHUFFvUGlQazJUWWVXZTZDRTdIM2dpS1BMaE9fM2t0WDZZZWQ2UVNWcENfbUhKbHgtZmtfay1TbWxSdU9POVgtVWNrVjVvcUkxWEJrMmhPV1RGa2dXSGt5TUs1akthUVBmY2ZaMDc1c3NUY1p0Q0t6Zi1sLXEteEFFTldfaEVj?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sba_comm-2026-12-10-028",
+    "date": "2026-12-10",
+    "companies": [
+      "sba_comm"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Form 8K SBA Communications Corp For: 10 December By Investing.com - Investing.com Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGx2ZW1DSkdUNzUzcS1nd0RaT2Z1c21NbU9UVjFCdmZHMnNtNV94VWZYYk5NRHVnSE1CSVFsOWQtNWhSSzBtX0tjVWViZ1lmV3hCRGU5NHVET21TU25hMFhkcktya1hsWGdmenlheG",
+    "sources": [
+      {
+        "name": "sba_comm",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGx2ZW1DSkdUNzUzcS1nd0RaT2Z1c21NbU9UVjFCdmZHMnNtNV94VWZYYk5NRHVnSE1CSVFsOWQtNWhSSzBtX0tjVWViZ1lmV3hCRGU5NHVET21TU25hMFhkcktya1hsWGdmenlheGtfRDBxWGI1VTJGTE1HZFViOHAyVGlmR0FveGtCUlFnNDdvaGtNOXdKTmlrZlhrZTF2MUtkeHJYWm5fUlVL?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-029",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Carr cheers court win in FCC TV ownership rewrite",
+    "summary": "FCC Chairman Brendan Carr celebrated a court's denial of a cable industry motion to shoot down the agency's change to national TV ownership rules. #pressrelease",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/regulatory-politics/carr-cheers-court-win-in-fcc-tv-ownership-rewrite",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-030",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "fiber_buildout",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Amazon Leo to ride Relativity's 'Terran R' rocket for 70-plus launches",
+    "summary": "On the heels of a similar deal with Blue Origin, Amazon Leo has secured an agreement with Relativity Space that provides key launch capacity for deployments of broadband and D2D satellites.",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/satellite/amazon-leo-to-ride-relativity-s-terran-r-rocket-for-70-plus-launches",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-031",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rightfiber hires two SVPs",
+    "summary": "Rightfiber, the operator resulting from the combo of Ritter and Great Plains, has hired Lana Frank as SVP of marketing. Former gFiber exec Emily Trapani has joined as VP of residential sales. #pressre",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/broadband/rightfiber-hires-two-svps",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "verizon-2026-12-10-032",
+    "date": "2026-12-10",
+    "companies": [
+      "verizon"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Verizon debuts Intel's Granite Rapids for 5G with Samsung",
+    "summary": "Verizon goes live with Samsung's virtual radio access network (vRAN) running on Intel's Xeon 6 processors, known as Granite Rapids-D, ahead of US rivals.",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/semiconductors/verizon-debuts-intel-s-granite-rapids-for-5g-with-samsung",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-033",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Eurobites: BICS agrees to buy iBasis for €107M",
+    "summary": "Also in today's EMEA regional roundup: Telia and Lyse merger faces scrutiny; Vodafone and Orange look at API-based number verification; who's in the quantum sandbox?",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/operations/eurobites-bics-agrees-to-buy-ibasis-for-107m",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-034",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AI speeds up attacks but doesn't change cybersecurity basics – Orange",
+    "summary": "While AI makes cyberattacks faster and cheaper, and causes issues like the recent uptick in malicious activity involving agentic tools, it doesn't change the basic principles of cybersecurity, Orange ",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/security/ai-speeds-up-attacks-but-doesn-t-change-cybersecurity-basics-orange",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-035",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BICS to acquire French wholesale carrier iBasis",
+    "summary": "<a href=\"https://totaltele.com/bics-to-acquire-french-wholesale-carrier-ibasis/\" title=\"BICS to acquire French wholesale carrier iBasis\" rel=\"nofollow\"><img width=\"768\" height=\"512\" src=\"https://total",
+    "sources": [
+      {
+        "name": "total_telecom",
+        "url": "https://totaltele.com/bics-to-acquire-french-wholesale-carrier-ibasis/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-036",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BICS to Buy iBasis",
+    "summary": "Today we have some consolidation in the voice and messaging space. BICS has signed an agreement to acquire the wholesale voice carrier iBasis Group, creating a global powerhouse in voice, messaging, I",
+    "sources": [
+      {
+        "name": "telecom_ramblings",
+        "url": "https://www.telecomramblings.com/2026/12/bics-to-buy-ibasis/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nokia-2026-12-10-037",
+    "date": "2026-12-10",
+    "companies": [
+      "nokia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nokia and SK Telecom use digital twins to test 5G networks - Telecoms Tech News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQSVlQRGhGM1dEdDhPWVdWYWxleERRdzhzVzFTQUtRelphOWZfZFhkWUJvUy1kd0E1Y0t4ZWNGN3l0bmNDWGJGRVRidTY4QkxuN20zNjJuX3J0YzBkOUc4T05LUERsT0c2dzgyQ3BCbk",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSVlQRGhGM1dEdDhPWVdWYWxleERRdzhzVzFTQUtRelphOWZfZFhkWUJvUy1kd0E1Y0t4ZWNGN3l0bmNDWGJGRVRidTY4QkxuN20zNjJuX3J0YzBkOUc4T05LUERsT0c2dzgyQ3BCbkxfLWdfUkVqQmRMRGdsR1VxTTZBY25kUzA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nokia-2026-12-10-038",
+    "date": "2026-12-10",
+    "companies": [
+      "nokia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nokia RAN Digital Twin: 3 Firms Model a Live 5G Network - shattered.io",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVJ5RVNMWkNUSWpaTnVEWi1ZZDNQVlQ5SkhpSGhwdWgxbVlSa2lSOVdOTDdDNUw4WXdEcnhndDA4Q2ZhYTlTbDR2dXRTNFJPNmdJajRkejl5UVFLVkt1R3BtNldSdFJJNHpJUWNNWk",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVJ5RVNMWkNUSWpaTnVEWi1ZZDNQVlQ5SkhpSGhwdWgxbVlSa2lSOVdOTDdDNUw4WXdEcnhndDA4Q2ZhYTlTbDR2dXRTNFJPNmdJajRkejl5UVFLVkt1R3BtNldSdFJJNHpJUWNNWkphUUxKYTlOa3hwOVVJSGswSWRvcFVHZHN6LVBkM2J1UFNmc2w1eTlTalQ1TnpEYjd4cDg2UlZ3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-039",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung demonstrates physical AI applications using AI-powered 5G networks - Telecompaper",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSG9YVUJ2YmVMc1FVbXZWQ052UzVMZWFWZFM3c0JaQnQ0b0hERGRGODZXczkzVC1vM1g1dEdxV3I5c3pZX1BrWE1nS2NRb1UxSnRheHMzWXA5eGpiT0RhaktITzRrV2tuRjFkRjJqRl",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSG9YVUJ2YmVMc1FVbXZWQ052UzVMZWFWZFM3c0JaQnQ0b0hERGRGODZXczkzVC1vM1g1dEdxV3I5c3pZX1BrWE1nS2NRb1UxSnRheHMzWXA5eGpiT0RhaktITzRrV2tuRjFkRjJqRl9mRHRNWWZaMnctTUIyelBQOWhtNi1aWGF1azE1X2Q5V1VfV2RyN29Ya1hXSTlvMjhva0ZTb20ycVBpNE02dEtSZDdIR2FpYzA2?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nokia-2026-12-10-040",
+    "date": "2026-12-10",
+    "companies": [
+      "nokia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nokia, SK Telecom & NVIDIA Advance AI-RAN and 6G Development Through Network Digital Twin Collaboration - The Fast Mode",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYjV0RnNLWFFGb2FzYWNzcW5Qam1IbG41YXhLWkMwWjJST2VDdWZ1cFIzSnZSZkEtMkw4UnZYeVNpbDRfS01hVVVVNTdTY0ExNjE5LUo5MGo0am1Bc0dGWThfWkxxSjNpOWhiZTg4M0",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYjV0RnNLWFFGb2FzYWNzcW5Qam1IbG41YXhLWkMwWjJST2VDdWZ1cFIzSnZSZkEtMkw4UnZYeVNpbDRfS01hVVVVNTdTY0ExNjE5LUo5MGo0am1Bc0dGWThfWkxxSjNpOWhiZTg4M0tPVkJlOWE5NWdqY3dJRk0xVjJjRmQ1MFA3TUdIRmdtSXV6cy1FTmYxdjhqblhGWlpPNDE1TkFnUzZKQVdaYkNmRW1iVXBURTBDQzB0R29WcFZhQzhWdG1pRzc1MS1DY2RXQU9iTXdDVW5XZWhvS0VvUVBTaXM3ay1kbzVN?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nokia-2026-12-10-041",
+    "date": "2026-12-10",
+    "companies": [
+      "nokia",
+      "ericsson"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Ericsson Expands Swisscom 5G Deal to Italy, Challenging Existing Network Vendors Nokia and Huawei - TelecomLead",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYWxpVlpHdW5hV0lWOThibXpSTjktTlpPSHdsWmtLSmtxN1pscW1nMG52dGNySlp0VDBuWjhjUzM5YjRnRXR0WDZlc1FCM0w5S21UV1gtNDZXRTdqbWVMU1ZFZ3BWYTNJMHJpZGM2RV",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYWxpVlpHdW5hV0lWOThibXpSTjktTlpPSHdsWmtLSmtxN1pscW1nMG52dGNySlp0VDBuWjhjUzM5YjRnRXR0WDZlc1FCM0w5S21UV1gtNDZXRTdqbWVMU1ZFZ3BWYTNJMHJpZGM2RVF6b2REMk5qRDlBdUJzaFJnSjdxVFVYQVBCREZ5b2h2dVNEcWJRRTVGWVFERHJ6VkVpdzlYTGc0WklvSmZQTm5mSDFDbFVIMmFPLVhwV2hQVXVkUjdNVnJ5ei1wVGhPTGh6dnpiS3haNV9JdnlEU0HSAeYBQVVfeXFMUHpseElBa19RaHBBTjRmSm44MzRRYlZtazNLWVRuYWk5enJfMU9RbS1lNUxuMHZtbkJrQVdwOFRqM1BobnFGQ1Ztb2hMQlBZNWxVNUxtUExBSm9xSTZVVjJFTFNWU05nYVNTZmswbjJKS3JyeGh0UG93ZV9jZEs0TzRtdWFSWWdoUDk5aHVtMWllcVpKdzlKTmswdmVIWVR2T0prMHB2bmRiVVR6QlhfTEhubzBLTUgyXzNzOURuUUItUTV4T3kxZ1FxUFU0U1NDbS1VaGRoaDF6OWFRcEpfWFFEZjJXdHc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nokia-2026-12-10-042",
+    "date": "2026-12-10",
+    "companies": [
+      "nokia",
+      "ericsson"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Telecom news: Nokia, SK Telecom, NVIDIA, Africell, Flytxt AI, Ericsson, e& UAE - TelecomLead",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVm0wMWVocDRMdUI3VTJTYVVxenQ2cHV2X2FsZVp6RUtZUGhFeF91RllEN3hkOFJkUUlvM1N3ZjhScDVHdjN4SkFhWXpqZ3kwYm13d2VWTTVzamhIY1RxYURQekdxZG9WMzFBbVhKRT",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVm0wMWVocDRMdUI3VTJTYVVxenQ2cHV2X2FsZVp6RUtZUGhFeF91RllEN3hkOFJkUUlvM1N3ZjhScDVHdjN4SkFhWXpqZ3kwYm13d2VWTTVzamhIY1RxYURQekdxZG9WMzFBbVhKRTgxV0g4MExfaGFwQjZ5cTgzcm42eEZzT29LRVp4eHh1VDZLeTVxekN5WkdlazVZOXJJSzlmOFd6M09nd9IBsgFBVV95cUxOQjdhQkR2TkVDbG0zMkJheGdPTDM5N1pQZ2JQMmVNTDJQWGx4bVBQUWdkUXlJOFFtVTlSU05UcXZHYzUwUDRFYlN3MHBGb3pzQnM5TGtHQVo5cjR4b3BYN0RSeUl6NjhJODVudjFMRnRQVkh1b3lnN1RjYW01X2VEWkNIcklaTklud19NVk4yU05FRmRydXZLVU5Tc2ZJbC1lZEkyS3NtZkx2WDNPMG40U1dB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-043",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Reliance Jio Leads in 5G Download Speed, Airtel Excels in Voice Quality in TRAI Rajasthan Network Tests - TelecomLead",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN2RVN2pFd3FYT3Bkc1dCTnR4Q2FiNXU4SUpQOFAxZFdKV3AyRm83MEEtZ3RPa2pYLTBfX3RKT3V4bklYSUJZX3ZjQzlxYW1MWUxNanlpOVliRUtISTV1Vzg0OFJzVzlGZ0J4WHFmYV",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN2RVN2pFd3FYT3Bkc1dCTnR4Q2FiNXU4SUpQOFAxZFdKV3AyRm83MEEtZ3RPa2pYLTBfX3RKT3V4bklYSUJZX3ZjQzlxYW1MWUxNanlpOVliRUtISTV1Vzg0OFJzVzlGZ0J4WHFmYVFYeWc1NF9oLUxORDlRMGk0cGFPY21aSnFOd09ySjJyVXZrVnFHTWRMNEVFYWJVMVJ0amJQY3JpVkp6dnMtOU5NYlBsUjYxNXVBNlJKVUNTYnllTjMxWEpXUThsY0dpdW8wbmtOeWFTZ9IB3wFBVV95cUxNSy1SMmN0WDM2dWs4TzNVT0tzLTc4Wmk3aGJlRjVmRGJyaGVleVdGTjBESENiZGd4QWxsM3BDX2J6OTAwcHY0YlpaUDluV3FmOHpfVk5zdG9tNldUVmZRVlVjcF9RTzBzM05weVEwVHk4eF9HNGJaNEhUWmZSemEtcXJxRUZ3R0xhc1lsamo0QThhNWFHdFJpZEpqSDJTSG1NdE9DNkJ4SjhHOWw3cXYwUGYyUlJXMEVjZEJZYXJQd3d6V3czWVhocmpsclI4c0p1eFhGdk1BVEJVV2NqNEhn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-044",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Bell sells 15 per cent stake of Northern telecom company to Indigenous investors in Nunavut and Yukon - Penticton Herald",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPemRIWnVHTV85aFpNOVhybkdUNlVReHgwLTBZZFgwUXpLNWF6ZV85V2h5a3d3U1MtYVZqaFBlMnFKMlpMeVVSdFdlNUluUm9VYTZBSU1JLTdnY2RxcE5JbFpHYTc3SlhmYXpWU2lHLS",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPemRIWnVHTV85aFpNOVhybkdUNlVReHgwLTBZZFgwUXpLNWF6ZV85V2h5a3d3U1MtYVZqaFBlMnFKMlpMeVVSdFdlNUluUm9VYTZBSU1JLTdnY2RxcE5JbFpHYTc3SlhmYXpWU2lHLS1KY1pfQUp1enNRSlVjVXJHZTd5UTZBV25ZOThyRlV0NWc3Y2pJZmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-045",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kuwaiti watchdog CITRA hosts US embassy representatives to discuss telecom sector opportunities - Telecompaper",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOURmOW4yTkFPMEFfVzhnZlVzVjgzcEV2LU1fQmN4UlNxaDhlUzNwWncyNmdNQ3o1Rlg2bjZGam5QbEt0aDNTbFFiaVJXWHpEVmJTTEREcVNEUEZPVjRmRVMycUJVb0JGVnI1RVZISy",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOURmOW4yTkFPMEFfVzhnZlVzVjgzcEV2LU1fQmN4UlNxaDhlUzNwWncyNmdNQ3o1Rlg2bjZGam5QbEt0aDNTbFFiaVJXWHpEVmJTTEREcVNEUEZPVjRmRVMycUJVb0JGVnI1RVZISy1ialFQUVZ5b2ZUUFBjTl9UbWpvMEx0Q3ZnLWRKV1BlS2M0WE83YlpWR0prY25FMHFKc0R5QXdPUkVTdzhWeFNWcEFfVlE3NXhIRnpqU0IyVXlaVktxa3F0aDdlby1sdzlWMlBxZA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-046",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Senegal Telecom regulator engages SONATEL and YAS on regulatory reforms and industry challenges - Tech Review Africa",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOTXh3Mno5SEo0M05zd1RxRF9Ma0Ezc01zeHFJTnFKdEpFNVdUS3BONl9rLS04U2pTdElRN1c5aENCWFpIaDFoNV9tYWdvb1ZmZlFsR3BnMjM0Vi1POTBES1kwOVhyQTZKRXlITHFhZ0",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTXh3Mno5SEo0M05zd1RxRF9Ma0Ezc01zeHFJTnFKdEpFNVdUS3BONl9rLS04U2pTdElRN1c5aENCWFpIaDFoNV9tYWdvb1ZmZlFsR3BnMjM0Vi1POTBES1kwOVhyQTZKRXlITHFhZ0lpNGZYZGhlcjlaYzBOTy1VeTBIdnZUNV9BeXN5a2lMQkZVTlNiUTBRdUdXLTJEWGhLTHNZc2hNdEdBUUpJU2trQ1VmWjRBZ2EzbERPSXdZY1JfZXAzS3prWml6ZTJCVms?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-09-001",
     "date": "2026-12-09",
     "companies": [],
@@ -496,6 +1382,66 @@
       {
         "name": "google_news_telecom",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZjdUTWtIN18zd1Z3OXJDTEpqRklzYS01amQ5QXVuS3FSWE9UeU1IUTRWMVJSajZEMzFoOEd5UlRNdTU4eFB1aHZRcGx5ckI3NnpTXzhwWTdZY0dLblZTSmREeEpFeUJnclYwMldxNXV4Ri1FYW9ydDY2Nm1RNkV1WGZUNmZoR3JIVEtWY2RiZ1NRSXUwakI3cFRBaldNZE1ldllFOVdFZTg5V1ZkYy14YWU4LWtEaXZxejBwYVBEWjNubEtKcExMQ0ZVZnVPbmxpN3phb3N30gHbAUFVX3lxTE5sanByOExuT3paWDdBMHp2UDZabnV0bUdTWjFwTjlsTFpIbHh3OGdJMGJ6V3M1bXFJdnpadWxPQ05IeU5Ua3BDa1BhMFB0ZTBBN2hhb0NvZDZYUkp3VTQySkdITDdtWkxpbkRnOC10MHNrcU9HSGp6WTRtOFZiYUR1MTdWU0VKMGkzd3hfUHZYdmJPb3FBcWFkNi1IUk4zUWkzc0lmT0NDbGlLMnBUbmZyM2lLcnh1UXlidENJN29kMVQwS2YweHBPQ1AzU21aTFhGREY3R2d2V0dUdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nokia-2026-12-09-027",
+    "date": "2026-12-09",
+    "companies": [
+      "nokia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom - Stocktwits",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxNLVlhV0Q0RDFhQVBqZFBFQXhsNGEwZkdpb3ZMZFpLRDAzeFI5UlFzT1BXenJmZWw3dkZ3dE1OUldrNV85LUJiMzV4WDFBLXVwR29KUi0zbk54MGQwWmJMd2xiZEV4WUp0Zm43am1GNm",
+    "sources": [
+      {
+        "name": "nokia",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLVlhV0Q0RDFhQVBqZFBFQXhsNGEwZkdpb3ZMZFpLRDAzeFI5UlFzT1BXenJmZWw3dkZ3dE1OUldrNV85LUJiMzV4WDFBLXVwR29KUi0zbk54MGQwWmJMd2xiZEV4WUp0Zm43am1GNmM3RW1kXzg5ckZjNG9hRTBBb09wcTFPZ1RYQ2FrYVY5YnJ1dzU0TnBjRTRQR1JsZUc3Slc4ck1wZkJsbkQyMEhhSkxtZDM3dE5GM0xvX0VycVVpRXB6V2RzdmlfZzdta2R1MGg0T0t2dVQyRXdzamJsUWJwRnJMLURnUl95RE9XcUlUeWtTdmVhcUZ3bFY2YTNhZkhmZQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-09-028",
+    "date": "2026-12-09",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "American Tower Sees Growth Rebounding in 2027 as DISH Churn Fades - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkk0NmFwd05QaU1keDlONFYyMXBjSnBlMjZlb3p0QnNwazVlRU9sR0pyTk56d3JBSXFPNXJMb2V4WnEtTUtmMnhTU0JKeUNIV0NiZFNpMXJ4ZVFQQlRscEd6em53bVpZdWJmMHI0OF",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkk0NmFwd05QaU1keDlONFYyMXBjSnBlMjZlb3p0QnNwazVlRU9sR0pyTk56d3JBSXFPNXJMb2V4WnEtTUtmMnhTU0JKeUNIV0NiZFNpMXJ4ZVFQQlRscEd6em53bVpZdWJmMHI0OFpXUXpqazdFeXV1bDZlWDBPMWZhbXJZMEpVZTdwZS12ekNLZ25Wbk40VWkzYmxXUG9lLUVrbEdJNEFXOFpURFlLUXFBeENXcXdnZk9nMU41WGkzUUdt?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nokia-2026-12-09-029",
+    "date": "2026-12-09",
+    "companies": [
+      "nokia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nokia and NVIDIA digital twin tests 5G changes before rollout - Telecoms Tech News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNZDFpQ184bWlGZnIyZWFRRmxQdUxzaG5ZR2xJa1Z6a3ZCSkNGYWltMVh0T2NwaXpUbGxva2V1aG1xNDNFNnlNQi1lQ0tJdV9EUjZxeGlMYUV4WHNkU1NEa1RQbU96eU84LTdfSEhWZ0",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZDFpQ184bWlGZnIyZWFRRmxQdUxzaG5ZR2xJa1Z6a3ZCSkNGYWltMVh0T2NwaXpUbGxva2V1aG1xNDNFNnlNQi1lQ0tJdV9EUjZxeGlMYUV4WHNkU1NEa1RQbU96eU84LTdfSEhWZ09jTENlbEVvZmFqS0F0dThkX1dyWHZSY3lhRHk0cXl1ZHJQd3ltQ0ZiYg?oc=5",
         "type": "rss"
       }
     ]
@@ -1185,6 +2131,46 @@
       {
         "name": "google_news_telecom",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMnhHRmYwNVRRcEpNXzBoTjJxVi1aNUMtTlgzM3NiNjdGYU9HZzJOMTFVMG55NXhLTzJMUUZiX3RrdWRPOFI0dm80OHJ5S2JCS0x4NG02Q3pmQzFPOVljNXgydGFSWTNsSzkwWXAxb3FXTlN0TE1EX3FsS015OVYzUnl5TUFMb0VmVzZTWk1Lbnh1clR3QkN2UjFkb2tTaW5QZnc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nokia-2026-12-08-036",
+    "date": "2026-12-08",
+    "companies": [
+      "nokia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nokia Corporation (NOK) Stock Price and Data - Business Insider",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tcEhsaC1CM00ybnJQVlRTUVhLX2tsdVBEVUVLZmJjb3FrQVJPd05vOGhWZVhHa0xvLWZmTHBpVUN5RmpRVjFvZjBCZU15ck1KdnJXTVRTNWd5enVMOGpTbWQ3RVRUNVE?oc=5\" targ",
+    "sources": [
+      {
+        "name": "nokia",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tcEhsaC1CM00ybnJQVlRTUVhLX2tsdVBEVUVLZmJjb3FrQVJPd05vOGhWZVhHa0xvLWZmTHBpVUN5RmpRVjFvZjBCZU15ck1KdnJXTVRTNWd5enVMOGpTbWQ3RVRUNVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nokia-2026-12-08-037",
+    "date": "2026-12-08",
+    "companies": [
+      "nokia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nokia Corporation (NOK) Stock Chart - StockTitan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2d09QNE9sTW9ZM2VZMVhnV2IwVE56S1FwVnRUeHY3ek0zMnRKU0ZGRDRjZ1NoV0N5QnkySnNSM3RlcVRaZGYxZlpXZ2NqNkE?oc=5\" target=\"_blank\">Nokia Corporation (N",
+    "sources": [
+      {
+        "name": "nokia",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2d09QNE9sTW9ZM2VZMVhnV2IwVE56S1FwVnRUeHY3ek0zMnRKU0ZGRDRjZ1NoV0N5QnkySnNSM3RlcVRaZGYxZlpXZ2NqNkE?oc=5",
         "type": "rss"
       }
     ]
@@ -2000,6 +2986,24 @@
       {
         "name": "google_news_5g",
         "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPemZLcGZJUnhNd0hxbU1nTHpuSEhySWNULUdIY2NzXzBPMjVhb1N4c1h5Sy1ZZmtBWWpxcUxsNnlVcmxoTXZDTlIwNHk2Zmhib2RldEFoS3U0ZWR2bmhVaG4tb1RPdFJTdjBLWGt6Tm1mcEFHZDhKTjhCeXFVb2F5SUV4dElNSlNSNkdYcU90MjlWa2Q5ZHdDTFNSeVNFU1NNTUdvVEp2VDZoUUtSZ2Q4bUFlX2tQcDBiRnAwcDFicjBhTmFESUxPMWx2OVN6dFVLaEZUU1B2VzBHaEVidktMbXAwbnhZRHpVRDdKag?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "softbank-2026-12-06-004",
+    "date": "2026-12-06",
+    "companies": [
+      "softbank"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Everything you need to know about SoftBank Group - أراجيك - Arageek",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfZ2NubmZOakk5aHBsdkJmSjNkaFc4UW1Nbk9RUlZuUDVicmRVWE5HX25ody1EMVptclFXVEdIazFHbVNOYUFjR0JNenZmMk9KTkZFaFdR?oc=5\" target=\"_blank\">Everything ",
+    "sources": [
+      {
+        "name": "softbank",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfZ2NubmZOakk5aHBsdkJmSjNkaFc4UW1Nbk9RUlZuUDVicmRVWE5HX25ody1EMVptclFXVEdIazFHbVNOYUFjR0JNenZmMk9KTkZFaFdR?oc=5",
         "type": "rss"
       }
     ]
@@ -3080,6 +4084,26 @@
       {
         "name": "sba_comm",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYlRwNXNCWF9EbVQwSU8wa2VneDhiMkNnek03T2p2cU5xRkxCZXR1WXpZNF95Q2U5NE5LUnJ5aTIteS13blpocENtOGRWS0RFaHVmeEZUUUNibzZqSVMzM3Z4Q2MzdUhLZ2prcERqWkJUUFpNRWtETllFR2VWdUxjU3RWbkdLeWJwUUd1LVJlLVdJRC0xdVlxTlY0Z0x2cHJaOTUtNlJIRTc5UjRjV3RkODE0aHdCZGExa1dr?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-04-047",
+    "date": "2026-12-04",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Is American Tower Stock Underperforming the S&P 500? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNYUNPTDVkMzA2ZkZWdUNnUGtPLWxDTHlPZ1Z3bVQ1SW9vSThVUTRVTmVSenRibEZBR0xwRm9MUHp1SmV1M0NxTlFRTG1xODVuNEp5RlVzNzJoMW5tbllyckkxSGxtZjIzakxwTk84Zj",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYUNPTDVkMzA2ZkZWdUNnUGtPLWxDTHlPZ1Z3bVQ1SW9vSThVUTRVTmVSenRibEZBR0xwRm9MUHp1SmV1M0NxTlFRTG1xODVuNEp5RlVzNzJoMW5tbllyckkxSGxtZjIzakxwTk84ZjhSeG14cGtYMWszZ3pJcE9RZ0NQamlfX1lVSFEyemF2aWhTbXJrTzQwUi1DQk5RYTRDR1Nfd1V3?oc=5",
         "type": "rss"
       }
     ]

@@ -1,0 +1,16 @@
+{
+  "total_raw": 285,
+  "dup_title": 148,
+  "no_date": 0,
+  "too_old": 73,
+  "gate1_fail": 3,
+  "gate2_fail": 8,
+  "passed": 53,
+  "gate2_samples": [
+    "SBA Communications Appoints Former Verizon CTO Nicki Palmer to Board of Directors - citybiz",
+    "SBA Communications: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+    "SBA Communications Appoints Nicki Palmer to Board of Directors - Business Wire",
+    "SBA Communications Appoints Nicki Palmer to Board of Directors - The Joplin Globe",
+    "SBA Communications Appoints Nicki Palmer to Board of Directors - Yahoo Finance Singapore"
+  ]
+}
