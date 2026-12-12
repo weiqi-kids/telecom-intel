@@ -4,7 +4,7 @@
     "start": "2026-12-06",
     "end": "2026-12-12"
   },
-  "generated_at": "2026-12-12T01:01:16.328077Z",
+  "generated_at": "2026-12-12T23:33:25.091865Z",
   "highlights": [
     {
       "rank": 1,
@@ -25,9 +25,9 @@
   "anomalies_7d": [],
   "topic_7d_summary": {
     "industry_general": {
-      "this_week": 77,
+      "this_week": 84,
       "last_week": 79,
-      "week_over_week_change": "-3%",
+      "week_over_week_change": "+6%",
       "sentiment_this_week": 0.04
     },
     "earnings": {
@@ -69,8 +69,8 @@
   },
   "company_7d_summary": {
     "american_tower": {
-      "event_count": 9,
-      "sentiment_avg": 0.22,
+      "event_count": 13,
+      "sentiment_avg": 0.15,
       "rank": 1
     },
     "nokia": {
@@ -79,8 +79,8 @@
       "rank": 4
     },
     "ciena": {
-      "event_count": 8,
-      "sentiment_avg": 0.0,
+      "event_count": 9,
+      "sentiment_avg": 0.06,
       "rank": 2
     },
     "tmobile": {
@@ -99,8 +99,8 @@
       "rank": 6
     },
     "equinix": {
-      "event_count": 2,
-      "sentiment_avg": 0.25,
+      "event_count": 3,
+      "sentiment_avg": 0.17,
       "rank": 10
     },
     "verizon": {
@@ -127,9 +127,9 @@
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 194,
+        "this": 208,
         "last": 214,
-        "change_pct": -9.3
+        "change_pct": -2.8
       }
     }
   },
@@ -156,26 +156,26 @@
     },
     {
       "date": "2026-12-10",
-      "event_count": 49,
+      "event_count": 51,
       "sentiment_avg": -0.03
     },
     {
       "date": "2026-12-11",
-      "event_count": 33,
-      "sentiment_avg": 0.02
+      "event_count": 37,
+      "sentiment_avg": 0.01
     },
     {
       "date": "2026-12-12",
-      "event_count": 0,
-      "sentiment_avg": 0.0
+      "event_count": 8,
+      "sentiment_avg": 0.06
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-06 ~ 2026-12-12）共 194 則事件，重點為「Will Earnings Put Ciena Back in the Game? for N...」。AMT、Equinix表現正面，整體氣氛穩健。",
+    "summary": "本週（2026-12-06 ~ 2026-12-12）共 208 則事件，重點為「Will Earnings Put Ciena Back in the Game? for N...」。產業通用、法說會、光纖建設為本週焦點話題。",
     "watchlist": [
       {
         "company": "AMT",
-        "reason": "本週出現 9 則相關事件，為高關注企業，動態頻繁。"
+        "reason": "本週出現 13 則相關事件，為高關注企業，動態頻繁。"
       },
       {
         "company": "諾基亞",
@@ -183,7 +183,7 @@
       },
       {
         "company": "Ciena",
-        "reason": "本週出現 8 則相關事件，為高關注企業，動態頻繁。"
+        "reason": "本週出現 9 則相關事件，為高關注企業，動態頻繁。"
       }
     ]
   },

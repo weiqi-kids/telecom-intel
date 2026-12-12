@@ -1,29 +1,167 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T01:01:16.242356Z",
-  "top_events": [],
+  "generated_at": "2026-12-12T23:33:24.974179Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "ciena-2026-12-12-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Key facts: Ciena targets cut; margin up, $128M charge; capacity expands - TradingView",
+      "companies": [
+        "ciena"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVFRNGNTMkE1V2VKb0xERDNZRXVRNFJyMTRMZmxxWV9qM3ZDWWd2cFJ1M1lrNG1YV3M1STR2T19LNm5SV2d3SG90OWZ2eW43ckpseE9FbVlURHcwQmMxYTVFdVdOSHRKRnY1Wk1IVVgyN2F4R3kzcTNXN0ZLRHZGUkVLQ1EzWk1wa3NHWnROUklPR1lqOWIwR1Itd244SkVvUHBZZ09VRWd5RWpEcDljTk51aEZHM2lQTVFtU3RpWjUzMVVuaDhZ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "american_tower-2026-12-12-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "American Tower (AMT) Stock May Be 38% Undervalued On Chair Change## - Yahoo Finance",
+      "companies": [
+        "american_tower"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdTM5ejNGaVZFNVgxQnB4c0tLVnJyb1RUZVIyQkR5V2hyS0hNZkhnQndrOU9rWlZ1amRXcmkzQS1yRGlQc0l4UDdyRTNiUWpDWHRHT0NLdjJQbE10RFJuZTV4dURRblpHSWlhaTA4WFVRMmhOLW41aGFtM3N6MHFRcVhwTF8tOWtPY2ZvbGtiMHdCcWdJWnNLOQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "american_tower-2026-12-12-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "American Tower (AMT) Stock Looks Reasonable Against Its Cash Flow Value - Simply Wall St",
+      "companies": [
+        "american_tower"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYVRqNmMzUUF2a29OdlREdXdvdXY3QTlqelh0eWJlNEE0Vm96bWZzakdyZFR6ZkxYQlB2Unc0bk9YOW9JZnNDN3hSMVRlZUYzeEo3cTVBTmEzVFd5LVIzUUFJaVNKeG5sUjJHUnZaaDVkOHRXUXdtbGNjbVNiUzMwWjFCX1N0a1R3MVZaNGdyZUVxR0xZOHJhVk53NTYxOW5KRDFUSngyNkZVSm1UTWQtdlJ4NEl3d04zdEE4LUVmZnlFZ2U1NlN6eGpuZGFRQdIB0wFBVV95cUxQUHlGY2NHejRHQlNnckVzVDRVZXgtdXpPS2xBSXp1MkM0WGpUVE9oTjBYNTBMSkNpSG1WbE10LTNSdVF6b00tV2FuZmh4OTJlZndFVGVBWGlxeE9uZmRvdWI4NlZDcmhEUEJZOWZ1NUlGR3BhY2pCM1VRTVhDTjlLZ2d1S1NlTUE3LTQzanlhQUw4cjRkMjdTRGtvNVhuSGhBcEFmVUVWQU94eHRCenVSRk5xVHdhN1FoN3B2V2l5LUhYckVOcEJvTjFiZmRvQVBQaU5r?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "american_tower-2026-12-12-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Does Dividend Affirmation Change The Bull Case For American Tower (AMT)? - Yahoo Finance",
+      "companies": [
+        "american_tower"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdVNLQmplWGRKV0VOZzFrM1VzQVlMMGNxVVZpUE0zUGctVFRILTBkbnJhRUV4aFJRMEZQUzVJM1I4dnE0VEx3MTVWLUdZOXVJUDZ0ZU54UUp3VmdneGZlTGVSaTdoSklWa1B4S2JpOVRqXzR2eDlPVjcyQzdoU2s1bW9ma1pZUFUzRWZiM3FfOXZBM0tBYUcyQUhScFNkRkNWbTZJYw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "american_tower-2026-12-12-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "American Tower (AMT) Could Be 17% Undervalued After Chair Change And Dividend Reaffirmed - Yahoo Finance",
+      "companies": [
+        "american_tower"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU29qV0tHSy1QMHVON0pJN3NZSGRZVW5zZE1rdm5xNlp3aWtETTVSaGdhQmhfMjRxeVpQYlY5ckJjMzNhQUg5Mzd1SEFkYXBWVVVVTzFJYTdaR1ozb3V3U3RXcGN0cEwyUFM3MXY2dnAzU1RSYURVMGNPaVdQYzlvdlByT3lmbVpRZjZXbU00U1ZuZm93dHpz?oc=5"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "industry_general": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 8,
     "sentiment_distribution": {
-      "positive": 0,
-      "neutral": 0,
+      "positive": 1,
+      "neutral": 7,
       "negative": 0
     },
-    "top_companies": [],
-    "top_topics": []
+    "top_companies": [
+      {
+        "id": "american_tower",
+        "count": 4
+      },
+      {
+        "id": "ciena",
+        "count": 1
+      },
+      {
+        "id": "equinix",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 7
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 231,
-    "dup_title": 137,
-    "too_old": 42,
-    "gate1_blocked": 6,
-    "gate2_blocked": 7,
-    "passed": 39,
-    "pass_rate": "41.5%",
-    "gate2_block_rate": "7.4%",
+    "total_raw": 525,
+    "dup_title": 322,
+    "too_old": 123,
+    "gate1_blocked": 11,
+    "gate2_blocked": 16,
+    "passed": 53,
+    "pass_rate": "26.1%",
+    "gate2_block_rate": "7.9%",
     "gate2_samples": [
       "Ciena's Q4 Adjusted Gross Margin Down: Is the Pressure Temporary? - Yahoo Finance",
       "CIEN Investors Have Opportunity to Join Ciena Corporation Fraud Investigation with SBS Law - Busines",
@@ -34,14 +172,14 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-12 無電信產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 8 則事件，焦點為AMT、Ciena、Equinix相關動態：「Key facts: Ciena targets cut; margin up, $128M charge; ca...」。整體情緒偏正面，市場信心回溫。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
+        "text": "Key facts: Ciena targets cut; margin up, $128M charge; capacity expands - Tra...",
         "level": "green"
       },
       {
-        "text": "建議持續監控後續發展動態。",
+        "text": "American Tower (AMT) Stock May Be 38% Undervalued On Chair Change## - Yahoo F...（產業通用）",
         "level": "green"
       }
     ]
