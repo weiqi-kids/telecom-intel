@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:01:16.242356Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 231,
+    "dup_title": 137,
+    "too_old": 42,
+    "gate1_blocked": 6,
+    "gate2_blocked": 7,
+    "passed": 39,
+    "pass_rate": "41.5%",
+    "gate2_block_rate": "7.4%",
+    "gate2_samples": [
+      "Ciena's Q4 Adjusted Gross Margin Down: Is the Pressure Temporary? - Yahoo Finance",
+      "CIEN Investors Have Opportunity to Join Ciena Corporation Fraud Investigation with SBS Law - Busines",
+      "SBA Communications: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+      "SBA Communications Appoints Nicki Palmer to Board of Directors - Yahoo Finance Singapore",
+      "SBA Communications Corporation (SBAC) Appoints Nicki Palmer to Board - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-12 無電信產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

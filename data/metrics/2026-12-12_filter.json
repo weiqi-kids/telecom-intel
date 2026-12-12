@@ -1,0 +1,16 @@
+{
+  "total_raw": 231,
+  "dup_title": 137,
+  "no_date": 0,
+  "too_old": 42,
+  "gate1_fail": 6,
+  "gate2_fail": 7,
+  "passed": 39,
+  "gate2_samples": [
+    "Ciena's Q4 Adjusted Gross Margin Down: Is the Pressure Temporary? - Yahoo Finance",
+    "CIEN Investors Have Opportunity to Join Ciena Corporation Fraud Investigation with SBS Law - Busines",
+    "SBA Communications: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+    "SBA Communications Appoints Nicki Palmer to Board of Directors - Yahoo Finance Singapore",
+    "SBA Communications Corporation (SBAC) Appoints Nicki Palmer to Board - TradingView"
+  ]
+}
