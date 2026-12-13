@@ -1,0 +1,16 @@
+{
+  "total_raw": 294,
+  "dup_title": 191,
+  "no_date": 0,
+  "too_old": 80,
+  "gate1_fail": 5,
+  "gate2_fail": 8,
+  "passed": 10,
+  "gate2_samples": [
+    "Ciena Corporation Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into C",
+    "Ciena's AI Boom Is Already Priced In (NYSE:CIEN) - Seeking Alpha",
+    "Ciena's Q4 Adjusted Gross Margin Down: Is the Pressure Temporary? - Yahoo Finance",
+    "SBA Communications: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+    "SBA Communications Appoints Former Verizon CTO Nicki Palmer to Board of Directors - citybiz"
+  ]
+}

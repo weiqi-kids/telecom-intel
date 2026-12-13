@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:22:58.088146Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-13-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Beijing to Host Telecoms Conference, Taiwan Fears Sidelining - Substack",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PSmp6YXRVSk9EVUR5RWp5MGU5RnRWYTd0S0VrNWN2ZEo1bHBlc3l2RVhfSlNlMUpWT2VrcnNyT1BidFE3Y3hxVjRxZnJzVDlod1pybGxPZ3ZCTmtoVmlsM3pBRnlhLTZobkp5Q01FVkViTjRETzRZ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "american_tower-2026-12-13-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "American Tower Believes SpaceX and AI Will Create Opportunities for Its Business. What This Means for AMT Stock. - Barchart.com",
+      "companies": [
+        "american_tower"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWXNtWW1RVXd1X3FpOEtLa1pKZEdYVXRPUjR3WTNfbHE3Y3pib1FLZUcwWDFYakRXa0RFZlNOemdzTG9LcExKS0dOWm9CblV5UDZreWVmSU5BSC1KSzNaMHdIOHZkSzdkMVMwQll2SVp4dC1ESmhxbFY3TzFkTzNfZk5sQndUVEJibm5mMTNfRW5vaG56VnlaM0xsbmUtV0RVWVE3QW1Wc0JHRmVwYm1DVS1RWTVFQXFQcGh4NmhRN1lDc1ExZlZmR3FTVzRzdm9hbzJHa1RvUnlIc2RPSDFzdDFfUGNha0J5VUE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "equinix-2026-12-13-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Equinix Targets AI Networking Growth With Fabric One Launch - Yahoo Finance",
+      "companies": [
+        "equinix"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcUk1QUpmd1NFWm1VMTZRcFd4NjVZNTUtM1dIMDB6TzBBblhtZWh3V0tDNmhQRmJQOG9USlltVFBuTzVKbzI3aWJJUHdzdGM4WVNsbGFvbk5jN3hKd1FTTzd4SFgwNXdKZWtxODRCdDlCT3RzcGhMYXlQODA0SEtzSmUyaEswUjdvY2lja3hoVnduRVp1UzJxc3MzTkZGU0JrNGc?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-13-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Router Market Share 2026: Cisco, Huawei and HPE Lead $4.6 Billion Global Router Market - TelecomLead",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmJFb1RXaXhKeUlPTjFBUkZQOG1vZmNUemdiTUhVT0k5RjFDT0NhSFl6dFJTTDc4X1VPMkk2VVR4bk1qUUNQMEFrWlNlcXFITmJmM1RyUmpqcGg3cy1Wb3NYV3RsR3JwQ0F1dm5JU21NNEJlM3RwVUVQTUp0SE85WFE0SXB6azIzVXMtZnZ6MmxSc3MzLWhB0gGfAUFVX3lxTE1IelRFeGJabEpOQ2x4UktjdzRlbEs5Zkw1WE9XY3ZGTktvQktlMThfN3EwU2dBcUxYWkVPWWdqRmtBSzlxaHFuQjhqQ2xHdzFVLUtxM0RSUWZpeEV3WlRZbnpMcVZYNENFZ2ZqLXllWHROUWpXX21BRGJKYnpiYVNVODhoWWdPamFGVEdoS1VLQ3c5VDhRdGlsZUVPQ3FWcw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-13-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Telecom industry groups seek rehearing of ruling on USF - Digital Watch Observatory",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UTlR6ZkJYZkdHY2I0bTE3MTlzd3FwWFJDYWZ3T25FMExtckY4cm5RY2oxM1NOS1IzSkd6RGZuenN2QjZtcXlkXzh2ZlFfZkV6bEFaWWhwY2U2Undia0NCSHRmd1dZMXZDdDRpRjNRQjB3SVNkNWlKUXNKQXY1dw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.08,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 5,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "american_tower",
+        "count": 1
+      },
+      {
+        "id": "equinix",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 6
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 294,
+    "dup_title": 191,
+    "too_old": 80,
+    "gate1_blocked": 5,
+    "gate2_blocked": 8,
+    "passed": 10,
+    "pass_rate": "9.7%",
+    "gate2_block_rate": "7.8%",
+    "gate2_samples": [
+      "Ciena Corporation Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into C",
+      "Ciena's AI Boom Is Already Priced In (NYSE:CIEN) - Seeking Alpha",
+      "Ciena's Q4 Adjusted Gross Margin Down: Is the Pressure Temporary? - Yahoo Finance",
+      "SBA Communications: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+      "SBA Communications Appoints Former Verizon CTO Nicki Palmer to Board of Directors - citybiz"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為AMT、Equinix相關動態：「Beijing to Host Telecoms Conference, Taiwan Fears Sidelin...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Beijing to Host Telecoms Conference, Taiwan Fears Sidelining - Substack（產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "American Tower Believes SpaceX and AI Will Create Opportunities for Its Busin...（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
