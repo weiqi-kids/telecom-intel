@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:18:29.332404Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-15-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Telecom Subscriptions Hit 203.2m As MTN, Airtel Tighten Grip On Markets - Independent Newspaper Nigeria",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2U5WGkwVGVTQS0zdVZPNjhQMmRzM2NrWTNjZEh3dkpUM1pyTU9NMDBDaGRBNXI3cENSUjFVcl9ZV2xiT0xLTHVhLWVrQ1VSMWZiQWF0Zm1BVU9RZG1KQ3hkeFA2bTRSeDFBeWU0QlUxMGh2dkhFbWczNjNzN1pTakVIMDNQQjR1TnNzT0NCU0twQWxacFVEMmJR?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 293,
+    "dup_title": 171,
+    "too_old": 77,
+    "gate1_blocked": 6,
+    "gate2_blocked": 13,
+    "passed": 26,
+    "pass_rate": "21.3%",
+    "gate2_block_rate": "10.7%",
+    "gate2_samples": [
+      "Nokia cuts 205 jobs in Finland - Reuters",
+      "Ciena Corporation(NYSE: CIEN) added to Russell Midcap Growth Benchmark - marketscreener.com",
+      "Ciena Jumps 6.6% After UBS Maintains Neutral - AlphaStreet",
+      "Ciena's AI Boom Is Already Priced In (NYSE:CIEN) - Seeking Alpha",
+      "Ciena Corporation(NYSE: CIEN) added to Russell Midcap Index - www.marketscreener.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為產業通用相關動態：「Telecom Subscriptions Hit 203.2m As MTN, Airtel Tighten G...」。主要關注主題為產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Telecom Subscriptions Hit 203.2m As MTN, Airtel Tighten Grip On Markets - Ind...（產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

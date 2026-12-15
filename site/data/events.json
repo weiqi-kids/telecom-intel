@@ -1,5 +1,383 @@
 [
   {
+    "id": "unknown-2026-12-15-001",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Telecom Subscriptions Hit 203.2m As MTN, Airtel Tighten Grip On Markets - Independent Newspaper Nigeria",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2U5WGkwVGVTQS0zdVZPNjhQMmRzM2NrWTNjZEh3dkpUM1pyTU9NMDBDaGRBNXI3cENSUjFVcl9ZV2xiT0xLTHVhLWVrQ1VSMWZiQWF0Zm1BVU9RZG1KQ3hkeFA2bTRSeDFBeWU0Ql",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2U5WGkwVGVTQS0zdVZPNjhQMmRzM2NrWTNjZEh3dkpUM1pyTU9NMDBDaGRBNXI3cENSUjFVcl9ZV2xiT0xLTHVhLWVrQ1VSMWZiQWF0Zm1BVU9RZG1KQ3hkeFA2bTRSeDFBeWU0QlUxMGh2dkhFbWczNjNzN1pTakVIMDNQQjR1TnNzT0NCU0twQWxacFVEMmJR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-14-001",
+    "date": "2026-12-14",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Weekly Recap: Ciena Q4 revenue beat estimates and EPS missed, and FY2027 guidance rose - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVVRGQlRBRG1ydzRFQThmTFhzQ1NzWXdDWFlTdUUydnk4RDNBd1JpZ3VuWm42VWZ1akxnUlk5X1RrTW5IRG1jMkQ2b0ZhWEdoLTRDTEhPV2ZmMGtqRjlZR2lmRU9LMUJFOVVFY0VDc2",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVVRGQlRBRG1ydzRFQThmTFhzQ1NzWXdDWFlTdUUydnk4RDNBd1JpZ3VuWm42VWZ1akxnUlk5X1RrTW5IRG1jMkQ2b0ZhWEdoLTRDTEhPV2ZmMGtqRjlZR2lmRU9LMUJFOVVFY0VDc2FPQ2JNZGYzMnU2bk5MaDJoeDB4dWJTdjNPckV2YnJRWVlxNlNaWnMzZG92Mk1zTm1ORmNQUHZXa243TXFKS2x1XzRSSTFSWXg0ZDZLM2pHQ3MtNmR5TDFUUzFBRVo3d19vNGZzS0RFZnl2bXBTQ2Iw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "deutsche_telekom-2026-12-14-002",
+    "date": "2026-12-14",
+    "companies": [
+      "deutsche_telekom"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Goodbye, Language Barriers! More Than Words: Magenta AI Assistant Revolutionizes Phone Calls - Deutsche Telekom",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbXBpOXNpYWY0MzBmVEZaVTc4RWJqdWdocC16clAyVE9Md1hMUDRQLTh3STNsLUFyeUJHQS1WTEZKM3liN0dLV245UncySF85UWx5bWVWZzNvZmw3MEdJVXVadldQcXRtWlpaNEdGY2",
+    "sources": [
+      {
+        "name": "deutsche_telekom",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbXBpOXNpYWY0MzBmVEZaVTc4RWJqdWdocC16clAyVE9Md1hMUDRQLTh3STNsLUFyeUJHQS1WTEZKM3liN0dLV245UncySF85UWx5bWVWZzNvZmw3MEdJVXVadldQcXRtWlpaNEdGY2dzSG9oZUk1bnBoUlM0Ti1jbVRfb3NpS0pVbUtyVWFLNWJxTkdsbW85WnUzQkhBRUVtMWJTdjRtM0tYUHdnR2s4YXVrOEdibWpNVDZHVTR0UzhqVlJ4S1hpTndKNmNtVl9naXRnSjc4UDlaV1A0N2RZeFMyaUs0aFRzbzExSlVCeHlhNFhtTXJPSTBB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-14-003",
+    "date": "2026-12-14",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Weekly Recap: American Tower repurchases over $900 million and DISH churn pressures 2026 growth - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTDdfVDFGU3d6dG9BNy1kRGRTMDk2TEkwZTRxMnFDOG9vMUUwOVRfVE5haGw2cUZ2TGNHbHNlemE5cE1yblRGcDdfcnBBaTRhdWpjTkNJN1JFcGt2Y3JmUEQ1TzQzZ1hmTF9sdVpfUm",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTDdfVDFGU3d6dG9BNy1kRGRTMDk2TEkwZTRxMnFDOG9vMUUwOVRfVE5haGw2cUZ2TGNHbHNlemE5cE1yblRGcDdfcnBBaTRhdWpjTkNJN1JFcGt2Y3JmUEQ1TzQzZ1hmTF9sdVpfUm5JRk42ckh0Ylhaa0Nac2h2RlotSEwxemVpUTJXaVcyMDh0aFJxYzNGSVhUejdWRlZkcVdwUGpLUnAybFhsMlNiVUw4Y3dZNTIwN2dsQ21ENDA5LTJtcDF4T0lxczNjZjBUdmMtaG4taW5Dd3RMbnAzaXhZbHEtT0ZCNTFz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-004",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "‘Vested interest’ and how data centers in Raleigh and elsewhere beat local regulators - Raleigh News & Observer",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDlTdVQ0T1FKcVdEM0Qyd0UwYjlmcTJJVDNva0JRd1pyaHVxTEhKeG84am1VV1Nnbkx0ak9XRXVkb2xVdXZxamVHRzVDc1o4V2dLQ2dTazdFdmFoZWJVMXNpanV1ME1OZ2ttOHh1Un",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDlTdVQ0T1FKcVdEM0Qyd0UwYjlmcTJJVDNva0JRd1pyaHVxTEhKeG84am1VV1Nnbkx0ak9XRXVkb2xVdXZxamVHRzVDc1o4V2dLQ2dTazdFdmFoZWJVMXNpanV1ME1OZ2ttOHh1UndkMDhYOXdOWmVzSHp6N01IZ3B0UWdxazYtc2fSAYoBQVVfeXFMT2dhZkswajh1MmhmQ2hRV1A4emZ2MTVpVU51VGJlRnVRc1RxN1JIeGoyaUd4OGhkTUlXUkFiNnBsem5sRlJFaEM1NEs0a2dUOUhFM2xpTzFMNm8zWklueGMtN1hkR0Zua3hhVDlNbjhJeXNRZmE0OUNmSC0zZEh1WWZFdUN6VE1GbzlB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-005",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Wait, this is a data center? Dallas building inspired by Crystal Palace is a powerhouse - Dallas News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQSnpQaDNhTlJXb1dmZW1lc2xPbl9sTUVJcHZXTWxDLU9EVTBXaG5zZVdHOTZPcTVCUk81SmZXYjZFNllsc3IxZjdfNTkyaTZVcFZnNEY4QnRXeXJwaUVJeERFcXBoQmZsZDhyUDlTWn",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSnpQaDNhTlJXb1dmZW1lc2xPbl9sTUVJcHZXTWxDLU9EVTBXaG5zZVdHOTZPcTVCUk81SmZXYjZFNllsc3IxZjdfNTkyaTZVcFZnNEY4QnRXeXJwaUVJeERFcXBoQmZsZDhyUDlTWnRYVHcxWFJvWmxFaFdNaUNfSmljdktIM0JEYUJERmxjVUppT2ljb055bFVjYjlkQk12ekE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "equinix-2026-12-14-006",
+    "date": "2026-12-14",
+    "companies": [
+      "equinix"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Equinix breaks ground on latest data center in Turkey - Data Center Dynamics",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNMlVKUFc4QU9CcldJSVlzYnJIUzE1WjhKMi1GUEZxZ2xvemNDZm51WExteUd5X3dBV004bVVwazhkRmlFRGpWc01mNDVtT296cVBsa09xZ3JuQUNfRkkxcnJfUFVUYWdYM0QtYm9HNX",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMlVKUFc4QU9CcldJSVlzYnJIUzE1WjhKMi1GUEZxZ2xvemNDZm51WExteUd5X3dBV004bVVwazhkRmlFRGpWc01mNDVtT296cVBsa09xZ3JuQUNfRkkxcnJfUFVUYWdYM0QtYm9HNXhPNHJ3NUR0VzM3RG43VHBDN25TSGRCWF8tam1JZDBiSzFvZExkc1ZWbDRMMnJOQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "equinix-2026-12-14-007",
+    "date": "2026-12-14",
+    "companies": [
+      "equinix"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Equinix Highlights US$440 Million Investment in San Jose Data Center and Community Impact - The Fast Mode",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYUJvVWlERjVHWkdQZGdQS1ZvWmpqRWhLdWpwZEdfbndBQk5RQ0JqRlE1OWVSRXRobEZrRF91U0pwQktMemhnX0YtQktwZHVXVmpRSzhsQXZhU3hsNm9OcFRGS3k1WmU0dGk5Q01KVV",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYUJvVWlERjVHWkdQZGdQS1ZvWmpqRWhLdWpwZEdfbndBQk5RQ0JqRlE1OWVSRXRobEZrRF91U0pwQktMemhnX0YtQktwZHVXVmpRSzhsQXZhU3hsNm9OcFRGS3k1WmU0dGk5Q01KVVdGVkhleXJBaTZzVHIteTEwQjFncE1GMmJaR3k5UUxlVHNld0pROHJGMzdiV0RjRmRTdkVpeVNCb0VEem41ejE4UW1aaU03WDFGZTktbWtMbkgyRkZIcmsxVE9pcGtXWjFYYUFUUUt3WmwxNUNvMjZvd0dfZkw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-008",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "FCC takes aim at 7GHz band for 6G",
+    "summary": "The FCC is pushing to auction 275MHz of 7GHz spectrum for 6G, though early field tests suggest the band may face some indoor coverage limitations.",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/6g/fcc-takes-aim-at-7ghz-band-for-6g",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-14-009",
+    "date": "2026-12-14",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BT taps Ciena for 'quantum-safe' intercity data route",
+    "summary": "BT has added quantum-safe connectivity to its fiber route between Croydon and Manchester using equipment from Ciena, saying this is the UK's first quantum-safe intercity connection.",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/security/bt-taps-ciena-for-quantum-safe-intercity-data-route",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-010",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "fiber_buildout",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "The Divide: Blair Levin on SpaceX's BEAD strategy",
+    "summary": "In this episode: Blair Levin returns to the podcast to recap ongoing uncertainty with the BEAD program as NTIA pursues a special deal with SpaceX. We also discuss what's ahead for broadband policy as ",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/broadband/the-divide-blair-levin-on-spacex-s-bead-strategy",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ericsson-2026-12-14-011",
+    "date": "2026-12-14",
+    "companies": [
+      "ericsson",
+      "deutsche_telekom"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Eurobites: UK regulator says no to Nexfibre-Substantial deal",
+    "summary": "Also in today's EMEA regional roundup: Deutsche Telekom offers instant voice-call translation; Ericsson, Ooredoo team up on maritime digitalization; the importance of space infrastructure.",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/regulatory-politics/eurobites-uk-regulator-says-no-to-nexfibre-substantial-deal",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-012",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Jensen Huang and Elon Musk have triggered alarm in telecom",
+    "summary": "The deeply flawed bosses of Nvidia and SpaceX have growing power and influence in telecom that should concern everyone.",
+    "sources": [
+      {
+        "name": "light_reading",
+        "url": "https://www.lightreading.com/5g/jensen-huang-and-elon-musk-have-triggered-alarm-in-telecom",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-013",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Industry Spotlight: Kelly’s Jake Rasweiler on the Future of the Infrastructure Workforce",
+    "summary": "The rapid rise of AI has driven massive investment into next generation digital infrastructure.  But as we scale space, power, and fiber, there’s another resource we need to scale that sometimes gets ",
+    "sources": [
+      {
+        "name": "telecom_ramblings",
+        "url": "https://www.telecomramblings.com/2026/12/industry-spotlight-kellys-jake-rasweiler-on-the-future-of-the-infrastructure-workforce/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nokia-2026-12-14-014",
+    "date": "2026-12-14",
+    "companies": [
+      "nokia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks - Cyprus Shipping News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY0x3NF94elNXd2pfZGVNcU4wcTJQUS1leU5UZnRIRHhPT2pnWkVIUmFfejlpYjhvS0h6Ti1nOVlWaFl6ejhFckRJR1VMYzRoM2xzVGNmYWNUWXVQc2NycEJkM29iMUlOZWl1UUVWS0",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY0x3NF94elNXd2pfZGVNcU4wcTJQUS1leU5UZnRIRHhPT2pnWkVIUmFfejlpYjhvS0h6Ti1nOVlWaFl6ejhFckRJR1VMYzRoM2xzVGNmYWNUWXVQc2NycEJkM29iMUlOZWl1UUVWS05UbHZmdnNpMTVZVEF2Qjc5V2s5Q3FNeVdoakpaUF9OV0plLWE2YnhsQlk5c0VCTGZPWEF5SFJwMFk2V0dRVTY2Uk9weFNkNEZsekotVUYwS1dQdDJxMGZsczIzdkJJZ1U1VEVXaEtFM0RJNmdEbTF6bS02dw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ericsson-2026-12-14-015",
+    "date": "2026-12-14",
+    "companies": [
+      "ericsson"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ericsson Names Sean Cryan Head of SEK 70.7 Billion EMEA Telecom Business - TelecomLead",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQQWE3X0R5RlQ0REstUjdPbTRtT0FmZE9Nd0k1ZHFReEthLTFJRjMzelUteDR2NktYSF9neHR1bUhwMktHS3poYUVwUjU5a0pYb1JYd185M2pjN2RuVjBEOWZONEZmVVlCVUphMWIxNW",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQWE3X0R5RlQ0REstUjdPbTRtT0FmZE9Nd0k1ZHFReEthLTFJRjMzelUteDR2NktYSF9neHR1bUhwMktHS3poYUVwUjU5a0pYb1JYd185M2pjN2RuVjBEOWZONEZmVVlCVUphMWIxNWxqS29OanJkd2c1czN3d25jTlJrQllDT3czV2tpdGVxaE9vSXVoMWh4NmVfbnU4ZHNp0gGoAUFVX3lxTE44S0dqRUliSjBsRmNJMmJ6cHNHVjFJakl1NkNyVU1XLWtudjFKQkduOVdKekF3MlZibXhxZ2pvMXhpMFlCSGpSem5qWWFlQThWa0hDUnRDQ2J5MXJSWHM2UmtsX1VJcEFIZHQzWmsxOGtZVWlEak9DSTRPSlBCUWhtMGdmdHhQOTNyZUp1c1ZCendyU2VmR3JrVUZwUHU0enZ5bm1uQ1dRcA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-016",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Russia’s telecom industry expects the Digital Development Ministry’s anti-VPN bill to raise internet prices and further degrade service - Meduza",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVGxIREZael9YWTg3T3JLaWpXVDltcEFkTTNtRWVEelJPZHFFcFEtSGRMRVBocFhZNWxEbTBGZ0hMamJqWV9zUlNaN1FlRHRpUHZkS3dNME9RTVFTS0EtZ0tWOVVGYkc1aTU5SUQ4aj",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVGxIREZael9YWTg3T3JLaWpXVDltcEFkTTNtRWVEelJPZHFFcFEtSGRMRVBocFhZNWxEbTBGZ0hMamJqWV9zUlNaN1FlRHRpUHZkS3dNME9RTVFTS0EtZ0tWOVVGYkc1aTU5SUQ4ajhIQVhuZkgzUlFwcXgtMU5wZ0xzeF9OajBVd1B0M0d2RHhQcURGcVZBRUFsd2p5aVJrMTVESzVYN2xIRWlJamJfWnFSR29YUVhyR3Q1M2dwanpBazM5QTFZYzFsVnN0M2VjdWlhWWVyNy1JZXk0SzZiRnpJV1FxeGxleXpTZ0QtSEp1c25J0gH6AUFVX3lxTE5xV3EzTVBKWXRjRjhYVUhvdHdCMUFZVVQtMXJ0YnkxTVAxeThiMS0yNjhwRTcwX2ZzYWlMT0hzN3U5cEQ5YUZlOEJXUVg5dzBNRk9nWXFtSVEyUVRtUEdUMGpfdnJpdFdXY1FnaUxwcGxtQ1BUdUg5RGFfSi1FVk1GSXFWQjZJZGJ1VmFvWDYyTVpNTERQZ25jRVF3QlJLclQtRXlxdmJIOHFJSDhJZEZVeENiRnd5RHVUMUFwbjdJckZmTUd5NS1qblh0SkVkQ3F5RW1pTjJudU14Q25VY2Q1ZS1DR01raDg4MEhzQzkxeDNLcHZOZkZiWFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-017",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "3 Wireless Stocks Likely to Thrive Against Industry Challenges - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNT3d6OW5mZFVfSTgzT0lKMURPcE8xb2k1NUtkcThyNmlzVEFPaE9OYUZKRW0tQ196QTdGajNIMTJPRkxCNnVTdDFqaVhtbkVZRE8xZHctQmNYWGdIVGdUR0tOaXNKSnhnSVZLUHRrX1",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT3d6OW5mZFVfSTgzT0lKMURPcE8xb2k1NUtkcThyNmlzVEFPaE9OYUZKRW0tQ196QTdGajNIMTJPRkxCNnVTdDFqaVhtbkVZRE8xZHctQmNYWGdIVGdUR0tOaXNKSnhnSVZLUHRrX1h6QXV1R3ZLSkxwblRZQUdOMmpwWGNkek5VNFRIazNLMGR2OFJVUmYxTkZuZFVMMUw5YlplNTJRakRiXzFwSUV3NmxIN043Tm9pc3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-018",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "UAE's Etisalat to take 25% stake in Iraqi telecom company for $85mln - Zawya",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3NSU3dmM3pzWFM4VWVZVFlJWjEwSy1jMGdWSS1zQ3ZfcTFnU2N4QXFfdmUwU2JnVUc1X2RUYWJWS1dnWWRyY2FlcWN5THlzUlpmQTJhcGgzTDJGRHIxbUZMbXAzOC01NnFMekRNbl",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3NSU3dmM3pzWFM4VWVZVFlJWjEwSy1jMGdWSS1zQ3ZfcTFnU2N4QXFfdmUwU2JnVUc1X2RUYWJWS1dnWWRyY2FlcWN5THlzUlpmQTJhcGgzTDJGRHIxbUZMbXAzOC01NnFMekRNbl9xWU1TRGVjaFY3T09aeE5icWJ1aTVRT2V0TDkyTzZETEwyQ0YydVJ0TEQwRVdHd1Q1SHg5ZkEyNmxNaVh2SkNFWlJjelM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-019",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Why telecom users need an ombudsman - The Financial Express",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3I5TTdSTUN3RGpfcEtSTHJaa0V0Vl84VkpSdXk3a1FmTm1oVWlDX2dqb1FaZk0wamRPQ3JRZFBLcU0zbWczVGx0UlI3ZlQ0ZGstdlE4Uk1vSEI3VGM3NHRvTmItVElRMHAzZWQwQl",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3I5TTdSTUN3RGpfcEtSTHJaa0V0Vl84VkpSdXk3a1FmTm1oVWlDX2dqb1FaZk0wamRPQ3JRZFBLcU0zbWczVGx0UlI3ZlQ0ZGstdlE4Uk1vSEI3VGM3NHRvTmItVElRMHAzZWQwQlh1cV84RS1KSHh1NzBWZk02ZXhDdm9QWTdwcWU0Uk5B0gGUAUFVX3lxTE9sMTF0RDVhb0w0REZSbzBIMVdISjQ0SkZSYWlzdGxfbEl1SlJKWlVWbDJreUwxQTNQWl9TS3ZQQk04QWpSTnQzdWU3SkNzemZWcUZJal9BS20wSlFBWlNUYnhJT2wxQUd4Y3l5ekF3S2FQd2dVcHNmVEt5UkZlTWltTXZxajczci1ncWxjYmEwT1hlcWo?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-13-001",
     "date": "2026-12-13",
     "companies": [],
@@ -107,6 +485,62 @@
       {
         "name": "google_news_telecom",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeWhfRktOdThOUTZxck5NWWxycTllbnNKeUMxcXJ3Z0g2TVN5NnNfVFFfOVhQNExnUlNEakJ2T1BBeHVMTEE4NWUzaGs2eVdfMVJjU2lyTzFjSmx2bDdFVGR2ejBfUTR2cXpZMWo0aENQNzdkT205NDFybFY2SUNHVFVjQi1KbThTN3kyUVlqd2owMTRH?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sba_comm-2026-12-13-007",
+    "date": "2026-12-13",
+    "companies": [
+      "sba_comm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SBA Communications appoints new Board member - Telecompaper",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNQS12ek9MSEoyeFFvT3AybldDVXpLbXdEc21pQk05Zzc3RG1uLTNCMWZWaGw5cVByMFQwTzhMZFpYYnhLNWdMdi10QnRCbE9vZHZZeUdGNmFmdlFaazE0SEdGNHpLX0FHVE5hVGVzUG",
+    "sources": [
+      {
+        "name": "sba_comm",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQS12ek9MSEoyeFFvT3AybldDVXpLbXdEc21pQk05Zzc3RG1uLTNCMWZWaGw5cVByMFQwTzhMZFpYYnhLNWdMdi10QnRCbE9vZHZZeUdGNmFmdlFaazE0SEdGNHpLX0FHVE5hVGVzUGRhRldROWR5TldkUTdZVURzem5sbk9jb3hWMXNGSXpTNU8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-008",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "MTN Cote d'Ivoire launches 5G network - Telecompaper",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQQVh2WEFHb2QxV1dWNHpKSVJwLTlpTFVFQ2ZQbmQ1V015U2UwYVJCODZhSmo3ZW5uOUtXbW5KR0ZldF94cGJXUFVBTDdqMktIVU1LY0VicGIzQXBURUl4ZHZpNXdLbDdNYTFBSUsxWX",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQVh2WEFHb2QxV1dWNHpKSVJwLTlpTFVFQ2ZQbmQ1V015U2UwYVJCODZhSmo3ZW5uOUtXbW5KR0ZldF94cGJXUFVBTDdqMktIVU1LY0VicGIzQXBURUl4ZHZpNXdLbDdNYTFBSUsxWXo0Zkw2aUFDeFhRNGJ5YzFjZUxZbTVydw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-009",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Telecom industry groups seek rehearing of ruling on Universal Service Fund administration - Digital Watch Observatory",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5UTlR6ZkJYZkdHY2I0bTE3MTlzd3FwWFJDYWZ3T25FMExtckY4cm5RY2oxM1NOS1IzSkd6RGZuenN2QjZtcXlkXzh2ZlFfZkV6bEFaWWhwY2U2Undia0NCSHRmd1dZMXZDdDRpRjNRQj",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UTlR6ZkJYZkdHY2I0bTE3MTlzd3FwWFJDYWZ3T25FMExtckY4cm5RY2oxM1NOS1IzSkd6RGZuenN2QjZtcXlkXzh2ZlFfZkV6bEFaWWhwY2U2Undia0NCSHRmd1dZMXZDdDRpRjNRQjB3SVNkNWlKUXNKQXY1dw?oc=5",
         "type": "rss"
       }
     ]
@@ -1005,6 +1439,24 @@
       {
         "name": "deutsche_telekom",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVnZaUVNYQVNPenZFNEpfQUY4S19LUS1YNXhkVzFyVjZLdlZmWWUwZEZwMnJmdnNJUmdJSDlDVGY5NFkyb2R5ZWJXdTREc3QwQzZ3MmVwcHBWaWRzaWloMV8wdmxPN19ZTzhWUFNRU0ZUYUhPNkZmdldHbVhYbU1wVDVNMlZQSnFIakpxTVJUNHFneGxKNXVQakxHTmxZaGxuN0FjVy1IWFREcjBBcWtJU2tRaE1Fci05MklIRENVVjFvbWdkMEw4T21aMkFocm5G?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-11-039",
+    "date": "2026-12-11",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Ciena Corporation (CIEN.VI) company profile and facts - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SZkhseHd2TTMtd2FCQmhBaGFXcmwzejRDZnlkN2FOY3Z2THdGOFVpN0h2c2o5QUFRWUExZ0NJVXdCeTJ0OVpZWHZJYVJZakVLb3NQQVZULW0tNWJ1ZzhuZQ?oc=5\" target=\"_blan",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SZkhseHd2TTMtd2FCQmhBaGFXcmwzejRDZnlkN2FOY3Z2THdGOFVpN0h2c2o5QUFRWUExZ0NJVXdCeTJ0OVpZWHZJYVJZakVLb3NQQVZULW0tNWJ1ZzhuZQ?oc=5",
         "type": "rss"
       }
     ]
@@ -2031,6 +2483,26 @@
       {
         "name": "ciena",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMVRJRS1IS2xDRk1NcDhoSlByQUU3eTRkVEpHRkFYdUN4aExjM3BYMFczMExWMnlBTG10NUxzZGVPTkVUbVFWWENVQ0dZZDVScEx0VF91WHlkeW51RGMzWkNXUk00STRVbDBjWEtYRDJKMGs3RDI2UmhTTXJWV1VkQVlmOGpreWNuNWxQZmFvaERIUWd5b3hYbXRBNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-10-054",
+    "date": "2026-12-10",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Ciena Corporation 2026 Q4 - Results - Earnings Call Presentation (CIEN) 2026-12-10 - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGhvX29lbTdiejJLTTA5c1FqeUYwdmx1OTc3UEdlbVRQV3FzekRnNVltVWVGaFdxZDBnazczb2o1bXN4Y09jZXZob2UwcUg2dUJIck54VFV5RTI2RGdIakM0dGJiekZjaUZraV91X0",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGhvX29lbTdiejJLTTA5c1FqeUYwdmx1OTc3UEdlbVRQV3FzekRnNVltVWVGaFdxZDBnazczb2o1bXN4Y09jZXZob2UwcUg2dUJIck54VFV5RTI2RGdIakM0dGJiekZjaUZraV91X0lZTzQySGFOVm5ybVVmdnFXZ1Z2NUphNFVHSGxpOE5TX1c5bDJ0bUFUWC1QaFJjM3BLbEIw?oc=5",
         "type": "rss"
       }
     ]
@@ -3379,6 +3851,26 @@
       {
         "name": "sba_comm",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13UmNZeGFtaFIxNTNqRHNFUDhWVW1LMF9YOWQyOU5iTUdSS21DbWJXSXpkcHhlVWZxWlRIWllTRE84aWpVdnlkcUFsOHRnbjZtcGh6bVV4MlNYejM5dUxTSnlzSlI5VzZo?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "att-2026-12-08-039",
+    "date": "2026-12-08",
+    "companies": [
+      "att"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AT&T CEO predicts one or two more major telecom deals, sees further industry consolidation (T:NYSE) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQZlNsM1ZwZVRoSXdtTjU0b0JiOXZMNEY1YjlCY1JpRVpkSjA4Qmk1OTRRWWZZVUs4azhCYzBQM3FWOTZvWF9CLU15Wko1REZqZGdQbmY2eXk1T0ZtTGdmZE8tYmR5SDB0QUlGZW9KNV",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZlNsM1ZwZVRoSXdtTjU0b0JiOXZMNEY1YjlCY1JpRVpkSjA4Qmk1OTRRWWZZVUs4azhCYzBQM3FWOTZvWF9CLU15Wko1REZqZGdQbmY2eXk1T0ZtTGdmZE8tYmR5SDB0QUlGZW9KNVA1SVBrbkF6a3psSGktUWNxU0JDUHBxRjYzUTNvdV9LZExlclJTVmRGZXRhSVdQOEtKRnhLc1VLcjFhNXdCUlozc0t1RTdkdDFGd0doaTgzNDRWeWJSY3JlQm5JYw?oc=5",
         "type": "rss"
       }
     ]
