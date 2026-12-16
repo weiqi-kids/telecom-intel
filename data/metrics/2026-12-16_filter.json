@@ -1,0 +1,16 @@
+{
+  "total_raw": 293,
+  "dup_title": 163,
+  "no_date": 0,
+  "too_old": 79,
+  "gate1_fail": 4,
+  "gate2_fail": 11,
+  "passed": 36,
+  "gate2_samples": [
+    "Nokia cuts 205 jobs in Finland - Reuters",
+    "OMXNORDIC:GNOKIAZ2029 Seasonals Chart - TradingView",
+    "Ciena Corporation(NYSE: CIEN) added to Russell Midcap Index - www.marketscreener.com",
+    "Ciena Corporation(NYSE: CIEN) added to Russell Midcap Growth Benchmark - marketscreener.com",
+    "Ciena's AI Boom Is Already Priced In (NYSE:CIEN) - Seeking Alpha"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-16",
+  "date_range": {
+    "start": "2026-12-10",
+    "end": "2026-12-16"
+  },
+  "generated_at": "2026-12-16T03:22:48.050307Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "ciena-2026-12-10-002",
+      "date": "2026-12-10",
+      "title": "Ciena (CIEN) Misses Q4 Earnings Estimates - Yahoo Finance",
+      "importance_score": 0.75
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "american_tower",
+      "company_b": "sba_comm",
+      "co_mention_count": 4,
+      "rank": 2
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 15,
+      "last_week": 118,
+      "week_over_week_change": "-87%",
+      "sentiment_this_week": 0.03
+    }
+  },
+  "company_7d_summary": {
+    "ciena": {
+      "event_count": 2,
+      "sentiment_avg": 0.25,
+      "rank": 2
+    },
+    "american_tower": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "equinix": {
+      "event_count": 2,
+      "sentiment_avg": 0.25,
+      "rank": 3
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 167,
+        "last": 199,
+        "change_pct": -16.1
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-10",
+      "event_count": 54,
+      "sentiment_avg": -0.03
+    },
+    {
+      "date": "2026-12-11",
+      "event_count": 41,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-12-12",
+      "event_count": 9,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-13",
+      "event_count": 11,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 19,
+      "sentiment_avg": -0.03
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 31,
+      "sentiment_avg": -0.02
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 2,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-10 ~ 2026-12-16）共 167 則事件，重點為「Ciena (CIEN) Misses Q4 Earnings Estimates - Yah...」。Ciena、Equinix表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "AMT",
+        "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
