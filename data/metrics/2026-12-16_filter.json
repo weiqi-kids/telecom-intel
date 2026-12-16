@@ -1,11 +1,11 @@
 {
-  "total_raw": 293,
-  "dup_title": 163,
+  "total_raw": 587,
+  "dup_title": 331,
   "no_date": 0,
-  "too_old": 79,
-  "gate1_fail": 4,
-  "gate2_fail": 11,
-  "passed": 36,
+  "too_old": 152,
+  "gate1_fail": 7,
+  "gate2_fail": 23,
+  "passed": 74,
   "gate2_samples": [
     "Nokia cuts 205 jobs in Finland - Reuters",
     "OMXNORDIC:GNOKIAZ2029 Seasonals Chart - TradingView",
