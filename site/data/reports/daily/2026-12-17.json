@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:47:52.230415Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nokia-2026-12-17-010",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "AT&amp;T brings Nokia back in cozy open RAN with Ericsson",
+      "companies": [
+        "nokia",
+        "ericsson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "5g_deployment",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.lightreading.com/open-ran/at-t-brings-nokia-back-in-cozy-open-ran-with-ericsson"
+    },
+    {
+      "rank": 2,
+      "event_id": "ciena-2026-12-17-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Ciena Stock Extends Rally Thursday: What's Going On? - Benzinga",
+      "companies": [
+        "ciena"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYkNhcmVKSGRXeVl4Y1NJUDFNUmthbkFQMUI4VjVEclZJLW5PaU1qOWpSUXJoVVlGc3BMQ0lVQ3NaNWZxMUNZY0Zqd1Nxc2JuZEJJSWV0QUxsT3VHZUpzNXdWQ3h5WkYzZmNQU0lPc0Y2RnhQclQtYmtIQUk3SmppV29CcXd2dDl1THM2TW1pak1RUFFraFd6Y0oyZHNaa1N5bTg1V0h5MHl1Rzg3MVEyV016dVRHNW8?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "ciena-2026-12-17-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Ciena Stock Extends Rally Thursday: What's Going On? - TradingView",
+      "companies": [
+        "ciena"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYmJVOXlzRGFtd05yOTItWGlTdkFHdkszR1dXV3U2NE9mNXRtR1labzZJV0hwd3FIazlaVkFWVklqWFk2SHVaSnJjanFTZVQ4YXJjZzg1c25MM3dqNTc0N01TWnhlXzE3LU9Tc3g1WEtXTmNGUFVXOFNGczZqaUJwNjZuY3lHMjVNSlFvOUZjUUNmOTVXTEVlejBOSkk0OHpnaFBCT0ZhNG5CUjBlZVE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-17-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Telekom launches dedicated kids’ section on MagentaTV - Broadband TV News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "fiber_buildout",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVmlKMmFEcHJVNnVqLUpBTGpYSFB0a2I5YVRrWlBqbENaem1hamVhODVReGo0NGxTNUlrelg3aFczcVBTMTlmMWxkTm5BTDdHRTI5bVZQTjlfcU96Ql9wcGt2cGZ6MUxhRnN0UHJVeW55RWd3VzRCVFYyM0RRZFpWcGFGZW5xUVRMWnpjOEVYUF92cUZwRWpid0pJZDg?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "softbank-2026-12-17-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "SoftBank Corp. to Triple Annual Broadband Universal Service Fee - marketscreener.com",
+      "companies": [
+        "softbank"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "fiber_buildout",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX0ZPazFEcGE3RUNtSFRTU2NTS2thWnd6UHJHSVpFZkczd2tGSlZQbWlnczRzc29ZZ045QlAzT1ZWNVNVQ3ItYkJPVGtGSTAwSk9YeEx1eTJtbVlYcnhNbGR3a0NpRTdKWlJDUTZyVlY5ZGJINFNmSDMydnhRYWtVSG5WZlh6UUtaM3QzMHdHV29vMG9peUU5cEdDRWtMclVtejdLaTd3TWZ3RndYSER4bnpnV2Yxdw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 18,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "fiber_buildout": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.12,
+      "sentiment_7d_avg": null
+    },
+    "5g_deployment": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 18,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 16,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "ciena",
+        "count": 2
+      },
+      {
+        "id": "nokia",
+        "count": 2
+      },
+      {
+        "id": "softbank",
+        "count": 1
+      },
+      {
+        "id": "american_tower",
+        "count": 1
+      },
+      {
+        "id": "equinix",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 18
+      },
+      {
+        "id": "fiber_buildout",
+        "count": 4
+      },
+      {
+        "id": "5g_deployment",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 295,
+    "dup_title": 179,
+    "too_old": 69,
+    "gate1_blocked": 4,
+    "gate2_blocked": 13,
+    "passed": 30,
+    "pass_rate": "25.9%",
+    "gate2_block_rate": "11.2%",
+    "gate2_samples": [
+      "Nokia cuts 205 jobs in Finland - Reuters",
+      "OMXNORDIC:GNOKIAZ2029 Seasonals Chart - TradingView",
+      "Bronstein, Gewirtz & Grossman, LLC Encourages Ciena Corporation - The National Law Review",
+      "Ciena Corporation(NYSE: CIEN) added to Russell Midcap Index - www.marketscreener.com",
+      "Ciena Corporation(NYSE: CIEN) added to Russell Midcap Growth Benchmark - marketscreener.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 18 則事件，焦點為Ciena、諾基亞、軟銀相關動態：「AT&amp;T brings Nokia back in cozy open RAN with Ericsson」。主要關注主題為產業通用、光纖建設、5G 部署，市場情緒中性。",
+    "signals": [
+      {
+        "text": "AT&amp;T brings Nokia back in cozy open RAN with Ericsson（5G 部署、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Ciena Stock Extends Rally Thursday: What's Going On? - Benzinga（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

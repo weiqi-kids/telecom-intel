@@ -1,0 +1,16 @@
+{
+  "total_raw": 295,
+  "dup_title": 179,
+  "no_date": 0,
+  "too_old": 69,
+  "gate1_fail": 4,
+  "gate2_fail": 13,
+  "passed": 30,
+  "gate2_samples": [
+    "Nokia cuts 205 jobs in Finland - Reuters",
+    "OMXNORDIC:GNOKIAZ2029 Seasonals Chart - TradingView",
+    "Bronstein, Gewirtz & Grossman, LLC Encourages Ciena Corporation - The National Law Review",
+    "Ciena Corporation(NYSE: CIEN) added to Russell Midcap Index - www.marketscreener.com",
+    "Ciena Corporation(NYSE: CIEN) added to Russell Midcap Growth Benchmark - marketscreener.com"
+  ]
+}
