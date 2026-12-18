@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-18",
+  "date_range": {
+    "start": "2026-12-12",
+    "end": "2026-12-18"
+  },
+  "generated_at": "2026-12-18T14:33:26.849000Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "ciena-2026-12-14-001",
+      "date": "2026-12-14",
+      "title": "Weekly Recap: Ciena Q4 revenue beat estimates and EPS missed, and FY2027 guidance rose - TradingView",
+      "importance_score": 0.75
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 77,
+      "last_week": 83,
+      "week_over_week_change": "-7%",
+      "sentiment_this_week": 0.04
+    },
+    "fiber_buildout": {
+      "this_week": 9,
+      "last_week": 9,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.11
+    },
+    "5g_deployment": {
+      "this_week": 3,
+      "last_week": 3,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "earnings": {
+      "this_week": 3,
+      "last_week": 10,
+      "week_over_week_change": "-70%",
+      "sentiment_this_week": 0.33
+    }
+  },
+  "company_7d_summary": {
+    "ciena": {
+      "event_count": 11,
+      "sentiment_avg": 0.09,
+      "rank": 1
+    },
+    "american_tower": {
+      "event_count": 8,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "equinix": {
+      "event_count": 7,
+      "sentiment_avg": 0.21,
+      "rank": 4
+    },
+    "nokia": {
+      "event_count": 7,
+      "sentiment_avg": 0.14,
+      "rank": 5
+    },
+    "deutsche_telekom": {
+      "event_count": 8,
+      "sentiment_avg": -0.12,
+      "rank": 3
+    },
+    "softbank": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "sba_comm": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "verizon": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "ericsson": {
+      "event_count": 4,
+      "sentiment_avg": 0.12,
+      "rank": 6
+    },
+    "att": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 184,
+        "last": 217,
+        "change_pct": -15.2
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-12",
+      "event_count": 10,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-12-13",
+      "event_count": 12,
+      "sentiment_avg": 0.04
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 21,
+      "sentiment_avg": -0.02
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 50,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 38,
+      "sentiment_avg": 0.08
+    },
+    {
+      "date": "2026-12-17",
+      "event_count": 33,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-18",
+      "event_count": 20,
+      "sentiment_avg": 0.03
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-12 ~ 2026-12-18）共 184 則事件，重點為「Weekly Recap: Ciena Q4 revenue beat estimates a...」。Equinix表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "Ciena",
+        "reason": "本週出現 11 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "AMT",
+        "reason": "本週出現 8 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "Equinix",
+        "reason": "本週出現 7 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

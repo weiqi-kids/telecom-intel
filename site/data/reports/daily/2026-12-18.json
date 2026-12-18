@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:33:26.696720Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "ciena-2026-12-18-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Is Ciena Worth Buying as Earnings Growth Meets a Valuation Premium? - The Globe and Mail",
+      "companies": [
+        "ciena"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLTlJRHpPSVhsQmZYem9BcDFVOHVwZzVYSU50QmFrcjRrRThsbER2TGIxcWJVbHh1RVFwMnNRcGpDeXdqQ21CcVhLZV9NXzctaFhKbThmWlFCV1pPNXFwYVRPdzFUUFJrQ0tpeVVGQ0VWVFQwMWMtVEJ4VTNNZENmR1hzemxGQ0NaX1FPQTlBT2RFM2JuTTJITzZDdjZfZ1VacG9ubjM3OUdQenF3bnJiel9Yek5UU1VJLTF3TWJ0NTI4WVRfb2ZoU3ZDUEtIZHRpemM5ZldUUTZiRjBYRU5XRXVvUmFFbzg?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-18-016",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Telcos’ missing sales microagents (Reader Forum)",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://rcrwireless.com/20261218/reader-forum/telcos-missing-sales-microagents-reader-forum"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-18-020",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Budget 2027: Telecom Wants Levy Relief, Will Your Mobile Bill Feel The Difference? - NDTV Profit",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU1pHYnNoSkFfMzM0SkdZVzBXMC1yeVBnR2p4NzZTRlhtMVR1UHNZY00tWmJ4RjE1cDZBVlczVHVTVXVhcUo4Wlg4dURlbW1PTEcxTEdUQnpSSmxuS3pBTzdYX3hudkM1TkotZFpscTBJZVZQeGd0ckVYT056ZlA4RGhEbmlrdUlNb2UtVDVkaXUzY2daVm12bnRUaGJRVWVwZ0w1QmFyV09MMEh1cndJQndLRGdzSGtrLWV4YllOUEFid9IBygFBVV95cUxOWW40bTNzbU83WkRoczVfeXZHZXNZaVZoZGowaU5oRWJSSHMzVy1TRU5NWEpFYVpaOFYtYi02TEtjcFhYbFBDM1JyLUwwMGtOZGFIRFpOQ3ZCVGFzckZaTWN5aDRqYXo1T2wzaW51ajBTaWl3VDlFRFhROGRVV051ZDFqVnlOTjRTU3dRT04xM2wtdFpaVC0zWlgyTGI1OUlDVG84aUp2UHZvY0VURUsyTEJMM09ndTBaZ0xUbTZEWmZuaWpsNE1wMUh3?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "deutsche_telekom-2026-12-18-014",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Deutsche Telekom to carry on with Huawei in 5G upgrade",
+      "companies": [
+        "deutsche_telekom",
+        "ericsson",
+        "nokia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": [
+          "ericsson",
+          "nokia"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.lightreading.com/5g/deutsche-telekom-to-carry-on-with-huawei-in-5g-upgrade"
+    },
+    {
+      "rank": 5,
+      "event_id": "ericsson-2026-12-18-019",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Telecom news: AT&T, Nokia, Ericsson, WOW! Internet, Turk Telekom - TelecomLead",
+      "companies": [
+        "ericsson",
+        "att",
+        "nokia"
+      ],
+      "related": {
+        "customers": [
+          "att"
+        ],
+        "suppliers": [
+          "ericsson",
+          "nokia"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM3c2dlpYT2lxb0U5cGZSallqWlJBM2RsVWxWMGxnZUQzT2RNeDZ4WWo1ZnIxM0pVbnBRUldabDZtdHplemFmMllCNzZ1b20tZ3VtMndCOEJ5LU9tR3dlMTdwN0dKby1Pa3BxcXRtNDdDLWtCQ1B3U3JfYUhYS0FSS0dhRDNZQjVUeDJjaXNkazVnbkJNbnQtX9IBoAFBVV95cUxOSTg5dEhvSEI3M0ZPOWI4Z2h1Qk5wbnI4S1pNdVAzdGoya0s4LVg5QWdaSmJfUW9xeG5wdEpyT3U3N1g1WkhpcDBhSzNQVndkX3BVTGxTcVZCUXljSTNrUF9XTW9DaHhfMFFkMG9EVjZUdHN3NENkQVhXZGh2SndGbjB6bk5ITjMzamJpOTFRRVdqYmNRbktueGlfTXN5ci10?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 18,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.03,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.33,
+      "sentiment_7d_avg": null
+    },
+    "fiber_buildout": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "ericsson",
+      "to": "nokia",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 20,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 16,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "ciena",
+        "count": 4
+      },
+      {
+        "id": "deutsche_telekom",
+        "count": 3
+      },
+      {
+        "id": "nokia",
+        "count": 3
+      },
+      {
+        "id": "american_tower",
+        "count": 2
+      },
+      {
+        "id": "ericsson",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 18
+      },
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "fiber_buildout",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 305,
+    "dup_title": 177,
+    "too_old": 73,
+    "gate1_blocked": 4,
+    "gate2_blocked": 7,
+    "passed": 44,
+    "pass_rate": "34.4%",
+    "gate2_block_rate": "5.5%",
+    "gate2_samples": [
+      "Nokia cuts 205 jobs in Finland - Reuters",
+      "OMXNORDIC:GNOKIAZ2029 Seasonals Chart - TradingView",
+      "Bronstein, Gewirtz & Grossman, LLC Encourages Ciena Corporation - The National Law Review",
+      "Ciena Corporation: 12-Monats-Kursziel auf $382,18 gesenkt, Aufwärtspotenzial von 28% - TradingView",
+      "How Deutsche Telekom turns conversation into connection - OpenAI"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 20 則事件，焦點為Ciena、德國電信、諾基亞相關動態：「Is Ciena Worth Buying as Earnings Growth Meets a Valuatio...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Is Ciena Worth Buying as Earnings Growth Meets a Valuation Premium? - The Glo...（法說會、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Telcos’ missing sales microagents (Reader Forum)（法說會、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
