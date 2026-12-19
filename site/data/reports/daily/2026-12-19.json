@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:46:18.385039Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "ceragon-2026-12-19-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Ceragon Networks Ltd. (CRNT) Stock Price Prediction for 2027, 2030-2040 - Traders Union",
+      "companies": [
+        "ceragon"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00NWcweEVobVBQWlo0ZUh1QWppRWFmc1pYX0lEU0V2aHA5SGJvenFHbGJmQm1oZXozLUxCbkNMbDc3N0hxcDdGVGFsOWhiWUtlakpBWHJZdm5GWnowdm9LS25EVHU?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "sba_comm-2026-12-19-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "SBA Communications (SBAC) Stock Could Be A Bargain Following Its 45% Fall - Yahoo Finance",
+      "companies": [
+        "sba_comm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPazd3LTlCY3YxanVNTGhGcEFJMy1SUmtESGN0SHQ2MGxKdGMyaFJPTDdXYTkyb1gtdTBGTGJVQUNsdWhYR01wZWdOZWpxcnpRU1dfUmZCN0dRZXJjMm1MaGlnSjBMWThpLTZmWFhBWVFNRDQxOHhfclRUU3JPSnJZUFBMVlpUNHJUMURKVjRKT2FqdXI3YnJaZG5tcG9kX1IxMmc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "sba_comm-2026-12-19-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "SBA Communications chairman Jeffrey Stoops sells $9.08M in stock - Investing.com",
+      "companies": [
+        "sba_comm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMGJxVDJnc1p2MUJCdlJBSXFVMWhfeGRnQ0dfTEtpZ0FsTzRMM2NxTnBFbE1OTzloeTJ5YmhJbjJYcGp6MTJwOXVMaFU1SHBEczFtTFR0MER2dVYxZTJUaHlRdFp0MnlmdFhyMlZySzN0YTNGbi1ybEw4cjR1b2JIaFB5UnVTUk5RVzU0S3dqaFhJRVJxalh1eEdzT1ZFUV95OU9mY3lLQ0dlejdyX2s2b1B5cE9yQUVPSTlwSkZ3bF9nbjVlX2c?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "sba_comm-2026-12-19-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Form 4 SBA Communications Corp: Joshua Koenig (EXECUTIVE VP/GENERAL COUNSEL) For: 16 December - Investing.com India",
+      "companies": [
+        "sba_comm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUDJLeG00RHBGRnU1UjhxNElKaFhnazRlY3ZGT3dTV0Z4ODJLS0J6X1h3aVBmOTA5cXU4cmZBOFJVZTc0Y2hweUFKa1FsaFdPVXU4akdPUHNlRVl6SVBxRm1rWXZETzVHV2ZycU44Q3p6S1gzWkxNd3FfdE9BcHhDaHdySGxaa01jVW5JZUMzazZ0Rm1mZE1WYnY3ZWQxTGNEeU5KMGZJOUJuV1Y2QUpNSVFWOW9KMzJINVlNakZrR0U5djVMWEtDQlFucEg3ZXRUSDBFMG9qZGg3QVItSl9BT1d4TQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "sba_comm",
+        "count": 3
+      },
+      {
+        "id": "ceragon",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 295,
+    "dup_title": 186,
+    "too_old": 69,
+    "gate1_blocked": 5,
+    "gate2_blocked": 10,
+    "passed": 25,
+    "pass_rate": "22.9%",
+    "gate2_block_rate": "9.2%",
+    "gate2_samples": [
+      "Nokia cuts 205 jobs in Finland - Reuters",
+      "Nokia Corporation Sponsored (NOK) market cap: $46.77B - Quantisnow",
+      "Ciena Corporation (CIEN) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+      "Bronstein, Gewirtz & Grossman, LLC Encourages Ciena Corporation - The National Law Review",
+      "Ciena Corporation: 12-Monats-Kursziel auf $382,18 gesenkt, Aufwärtspotenzial von 28% - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為SBA、Ceragon相關動態：「Ceragon Networks Ltd. (CRNT) Stock Price Prediction for 2...」。主要關注主題為產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Ceragon Networks Ltd. (CRNT) Stock Price Prediction for 2027, 2030-2040 - Tra...（產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "SBA Communications (SBAC) Stock Could Be A Bargain Following Its 45% Fall - Y...（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

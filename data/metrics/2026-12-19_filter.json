@@ -1,0 +1,16 @@
+{
+  "total_raw": 295,
+  "dup_title": 186,
+  "no_date": 0,
+  "too_old": 69,
+  "gate1_fail": 5,
+  "gate2_fail": 10,
+  "passed": 25,
+  "gate2_samples": [
+    "Nokia cuts 205 jobs in Finland - Reuters",
+    "Nokia Corporation Sponsored (NOK) market cap: $46.77B - Quantisnow",
+    "Ciena Corporation (CIEN) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+    "Bronstein, Gewirtz & Grossman, LLC Encourages Ciena Corporation - The National Law Review",
+    "Ciena Corporation: 12-Monats-Kursziel auf $382,18 gesenkt, Aufwärtspotenzial von 28% - TradingView"
+  ]
+}
