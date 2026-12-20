@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:59:00.623772Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "american_tower-2026-12-20-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "American Tower (AMT) Stock May Trade At A 36% Discount On Cash Flow - Simply Wall St",
+      "companies": [
+        "american_tower"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORWR3a3dkSnFzeWUxTXJzay1lYjl3S3NwcWQtSVZ4RmNzQWNyRG05MVEyaG5JdkZjRVNXN2FuSjR0OXZDOHJvTkdaU0M2emNhZFpsSGZoQUl3SHNMclhEb3FVTERmWmpCOG43RnZXeVBBOVduVkpWNEZ0RFB4dmtIQWNtRWtBSjRIQTZNUXlqSVowQnl4Rl95ekY4Y0hnMWswUk9FTGFrWFdBSzM3eG0xU182SDFUWkY4a2hHZHhFSG9GbkRvWmxKMnY3QVnSAdIBQVVfeXFMTUxpQ3llZjZwcWhFLUl5RFRQQTJ2c21ZR1RFc3k2VTBpT21lQ1VtcHFMN0xEeDQ2U1dDOTFnMVQxUWxZaUZfbWpTSE15WUg3cHRFXzRfMDFnWF9YMEk3VDVIc3lNendCYVo0R0E0ejIwT2hDT2FJX3R1Um9LaHZZYlZ5alRRcjNwSldfcGR4YUduT3FNeWxTWW9DeUNXeGpyZ2dNeUY5eTlaVUZ3Rk1rb1JxYzYyaFptRF9TUThFR0pLbnNTLU9EQndVWkpRblNYdllR?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "american_tower",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 308,
+    "dup_title": 204,
+    "too_old": 81,
+    "gate1_blocked": 5,
+    "gate2_blocked": 8,
+    "passed": 10,
+    "pass_rate": "9.6%",
+    "gate2_block_rate": "7.7%",
+    "gate2_samples": [
+      "Where do you anchor an AVWAP? Nokia shows why anchor age matters for NYSE:NOK by goidelg - TradingVi",
+      "Nokia cuts 205 jobs in Finland - Reuters",
+      "Nokia Corporation Sponsored (NOK) market cap: $46.77B - Quantisnow",
+      "Ciena Corporation (CIEN) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+      "Bronstein, Gewirtz & Grossman, LLC Encourages Ciena Corporation - The National Law Review"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為AMT相關動態：「American Tower (AMT) Stock May Trade At A 36% Discount On...」。主要關注主題為產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "American Tower (AMT) Stock May Trade At A 36% Discount On Cash Flow - Simply ...（產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "AMT為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,5 +1,25 @@
 [
   {
+    "id": "american_tower-2026-12-20-001",
+    "date": "2026-12-20",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower (AMT) Stock May Trade At A 36% Discount On Cash Flow - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxORWR3a3dkSnFzeWUxTXJzay1lYjl3S3NwcWQtSVZ4RmNzQWNyRG05MVEyaG5JdkZjRVNXN2FuSjR0OXZDOHJvTkdaU0M2emNhZFpsSGZoQUl3SHNMclhEb3FVTERmWmpCOG43RnZXeV",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORWR3a3dkSnFzeWUxTXJzay1lYjl3S3NwcWQtSVZ4RmNzQWNyRG05MVEyaG5JdkZjRVNXN2FuSjR0OXZDOHJvTkdaU0M2emNhZFpsSGZoQUl3SHNMclhEb3FVTERmWmpCOG43RnZXeVBBOVduVkpWNEZ0RFB4dmtIQWNtRWtBSjRIQTZNUXlqSVowQnl4Rl95ekY4Y0hnMWswUk9FTGFrWFdBSzM3eG0xU182SDFUWkY4a2hHZHhFSG9GbkRvWmxKMnY3QVnSAdIBQVVfeXFMTUxpQ3llZjZwcWhFLUl5RFRQQTJ2c21ZR1RFc3k2VTBpT21lQ1VtcHFMN0xEeDQ2U1dDOTFnMVQxUWxZaUZfbWpTSE15WUg3cHRFXzRfMDFnWF9YMEk3VDVIc3lNendCYVo0R0E0ejIwT2hDT2FJX3R1Um9LaHZZYlZ5alRRcjNwSldfcGR4YUduT3FNeWxTWW9DeUNXeGpyZ2dNeUY5eTlaVUZ3Rk1rb1JxYzYyaFptRF9TUThFR0pLbnNTLU9EQndVWkpRblNYdllR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "ceragon-2026-12-19-001",
     "date": "2026-12-19",
     "companies": [
@@ -73,6 +93,103 @@
       {
         "name": "sba_comm",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUDJLeG00RHBGRnU1UjhxNElKaFhnazRlY3ZGT3dTV0Z4ODJLS0J6X1h3aVBmOTA5cXU4cmZBOFJVZTc0Y2hweUFKa1FsaFdPVXU4akdPUHNlRVl6SVBxRm1rWXZETzVHV2ZycU44Q3p6S1gzWkxNd3FfdE9BcHhDaHdySGxaa01jVW5JZUMzazZ0Rm1mZE1WYnY3ZWQxTGNEeU5KMGZJOUJuV1Y2QUpNSVFWOW9KMzJINVlNakZrR0U5djVMWEtDQlFucEg3ZXRUSDBFMG9qZGg3QVItSl9BT1d4TQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ceragon-2026-12-19-005",
+    "date": "2026-12-19",
+    "companies": [
+      "ceragon"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Live Ceragon Networks Ltd. (CRNT) Technical Analysis - Traders Union",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBDRzZOc1Znck9nbnRuVWtCNmZhWnN2bHVXdHN4Sno1QUNJeWtSbjZSOXNoSlpLQXI1eWFOaXBfY0F1WEVxQjVvenFMbHRaLUpzSHJmRnZpNU9fVFMyRnlrbDBvcmFmem5BT1FSaXRDNA",
+    "sources": [
+      {
+        "name": "ceragon",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDRzZOc1Znck9nbnRuVWtCNmZhWnN2bHVXdHN4Sno1QUNJeWtSbjZSOXNoSlpLQXI1eWFOaXBfY0F1WEVxQjVvenFMbHRaLUpzSHJmRnZpNU9fVFMyRnlrbDBvcmFmem5BT1FSaXRDNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "equinix-2026-12-19-006",
+    "date": "2026-12-19",
+    "companies": [
+      "equinix"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Equinix (EQIX) Sells Data Center Stake, Is The Upside Already Priced In? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPenNHRjhOb3VEd3Z1dnp5TmtrRUt1VEp5dG5OTW5tbDkyXzBLdUZJbkIwRXRFTEtoWi1pR2h5b2xKdDlLZXZyd0FKNVpFT3Yyd3gwd1A1ZWRVSEFBdVlIaXNWelExUEE3ZmR3Zmdzaj",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPenNHRjhOb3VEd3Z1dnp5TmtrRUt1VEp5dG5OTW5tbDkyXzBLdUZJbkIwRXRFTEtoWi1pR2h5b2xKdDlLZXZyd0FKNVpFT3Yyd3gwd1A1ZWRVSEFBdVlIaXNWelExUEE3ZmR3ZmdzajhUUkJkN1UzUzFpNDFOMV9kX182WHVrRTBZeGJxeUZVSGhqR3JXcHNTYkJ5SQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "equinix-2026-12-19-007",
+    "date": "2026-12-19",
+    "companies": [
+      "equinix"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Earnings Growth Outlook Could Be A Key Test For Equinix Stock (EQIX) - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQMzM5X04td0Q5a2FtVF9aX3NKTUVlR1QwTlh3QVRNUWRJYlFuajZxYW1QZ2Y3ckNzSVFjMlNnYjEyZ2ZoRUtkSDRHcm45WWx5bHhseHdtWHlkdnJ4bS1HTTdJZGtLRnAzT2ZfSEdZR2",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMzM5X04td0Q5a2FtVF9aX3NKTUVlR1QwTlh3QVRNUWRJYlFuajZxYW1QZ2Y3ckNzSVFjMlNnYjEyZ2ZoRUtkSDRHcm45WWx5bHhseHdtWHlkdnJ4bS1HTTdJZGtLRnAzT2ZfSEdZR2szWjlNclVxUnBESzdjczVNcFEyZVgtV2FERkoycF9PcFpMNFJQR3hrRnN0Wjk5Xzg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-19-008",
+    "date": "2026-12-19",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Afriwave Telecom marks 10-year milestone in Ghana's telecom industry - GhanaWeb",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDV0WDV1Uk92ZDNVV09BcXJzbEs1ZUo2dkV6c0hmcHRZZm43UmV4Vm9qTkhhSTVhWGhJaHkydV9tZmt6SHFxaVJGdTVWUmJzQ2x3Z1JnSlZCYzA2aEY2OHR3ekt3MUpHMVEzRm1pWj",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDV0WDV1Uk92ZDNVV09BcXJzbEs1ZUo2dkV6c0hmcHRZZm43UmV4Vm9qTkhhSTVhWGhJaHkydV9tZmt6SHFxaVJGdTVWUmJzQ2x3Z1JnSlZCYzA2aEY2OHR3ekt3MUpHMVEzRm1pWjhUSDFkZzQ2ajRaNDVTVE1tWENjZ1NFVFFjdVRYNzMtaTlWV0V3TFV3OEVTR3NLQmtReC1xUWxiQjdvVlFBcXZMWmEtLTZxYnpGcEM3Q3FGQmt5QQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-19-009",
+    "date": "2026-12-19",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Orange, Bouygues Telecom and Free Sign €20.35 Billion SFR Acquisition Deal, Reshaping French Telecom Market - TelecomLead",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQUGpTUVlqNExoRGdndDd2emwtNGdLcWw1TGhLUHd2bU92LUI4R1pqZHZ6eU1rQUxwS1EyQ3prY2NWSjFhVUhDSkNNLXp1OUpFb0g5SnRHbVhweEFRd2xDUURrSjJLSk85ekxBb0J6bX",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUGpTUVlqNExoRGdndDd2emwtNGdLcWw1TGhLUHd2bU92LUI4R1pqZHZ6eU1rQUxwS1EyQ3prY2NWSjFhVUhDSkNNLXp1OUpFb0g5SnRHbVhweEFRd2xDUURrSjJLSk85ekxBb0J6bXpsTVlLOUFJWEwwX2lEc2VLT1ZOWF93N09iSGgwZ1lMVlg0WUpnUy13NTEwMNIBowFBVV95cUxQMlZxRklaREE4QW1KdDNFY2EwSEZNWlp5RmdQQ1lQUTV3V1ItS1FZaHBiQXpnMFl6MTJsTFZTUVdqN09TSWxGN0lOLTZiWU5qTXVKUjhpQmdueWM5YV91Vkk2ODlDNmdpUDhSTnNza0tMTG10TndrMHdWYjdyNDF3T2Jrcm91N2EwYUhuMkNwZlRyeWFOdFJEdDJZV0ZYazlBOS1r?oc=5",
         "type": "rss"
       }
     ]
@@ -716,6 +833,42 @@
       {
         "name": "google_news_telecom",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GYzBZcDBGN09YczBsN3pLRXNxaTZaV2FVZFU0QWdVOEExNk5mWEIwa1pJZDlVaWdtbWtTS05tc3IwT2lFR053TG9IN3FqOEt1MzB4MnJLWnpuVXlnakFDRU14NNIBXEFVX3lxTE4zYnQtVWRyYURtSW12SUlybFdpaUI1V1d5Qm93SnRIcFMxTFE1U3VvdzFGWDZHU3ZDY2dhS0Q4ZzlvYkdKRHVDY0ZzWTlUMUh1ZEdJSVltMEJLb3VL?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "softbank-2026-12-18-034",
+    "date": "2026-12-18",
+    "companies": [
+      "softbank"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "SFTBY - Softbank Group Corp | News - OTC Markets",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxOd0ZIUE9TT041el9fanluSmtGZF9KTERYUTY5aDdtX1Rmc1FkYjdXOTZrUmVLenhsVk16RjJ4bEVGSXN3b1JORHRSeWg4eFVNOHc5TEEtSmRpQnBsS0dTbXYyUGI4MzdwRGRna0E4Un",
+    "sources": [
+      {
+        "name": "softbank",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOd0ZIUE9TT041el9fanluSmtGZF9KTERYUTY5aDdtX1Rmc1FkYjdXOTZrUmVLenhsVk16RjJ4bEVGSXN3b1JORHRSeWg4eFVNOHc5TEEtSmRpQnBsS0dTbXYyUGI4MzdwRGRna0E4UnRDZnRib1g5cTk5dHdfcjF1N0RISXBlLXFPSlBvLUtka3RSOGpMV3pSQVNDYW5MajdUei1ScURLWWk3VEEwNGlMaXl3N0ZaWS1xWTlsZm5CdjNUZk11MGNVUXZlQXBfRlJsX0IyUTdsdGpLSVhHSDFGX0xJTGxCaml6UkR5TEs5djBiNlRTTGZib0h3QTNrNjYy?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-18-035",
+    "date": "2026-12-18",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Afriwave Telecom Ghana Marks 10 Years in Telecommunications Industry - Modern Ghana",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyMXJETnRuVlp5Mm00SXpPZWtCRjlzMGlEMVlEWGJCeUV3Z01idXhoc19URzhJMFU1bmV3THZFWS1PYzdJLWExdnZ0LU5NbnR2OGE4dzZJNHVfOHBBa1V1dGQ3UdIBXEFVX3lxTFBBME",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyMXJETnRuVlp5Mm00SXpPZWtCRjlzMGlEMVlEWGJCeUV3Z01idXhoc19URzhJMFU1bmV3THZFWS1PYzdJLWExdnZ0LU5NbnR2OGE4dzZJNHVfOHBBa1V1dGQ3UdIBXEFVX3lxTFBBMEFKYzI3aHpLeW03alRtYkF2OGtLTXZERVJJV0tTTm5DTzB0VjV3Rmh0SFYtQlI4SndKN25pU0lHbFprV3dfOXoyTE5rLWNUdHotTGFYQlNsYVB6?oc=5",
         "type": "rss"
       }
     ]
@@ -1465,6 +1618,47 @@
       {
         "name": "google_news_telecom",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcktmMjlhVlEwd3ZGQjJEQ3lxaWxiYndZMVk3dlBZRjVjM1hWUGptNy1FRUs0bXBGQi1udDJ3MGVaZDZpbzVVcER4U3JIYWZVTmlEa29zZlpZeThHN2xvb25uV29pRFFUUnM5ak9oSkdFUmJnRHlZOTJfdVgxQjY0OEFMRHdMaXpIcGwxN3g0eF8yN2t2TDc0QkFaYWxvSnhVWU40SWE4R3J4ZW43SDJlVXYwMnpDRzhIaGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nokia-2026-12-17-040",
+    "date": "2026-12-17",
+    "companies": [
+      "nokia"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Can Nokia's Long-Term BT Deal Drive Growth in Its Networking Business? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUJ1b2J3Um9ZajRzeDd1WlYweXJVa2lOTkdsM1RQajJVRldlOGRNbm8tTTJ0a0w3bGFsd2Mya2NCU2gzNG1sMFlJdlNpclJ0RmRvU3N2TmFTV2dIRXlwcDZ2OGV3aFhRVHdPZXhpTD",
+    "sources": [
+      {
+        "name": "nokia",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUJ1b2J3Um9ZajRzeDd1WlYweXJVa2lOTkdsM1RQajJVRldlOGRNbm8tTTJ0a0w3bGFsd2Mya2NCU2gzNG1sMFlJdlNpclJ0RmRvU3N2TmFTV2dIRXlwcDZ2OGV3aFhRVHdPZXhpTDVGaU8wV29BSWc4SGVGS0ZkbnpIck1RRGNxX1J6SHRn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "calix-2026-12-17-041",
+    "date": "2026-12-17",
+    "companies": [
+      "calix"
+    ],
+    "topics": [
+      "arpu",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "ECE Fiber Invests in Calix Agent Workforce To Accelerate Growth, Building on 76 NPS and ARPU Gains - Quantisnow",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX09IX0VaS2JpMmNqT3dDLTBSMDhTOHc0bnlpR0VaR3lnMzMxRTV6OEdhVS13dlpGeHpOaVdqQWpEUFpNTFF3RmliM1RHNUpoTGpNUGJBZV9uMGRnWmRQSlF1ejFLVW51TUhhQmV5Tj",
+    "sources": [
+      {
+        "name": "calix",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX09IX0VaS2JpMmNqT3dDLTBSMDhTOHc0bnlpR0VaR3lnMzMxRTV6OEdhVS13dlpGeHpOaVdqQWpEUFpNTFF3RmliM1RHNUpoTGpNUGJBZV9uMGRnWmRQSlF1ejFLVW51TUhhQmV5TjhsOEV3eU1jUE10eWVHbEk0Q1dvdXhsZ2FTd2JmZDF1bXZMdHV6MmdlTzRHYmh0YlV4Zl93dGE0YnVnUQ?oc=5",
         "type": "rss"
       }
     ]

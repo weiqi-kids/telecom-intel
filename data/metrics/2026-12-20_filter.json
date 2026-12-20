@@ -1,0 +1,16 @@
+{
+  "total_raw": 308,
+  "dup_title": 204,
+  "no_date": 0,
+  "too_old": 81,
+  "gate1_fail": 5,
+  "gate2_fail": 8,
+  "passed": 10,
+  "gate2_samples": [
+    "Where do you anchor an AVWAP? Nokia shows why anchor age matters for NYSE:NOK by goidelg - TradingVi",
+    "Nokia cuts 205 jobs in Finland - Reuters",
+    "Nokia Corporation Sponsored (NOK) market cap: $46.77B - Quantisnow",
+    "Ciena Corporation (CIEN) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+    "Bronstein, Gewirtz & Grossman, LLC Encourages Ciena Corporation - The National Law Review"
+  ]
+}
