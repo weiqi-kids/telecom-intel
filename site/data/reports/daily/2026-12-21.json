@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T17:27:28.574552Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-21-019",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "China's optical firms ride turbulent AI market",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.lightreading.com/optical-networking/china-s-optical-firms-ride-turbulent-ai-market"
+    },
+    {
+      "rank": 2,
+      "event_id": "nokia-2026-12-21-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Nokia Corporation (NOKIA) Senior Manager Acquired 192 Shares - TradingView",
+      "companies": [
+        "nokia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWTRWaGJXQmQ3emRCZDB0TDlPS3cxU0dZMnd5ZjU1OGlzZ1MtNjA5eTdEYlhBYWZwaldrREtYY1k3YUJ3VFc5aVRYUGVQUXRlcTZ5TXZ3TGFBQUFlcFdvRTZKVGlfcjFqclh6cHpmMzNXaGpCZWduc0dXQ1pVaHNmY21taVRIbVp4YXpyRGxxbHdhM1NucmN4Z19NSmxuZk1SUl9YaVRIaWJOUDgxX252NWVhVVlBSjhrZmJQVw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "nokia-2026-12-21-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Nokia Corporation - Managers' transactions (Owczarek) - www.marketscreener.com",
+      "companies": [
+        "nokia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR2dvYllnLVhadEZJZHBrZWhfTHBfcldGWktDdFpFaFFLMmdjN0dhZGQ1M25RN0szRlpzRlBTZk1XV2pGeWh0ZDRCZmo4bWZ6WWo4R3N3Z2tDZVAyOERwZUREVE5wRktVWlJfV3V2amtBQXhRcWc1cXFTYm83dkZ3YUtvcV8ybFU0dkxrY1Zob3g5eTlJZXR0dS14REd4blVUQmpV?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "nokia-2026-12-21-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Nokia Senior Manager Owczarek Acquires 192 Shares | NOK SEC Filing - Form 6-K - StockTitan",
+      "companies": [
+        "nokia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUthbW9ZMXRFTW9yTDhMeGZUUlRidVI4MkdsT3ZlS1dZMWFzUG11N1hMR3ZNYXdaY0V2SXdLRjZTRk5EcGVTajBDNE93eXhFenhOb2hROVJwZTR0Q0lmOEdYREl6WF9iRXprTm9DWWRNaU0wLVBYV0I1SmRVTjc3bVJtQTFab2NXTnREVF9Ia0kwUkJVS0dmMldMNlR5MmdyUGFkWlFwMDM?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "deutsche_telekom-2026-12-21-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Deutsche Telekom to Bid for EU Support for Bavarian Data Center - Bloomberg.com",
+      "companies": [
+        "deutsche_telekom"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeUdvMnZWb2VvZnM1ekFOR3BSTTNZdWM4cl9ubjRqdUZndEVsVVY4XzBGaDI1dEEweU5hdE9Kc0Fwc1Z4Xzl0QktXX3NyakM2R2ttTnhPcG0xOTNWSE9URTlYYzgweWFLeVNVWkFaS2Z4bS1meTVMcWQ5VjlFWFdMdm9GbkFuTnFiRnV0MnM2N1NqdlBrSzgtTlJKdWhIMFVPaWNTUWJndEJCUkk2Zm5iV0ZYbFc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 20,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.03,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 26,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 25,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "deutsche_telekom",
+        "count": 10
+      },
+      {
+        "id": "nokia",
+        "count": 3
+      },
+      {
+        "id": "equinix",
+        "count": 2
+      },
+      {
+        "id": "softbank",
+        "count": 1
+      },
+      {
+        "id": "american_tower",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 20
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 317,
+    "dup_title": 199,
+    "too_old": 71,
+    "gate1_blocked": 6,
+    "gate2_blocked": 9,
+    "passed": 32,
+    "pass_rate": "27.1%",
+    "gate2_block_rate": "7.6%",
+    "gate2_samples": [
+      "Nokia Corporation (NOKIA.PR) Seasonal returns chart - Yahoo Finance UK",
+      "Nokia cuts 205 jobs in Finland - Reuters",
+      "Where do you anchor an AVWAP? Nokia shows why anchor age matters for NYSE:NOK by goidelg - TradingVi",
+      "Maryland roots, global reach - Ciena Corporation exemplifies Maryland-India business connection - bu",
+      "Ciena Corporation (CIEN) Options Chain - Yahoo Finance - Yahoo! Finance Canada"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 26 則事件，焦點為德國電信、諾基亞、Equinix相關動態：「China's optical firms ride turbulent AI market」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "China's optical firms ride turbulent AI market（法說會、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Nokia Corporation (NOKIA) Senior Manager Acquired 192 Shares - TradingView（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
