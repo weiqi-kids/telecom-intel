@@ -1,0 +1,16 @@
+{
+  "total_raw": 292,
+  "dup_title": 188,
+  "no_date": 0,
+  "too_old": 68,
+  "gate1_fail": 6,
+  "gate2_fail": 8,
+  "passed": 22,
+  "gate2_samples": [
+    "CommScope Holding Co Inc (CM9.DU) Seasonal returns chart - Yahoo Finance Australia",
+    "Ciena Corporation Market Cap – GETTEX:CIE1 - TradingView",
+    "Maryland roots, global reach - Ciena Corporation exemplifies Maryland-India business connection - bu",
+    "Ciena Corporation (CIEN) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+    "Ciena Corporation: 12-Monats-Kursziel auf $382,18 gesenkt, Aufwärtspotenzial von 28% - TradingView"
+  ]
+}
