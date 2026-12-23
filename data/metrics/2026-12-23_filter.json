@@ -1,0 +1,16 @@
+{
+  "total_raw": 310,
+  "dup_title": 191,
+  "no_date": 0,
+  "too_old": 69,
+  "gate1_fail": 5,
+  "gate2_fail": 10,
+  "passed": 35,
+  "gate2_samples": [
+    "Nokia Corporation (NOKIA.PR) Seasonal returns chart - Yahoo Finance UK",
+    "Where do you anchor an AVWAP? Nokia shows why anchor age matters for NYSE:NOK by goidelg - TradingVi",
+    "CommScope Holding Co Inc (CM9.DU) Seasonal returns chart - Yahoo Finance Australia",
+    "Maryland roots, global reach - Ciena Corporation exemplifies Maryland-India business connection - bu",
+    "Ciena Corporation (CIEN) Options Chain - Yahoo Finance - Yahoo! Finance Canada"
+  ]
+}
