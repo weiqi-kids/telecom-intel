@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T15:18:54.914699Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-24-009",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "South Korea’s Information Security Industry Revenue Exceeds KRW 20 Trillion - Telecom Review Asia",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOVhkSkhLN1NPeUlzNlFsUTdWOW56YzdIV29xdWhvZm5nclZ0M2Nmb21maWozeHVldTlfXzlIRzFvM2NTdWpUbkVCOFRwdE5CZzd3XzYyV0lFMjZLZy1VZ2NKdzJDRUFFTW9id2U0Zlh1NFJfU0RhVEdGX3lwMExPNkRCN3BKM09JcF95QVotZUZFQmtWdGhpank4OFM0WGNyZWxlem4zWDUtemNaWGVheW04NkgyVkxvZFRhZlpZTm9FZnZ4VW9BWGxQZF8yeGs?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "nokia-2026-12-24-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Qualcomm Pays More and Earns More. Nokia Has the Momentum. Which Stock Is Better for Retirees? - 24/7 Wall St.",
+      "companies": [
+        "nokia"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb1VRdXVlb0lTOThybjV6cUg1V0doWkQwLVVCVzdZMTBjTnc2OVhLbGJJVzE4RWh1U2N0UUxQeFMzYVh5eG90b2V4Q0NMelNiR0lVaFFEeFh5aUlDZlZZMFVWMHhZQ284NWlHT0lFT1J2d25qdkRWMUo4VHgzQ2JHQm5KM0lGMURucEJTbVFLVlhHcVo2Z3JWTjBDamp2aDZPRVlNZ2t3a25hcVgyZGN1WHZOSWNvOW9rdTdrSWkzNUtlMTZaems5TDhuLV9acTNz?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "ciena-2026-12-24-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rep. Sells Shares of Ciena Corporation (NYSE:CIEN) - MarketBeat",
+      "companies": [
+        "ciena"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdDYxMVN0LUprMjZKZXlRWUVSdXVMcVhBNzdxTE5ueVZVWE0wY3pSaXZRS0RIMWhQVC0tS0xxOEFXNDd5dUJ1WEtkbkM4Ry0xSXZsYk5KLXZwZ3d4OXpMaTBBVjJLOHNZbm1DMFBTTExkTTJUSWRCTkNydkd1V3J6TmZVcUFLR3NUVnZWbi02bmZyRmpLai1MQ25BRmd1NVEta0QwQnVxeUk5UTJnVkl3?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "softbank-2026-12-24-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Using Infrinia AI Cloud OS for Insurance Claims Involving Autonomous Vehicles | About Us | SoftBank - ソフトバンク",
+      "companies": [
+        "softbank"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuTklJMDdCUFo3X3JBMU51WHdKMTdJSXF6bjFJcVJVWHZIRXp6d1pYTGVUU3ZJZER1OEl0SV8xcDVZQjhnenNyTHp4RmpJcjc0ZkJSNHI3Mm44SzJ2NjVPNk9RR1VVNUZSSVdGOFhlbVk?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "american_tower-2026-12-24-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Dividend Roundup: Altria, Micron, American Tower, and more (VIG) - Seeking Alpha",
+      "companies": [
+        "american_tower"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdVVjSmRGMFY0RTcxWVlRWm9hbkZhVjZnUlRCWnZ1cmJnaHhYUDRPcEx4T0JCd2tMb1hjVUZDUC12TXV1XzFNWWxFbm8wMVFzaXpkbTc4VnQwbkpXV3VNLXYwMktNajN5MDhEYjF4Ykp4M0h6OGdjNG1JVWdpX0VHcGNtM1VPSndvdi0zYXRNZlQ2cTQ1V0lr?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 9,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 9,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 9,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "american_tower",
+        "count": 2
+      },
+      {
+        "id": "nokia",
+        "count": 1
+      },
+      {
+        "id": "ciena",
+        "count": 1
+      },
+      {
+        "id": "softbank",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 9
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 309,
+    "dup_title": 198,
+    "too_old": 71,
+    "gate1_blocked": 7,
+    "gate2_blocked": 12,
+    "passed": 21,
+    "pass_rate": "18.9%",
+    "gate2_block_rate": "10.8%",
+    "gate2_samples": [
+      "Nokia Corporation (NOKIA.PR) Seasonal returns chart - Yahoo Finance UK",
+      "Where do you anchor an AVWAP? Nokia shows why anchor age matters for NYSE:NOK by goidelg - TradingVi",
+      "CommScope Holding Co Inc (CM9.DU) Seasonal returns chart - Yahoo Finance Australia",
+      "Maryland roots, global reach - Ciena Corporation exemplifies Maryland-India business connection - bu",
+      "Ciena Corporation Market Cap – GETTEX:CIE1 - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 9 則事件，焦點為AMT、諾基亞、Ciena相關動態：「South Korea’s Information Security Industry Revenue Excee...」。主要關注主題為產業通用、法說會，市場情緒中性。",
+    "signals": [
+      {
+        "text": "South Korea’s Information Security Industry Revenue Exceeds KRW 20 Trillion -...（法說會、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Qualcomm Pays More and Earns More. Nokia Has the Momentum. Which Stock Is Bet...（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
