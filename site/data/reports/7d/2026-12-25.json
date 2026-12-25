@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-25",
+  "date_range": {
+    "start": "2026-12-19",
+    "end": "2026-12-25"
+  },
+  "generated_at": "2026-12-25T15:23:55.808923Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "equinix-2026-12-19-007",
+      "date": "2026-12-19",
+      "title": "Earnings Growth Outlook Could Be A Key Test For Equinix Stock (EQIX) - Yahoo Finance",
+      "importance_score": 0.75
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 61,
+      "last_week": 77,
+      "week_over_week_change": "-21%",
+      "sentiment_this_week": 0.03
+    },
+    "earnings": {
+      "this_week": 2,
+      "last_week": 3,
+      "week_over_week_change": "-33%",
+      "sentiment_this_week": 0.0
+    },
+    "spectrum_auction": {
+      "this_week": 2,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "ceragon": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "sba_comm": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "american_tower": {
+      "event_count": 7,
+      "sentiment_avg": 0.07,
+      "rank": 2
+    },
+    "nokia": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "deutsche_telekom": {
+      "event_count": 13,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "softbank": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "equinix": {
+      "event_count": 3,
+      "sentiment_avg": 0.17,
+      "rank": 6
+    },
+    "verizon": {
+      "event_count": 1,
+      "sentiment_avg": -0.5,
+      "rank": 9
+    },
+    "ericsson": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "ciena": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 125,
+        "last": 216,
+        "change_pct": -42.1
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-19",
+      "event_count": 12,
+      "sentiment_avg": 0.04
+    },
+    {
+      "date": "2026-12-20",
+      "event_count": 2,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-21",
+      "event_count": 35,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-12-22",
+      "event_count": 28,
+      "sentiment_avg": 0.04
+    },
+    {
+      "date": "2026-12-23",
+      "event_count": 29,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-24",
+      "event_count": 14,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-25",
+      "event_count": 5,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-19 ~ 2026-12-25）共 125 則事件，重點為「Earnings Growth Outlook Could Be A Key Test For...」。事件量較上週減少，市場進入觀望階段。",
+    "watchlist": [
+      {
+        "company": "Verizon",
+        "reason": "本週情緒偏負面（-0.5），共 1 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "SBA",
+        "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "AMT",
+        "reason": "本週出現 7 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

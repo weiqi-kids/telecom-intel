@@ -13,8 +13,8 @@
   },
   "zte": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6662,
+    "latest": "2026-12-25",
+    "count": 6663,
     "history_complete": true
   },
   "ceragon": {
@@ -79,8 +79,8 @@
   },
   "softbank": {
     "earliest": "2018-12-19",
-    "latest": "2026-12-24",
-    "count": 1953,
+    "latest": "2026-12-25",
+    "count": 1954,
     "history_complete": true
   },
   "american_tower": {
