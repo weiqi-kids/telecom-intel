@@ -1,0 +1,16 @@
+{
+  "total_raw": 307,
+  "dup_title": 208,
+  "no_date": 0,
+  "too_old": 81,
+  "gate1_fail": 5,
+  "gate2_fail": 7,
+  "passed": 6,
+  "gate2_samples": [
+    "Where do you anchor an AVWAP? Nokia shows why anchor age matters for NYSE:NOK by goidelg - TradingVi",
+    "CommScope Holding Co Inc (CM9.DU) Seasonal returns chart - Yahoo Finance Australia",
+    "Maryland roots, global reach - Ciena Corporation exemplifies Maryland-India business connection - bu",
+    "InvestingPro’s Fair Value called Ciena’s 43% drop six months early By Investing.com - Investing.com",
+    "Ciena Corporation Market Cap – GETTEX:CIE1 - TradingView"
+  ]
+}

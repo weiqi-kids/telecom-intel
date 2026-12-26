@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:36:55.267526Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-26-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Three major telecom companies complete nationwide 5G SA network; launch of dedicated plans put on hold - 재경일보",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lV2ZDeWxpNlg4VXZqNzlYeXR0bW4zUHhSZVE3dEJGOEhfelhrTlhQSEVWdTd5eG9PUV9Ja3o0ZnlKcUlJTWpLeU9yaHd0S1hBTVlSakNZRVl2ZFR5eHlZUVB3?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-26-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "FlexMobile Launches in Nigeria: New Telecom Operator Unveiled in Lagos - MSME Africa",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56X2txMlRuU2wtM0hmRTU2bzlGUWs3VF9tQjZrWno0TnBhR2diZEVHSDZ6dEt4X1VaR0UyWXhjS3dlUGRjbUNFREQ4MzNOQ1lnbE0yQ0dnLXRnSjhqbWd3SFZHcXg2Z2s?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 307,
+    "dup_title": 208,
+    "too_old": 81,
+    "gate1_blocked": 5,
+    "gate2_blocked": 7,
+    "passed": 6,
+    "pass_rate": "6.1%",
+    "gate2_block_rate": "7.1%",
+    "gate2_samples": [
+      "Where do you anchor an AVWAP? Nokia shows why anchor age matters for NYSE:NOK by goidelg - TradingVi",
+      "CommScope Holding Co Inc (CM9.DU) Seasonal returns chart - Yahoo Finance Australia",
+      "Maryland roots, global reach - Ciena Corporation exemplifies Maryland-India business connection - bu",
+      "InvestingPro’s Fair Value called Ciena’s 43% drop six months early By Investing.com - Investing.com",
+      "Ciena Corporation Market Cap – GETTEX:CIE1 - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為產業通用相關動態：「Three major telecom companies complete nationwide 5G SA n...」。主要關注主題為產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Three major telecom companies complete nationwide 5G SA network; launch of de...（產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "FlexMobile Launches in Nigeria: New Telecom Operator Unveiled in Lagos - MSME...（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

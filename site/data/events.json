@@ -1,5 +1,41 @@
 [
   {
+    "id": "unknown-2026-12-26-001",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Three major telecom companies complete nationwide 5G SA network; launch of dedicated plans put on hold - 재경일보",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lV2ZDeWxpNlg4VXZqNzlYeXR0bW4zUHhSZVE3dEJGOEhfelhrTlhQSEVWdTd5eG9PUV9Ja3o0ZnlKcUlJTWpLeU9yaHd0S1hBTVlSakNZRVl2ZFR5eHlZUVB3?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lV2ZDeWxpNlg4VXZqNzlYeXR0bW4zUHhSZVE3dEJGOEhfelhrTlhQSEVWdTd5eG9PUV9Ja3o0ZnlKcUlJTWpLeU9yaHd0S1hBTVlSakNZRVl2ZFR5eHlZUVB3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-26-002",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "FlexMobile Launches in Nigeria: New Telecom Operator Unveiled in Lagos - MSME Africa",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56X2txMlRuU2wtM0hmRTU2bzlGUWs3VF9tQjZrWno0TnBhR2diZEVHSDZ6dEt4X1VaR0UyWXhjS3dlUGRjbUNFREQ4MzNOQ1lnbE0yQ0dnLXRnSjhqbWd3SFZHcXg2Z2s?oc=5\" targ",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56X2txMlRuU2wtM0hmRTU2bzlGUWs3VF9tQjZrWno0TnBhR2diZEVHSDZ6dEt4X1VaR0UyWXhjS3dlUGRjbUNFREQ4MzNOQ1lnbE0yQ0dnLXRnSjhqbWd3SFZHcXg2Z2s?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "american_tower-2026-12-25-001",
     "date": "2026-12-25",
     "companies": [
@@ -87,6 +123,64 @@
       {
         "name": "google_news_telecom",
         "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPM25pWXJ0a2Fsc3RPT0F3QThMdm0tT2JqV0RxenZVUXZHVEI2dUdVNkJpLTk5SEctTjNfQURWNFdVR0IyWXBXNFFBSW5zTllaampvVXZWZDNMS3BwcTNxNnBnb0dLMEVMNWlSVUU3V056WV9iTjZhZDExVEZEYV9rRGFGMWtpemhoQzlnVHRiS3J3TC1qblMwZnVsMHM4VEJod2VfSEY0S0RqdDFXM0Zqdmw4U2pwNEcwVmJ2eXpNUDM3RTJtMW5VM2M0X2JiOEd5YS1Hc29ybHF2c1Z5azZwSXFDWlhnVjhqdEY5UG01M09WMHE2Z0RXTk5mUk9XT2Z1RW45Y9IBkwJBVV95cUxNNndrWTEzc01FMkIxM21YVURITlJhOWdCSUctNFBwLVU1Q0hUWkNfY184dWZXczlscmdXbks4SEpuQzdKMmhOX0dMd0hHSUtkRzhHS2tMaUc0UXJXbEdhcTJaRUhLZ0dPT0pqQzVKaHRQTEJwSjRpck5KampMMXhfbEt0Z0x1cjJ4dFJJOHpqZW9UMUhHNWNrQ0dlVEs2M1J2NmlhbmxwYXdrSTY1Tzg4Z19YcHRxcmcybzUyZE9aQzRmYXhLMDNHdmlVVXN4UzhESDNjdjIzSk82amp2UXFQVGxrczlKczdfMk95bkZCZHpDTVplRVVzMTZ6LUJjMlRvMGdub0dZZGlFcmNsRWVrZnR6cw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-25-006",
+    "date": "2026-12-25",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower Stock Is Up 10 Days in a Row, Tying Its Longest Streak Ever - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGMwYkU5ZGNkQVdKemxGMVQ3Qlh5YUI0YW5fZzdIZmdTa0tjUVRfRXo5M0poY2t3NnVpTlZzbDNuNEduQmpJUHBzNGRuekd3WFh5dERfV1FaMFFNNURpMXI5NFAzajVpU0htZTJTY3",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGMwYkU5ZGNkQVdKemxGMVQ3Qlh5YUI0YW5fZzdIZmdTa0tjUVRfRXo5M0poY2t3NnVpTlZzbDNuNEduQmpJUHBzNGRuekd3WFh5dERfV1FaMFFNNURpMXI5NFAzajVpU0htZTJTY3B1V0xETDhqYVJOeWh0RmJPam10anQwRmVMVFdUV0E5cFkwVW5hSnpsYw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-25-007",
+    "date": "2026-12-25",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower (AMT) Reached A Proposed Lease Dispute Settlement - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNWkU5Z2FSRXhvOXJOTXZvZFNnVlVKa0Q5b280OFNxVjJqRWVOUHUtSUFIcWVocE1wTmFTb2Z4bndiRmlxV2tjNFVZemh6aXlPZ0p3aUFBcGwxLWhtLW1iYjBTbnJSdUlMcVBlZTE4X2",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWkU5Z2FSRXhvOXJOTXZvZFNnVlVKa0Q5b280OFNxVjJqRWVOUHUtSUFIcWVocE1wTmFTb2Z4bndiRmlxV2tjNFVZemh6aXlPZ0p3aUFBcGwxLWhtLW1iYjBTbnJSdUlMcVBlZTE4X21DYTlCdVNSNF9WLXdHUzc4aHN6RWhNeGFRRFlnSXJaZzZTOUJhU1BPLWVRR01NdjdZTjdCbEdNSm1zSVk3N3VBMHRGbS1hM3V1UDZaWXg1ZmhEQ2p0c3BvUFBiMnAzd9IB0wFBVV95cUxPQTNDcUNUOUk0c20tRmlQRG5uelJ5Yl9na01LOTlWVWtleXVQX3lUZXZhV1h5TEkwdGhVUVNqbEc1QW5HUDhsZFRNczV5aEJVRVh1UnBsa0hoTE9QME4wODFNQkphbEZEeDJobGRTamF1bkg1T3NhTWdUTUhBSUM4UnR4TDZjTWpOc3VzdERseVZ1OGpmMy1TRUdyanBfNTFhTmV5dTZWZHowc2d5Z1V0RVdhR2Z1N21LWjVqeGFEN21pZmZiY3loTjloN0E4UkdLNWJZ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-008",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Coral Telecom, Brooklyn Wibre, Sereon eye import substitution, quantum technology development at Gwalior TMZ - ET Telecom",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxNLXFaMjdSZXdxZXVQWGwwT2ZDU2RReElwd0RnV3N1UUhrOVhLQ1JGTTBST3M1b0tNc2pSMGs0Umg0SGRNNG5JeDBTX05FSHUxR29za3Qzb0RKQncyamRwZzBtdU5wdzVtT2cwbVBWbF",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNLXFaMjdSZXdxZXVQWGwwT2ZDU2RReElwd0RnV3N1UUhrOVhLQ1JGTTBST3M1b0tNc2pSMGs0Umg0SGRNNG5JeDBTX05FSHUxR29za3Qzb0RKQncyamRwZzBtdU5wdzVtT2cwbVBWbFlmRERfby1IekdEMWxvLUlvZ3kzTkJ4NU11bnpUdkNVZ1Q5WHRXQW5VdzB6c0p5RWVSQndTUXFEQ2g0aVhqcVptbEEtNVk3TEFuMWlaTGhwUmcyUjF5bDFDSTUtZGU0Z3RMNVFqSkdENWF3dmo0cWwtRWhTeFFRclczRlExMEtSeHNmRTlrQmcxbdIBlgJBVV95cUxON3ExajNSQnlWRmcwdk1RUzhXWXRNTWh6OHM1V0pnOGxQRmU3RzBiWHJvS0JJNTVGQ3lGaEZZQnN1N1ZYcHRFb3hMMmdNVE5TNmRyempENVBwaFFDWnJVeUhQRWYyM2w3YWNBbzdobGdpN3RwQzJvdzV6WDR6Njd5NHMyS1l2UGZmYjB6YmlRMURhM2o4N01hdnRQRi1XYWJKd1VEMHlYNHZZY0pRbFYxNTdudVZ6WnJBVXJEdDAyZDFtYzZ6a0htREItWHozdmxrd2dnRW5ZcU14eHMxWnJ4WVBVQUtnQ2s5X0RCWDVId1pJWFh6cHpSZi1PQmRVWE44MUE1Mm1OT09qblNodnh3OXJ5WFFyUQ?oc=5",
         "type": "rss"
       }
     ]
@@ -2111,6 +2205,26 @@
       {
         "name": "google_news_telecom",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmVZUm1lcGo5QlJ0MV9ZMzNCVVczaVBqM0RqZkM0X3VocGJWMWZqd1FncndMTzNhMFNMOWN3dHNhTWtvd2dwRDNIUVdtci1LRVVSRFg3M3hCZWpGTFY0MVRiOFo5SFYzb0lHMHRBWW1falVSNml4b09PWWcwWFpqWXZId094aFpXWVZiXzVMUjN2Z2dGTlBYb1FSVkVlSnpNUmEzbno3R0ZVSmVHb3FpWXVhcnNoeVZQVlZQNkJLdndaVWM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "softbank-2026-12-21-036",
+    "date": "2026-12-21",
+    "companies": [
+      "softbank"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "NVIDIA and SoftBank test world's first AI-powered 5G telecom network - TechPana",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBiMzFNMEtNRjlPdW5SZlB0eUdWVTJhVUtkZG55d3gtQnJVZXJobzExQXU3Znd1cFoza1p2bFYzQzVKMVFhYWNoZklLOTdSRzZUOTF1RzlYU2NaNkI3bk9qZk8welVJWG95VGs4cFVQSk",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiMzFNMEtNRjlPdW5SZlB0eUdWVTJhVUtkZG55d3gtQnJVZXJobzExQXU3Znd1cFoza1p2bFYzQzVKMVFhYWNoZklLOTdSRzZUOTF1RzlYU2NaNkI3bk9qZk8welVJWG95VGs4cFVQSkd2eF9kd3ZhUg?oc=5",
         "type": "rss"
       }
     ]
