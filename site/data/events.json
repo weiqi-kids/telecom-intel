@@ -1,5 +1,264 @@
 [
   {
+    "id": "softbank-2026-12-28-001",
+    "date": "2026-12-28",
+    "companies": [
+      "softbank"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nvidia's AI Boom Could Benefit These Telecom Stocks - SOFTBANK GRP UNSP/ADR by Softbank Group Corp (OTC:S - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxORHlFWXpPYmt3M2lZeFB6MVhHcjBsUzR5TVlZUG5VamROUDktOVJkVHFVRkhDeXhXZ3NJQU9JS2hrS2ZkeUFUbTN4cG5RSTM4SGk5MTV0UWZRY3BBbFFLX0x2Tm9TOXZlUnpDcnlwdF",
+    "sources": [
+      {
+        "name": "softbank",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHlFWXpPYmt3M2lZeFB6MVhHcjBsUzR5TVlZUG5VamROUDktOVJkVHFVRkhDeXhXZ3NJQU9JS2hrS2ZkeUFUbTN4cG5RSTM4SGk5MTV0UWZRY3BBbFFLX0x2Tm9TOXZlUnpDcnlwdFQ2Q2s5OG9JemNXaEh0cW92Mk5fVGZQb0tjc25ldC1KOHFfN1U?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "equinix-2026-12-28-002",
+    "date": "2026-12-28",
+    "companies": [
+      "equinix"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Equinix Stock And Other AI Data Center Names Facing Higher Rate Pressure - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPOThTLW1zRTVja2pkaTRoTC1pMW9rTEVOS2JhRnVxNTBzRFhURmVwQWhTNTc3eGdVVTFndlhMV0p2bnI3QWlydm1BZnlkRDdZT3RJVmltcUtfSlJoN1UxV19wMFMwMGdlZXRkVnJfUH",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOThTLW1zRTVja2pkaTRoTC1pMW9rTEVOS2JhRnVxNTBzRFhURmVwQWhTNTc3eGdVVTFndlhMV0p2bnI3QWlydm1BZnlkRDdZT3RJVmltcUtfSlJoN1UxV19wMFMwMGdlZXRkVnJfUHlpUlNNOTFvdnE3R0pwN3dILUFRUDdZLUo0Z2FZMkRiYjdTbXlyNk9J?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-28-003",
+    "date": "2026-12-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Amid opposition on land, tech firms look to build data centers at sea - The Japan Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQMnRFcDNNRmd0TGZtZU05Mk5uMlgwMHhPbUR2d01UNTQ1S2dMeWVrV0g3N19FMTdXQXRpNDd4N2FoY3dac1RFdU5SNjJCRS1XUUFLdDhjTXZ6SkZnRFVzeGMzSWVoZ2J4X29TMGhiM0",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMnRFcDNNRmd0TGZtZU05Mk5uMlgwMHhPbUR2d01UNTQ1S2dMeWVrV0g3N19FMTdXQXRpNDd4N2FoY3dac1RFdU5SNjJCRS1XUUFLdDhjTXZ6SkZnRFVzeGMzSWVoZ2J4X29TMGhiM09WZ1N5SkgwYTJSaXIxR3RkTXdB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-28-004",
+    "date": "2026-12-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nvidia And 3 US AI Data Center Stocks For Investors Watching Infrastructure Spending - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWWVtSTRlcW4tUklPYW9xTWwzS0FZd1pZdWttTjRoelVMRUFiQTlZN1hFa3l1djZFcVY4VjFKN2tSaWhfM3hiSFZaOWI4VHp6NDJJNUhTbHBabXROMFA3VGE4bVdjR3BRYUE2NWp5U0",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWWVtSTRlcW4tUklPYW9xTWwzS0FZd1pZdWttTjRoelVMRUFiQTlZN1hFa3l1djZFcVY4VjFKN2tSaWhfM3hiSFZaOWI4VHp6NDJJNUhTbHBabXROMFA3VGE4bVdjR3BRYUE2NWp5U0p1eXdneWNyOWtpdEM2dkNRTDBoYmtMU2VuZ0szQkRFVzRXUlhkbU5rQklWVHgzaU9obng4UkFEd3pvTDhOUG1XWmpXbEl6NFV4dlgydFJsa3NQOWd0cWtxRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-28-005",
+    "date": "2026-12-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BeCloud deploys 5G network in 3 additional Minsk Metro stations - Telecompaper",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTTRzRWJYRUdwdTdCNTdGX2NkZU5VUUVTeDZiUk5CQ3NueHQzNkhySmZkdFBMdF85Z2JVNVlFMjZKTTBQZ2hadmgzWHo4NlBNN1BNNC12aERYb2RTUVJIcFZhWERRUmQ4b2N6ZV84Rj",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTTRzRWJYRUdwdTdCNTdGX2NkZU5VUUVTeDZiUk5CQ3NueHQzNkhySmZkdFBMdF85Z2JVNVlFMjZKTTBQZ2hadmgzWHo4NlBNN1BNNC12aERYb2RTUVJIcFZhWERRUmQ4b2N6ZV84RjlLUktaZHZOVG9Yb0h4M2RwM2NHU3hNNU83UFhsMFJhSHliQldiU1pjeVZBZE8zdGR5bFNmSWg1QjhuQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-28-006",
+    "date": "2026-12-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hanwha Systems to Develop Next-Generation Tactical Communications Network by 2030 - Businesskorea",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBFOW1YOHpLejJ0UHRvR2Z5Z01jeERGTmNTOGpQeklkMGpBUmdDcllVOHZsM01GUFFVeWFaNnZjR19pdUNiMm9WV19xajNMcWlyUGdaYmFOcDRndFB4cG9pUEdWVXpNLWJJOWktZHcweV",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFOW1YOHpLejJ0UHRvR2Z5Z01jeERGTmNTOGpQeklkMGpBUmdDcllVOHZsM01GUFFVeWFaNnZjR19pdUNiMm9WV19xajNMcWlyUGdaYmFOcDRndFB4cG9pUEdWVXpNLWJJOWktZHcweVlpVDds?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ericsson-2026-12-28-007",
+    "date": "2026-12-28",
+    "companies": [
+      "ericsson"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "2027 India telecom outlook: COAI, Ericsson, HFCL & others highlight 5G monetisation, AI, post-quantum - ET Telecom",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUXE1SkdpN1RVbGFOelFfc3F2YUptczBXZFRoblBhNUdudTlrRUJIUzBQR08zamd3b1BVN2VpRmc5Ykw2M1duRFE3eGlMb0RNem96by1tSGc3MUN0NmJLXzZtbVltY1pQc0hFOWdPal",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUXE1SkdpN1RVbGFOelFfc3F2YUptczBXZFRoblBhNUdudTlrRUJIUzBQR08zamd3b1BVN2VpRmc5Ykw2M1duRFE3eGlMb0RNem96by1tSGc3MUN0NmJLXzZtbVltY1pQc0hFOWdPalJjRkE4WnlQMUlhQmFnSndiWXJxY2lxd2pGR3Fyb1JPQUd6dXZyd3l4VW1xMEw4dG1aajhTejNVbTRUNUJUUElaZE42dzB0Wkt2Y0V6UUlLRFpyWGdVRFRpdFhxREFhZFlLci11MEVXR2t0V2N5cmF3eWt6S1MxTUNFSFF0Z2lnVdIB-wFBVV95cUxQSG1jVk55LW0zUG93ai0wMm01T2RocEJoOFgyQm10V3Z5SFUtcnlNbFN4eXQ1dUhuVG5JenM1WEdZWHdvYWlnbzVQMTVUQnBOcmkyeG9tZmc4cVNfS2pmYWl4RFl1RTB2Q0ZmMEdLdjJYOUUtSFdoUTVqVlNoVnFRaDFQUUN6RTVvS1F3ZGYtSHFUSUhWNTRvcXVaaGNrUjJmNFBkVktjX2NNRWdnUnNLZjhCZEk0eWsyd3N1QnV4R0pOemV1QWx2bTh6N293cTliM3lrU0xmZDUyYm1HT3ZQemZxOUlyal9helh1bWl0LUhaWU1DYXZjUVpXVQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-28-008",
+    "date": "2026-12-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SmarTone completes mid-band 5G spectrum deployment on MTR rail network - Telecompaper",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkRhQkluczkzRlh4TGNzckNjLTJYUjlKbDdwZm1sLTZsaXkzbzdfSFI5Mlloa0ZodkdESmJ5T2ZFNlo1QUIwVHhkMEd0ZUp2R2ZBa0pnWFdZX1RFVmZlR0h0NXNXamlIY0ZrTHd0bW",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkRhQkluczkzRlh4TGNzckNjLTJYUjlKbDdwZm1sLTZsaXkzbzdfSFI5Mlloa0ZodkdESmJ5T2ZFNlo1QUIwVHhkMEd0ZUp2R2ZBa0pnWFdZX1RFVmZlR0h0NXNXamlIY0ZrTHd0bWV3TDhDMjN1VTV1eFA1bU5JTVA3LXYwU1p4b3VqaE9zVFA4WHpzVzh4SzBEcDYyNWc3YU9IUlNJZm5xVGJvMUxsWEV4QQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-28-009",
+    "date": "2026-12-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Telecom Market Expansion: $1.90T to $3.10T by 2033 - shattered.io",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmV1YUFfRmFrUnlLQm1oZUlraUYyUTJUOUZ0NXk1Vkxwbjd2QmxvWTR6cTVkaWxPNklMd19ybUYtbTFnM1hUUHVzMVV5QXpVcmtYaUgydDZwVGxLVjB2MUR0MGZCTkNrcENTVW5oY0",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmV1YUFfRmFrUnlLQm1oZUlraUYyUTJUOUZ0NXk1Vkxwbjd2QmxvWTR6cTVkaWxPNklMd19ybUYtbTFnM1hUUHVzMVV5QXpVcmtYaUgydDZwVGxLVjB2MUR0MGZCTkNrcENTVW5oY0RjSnh6akx5cWpnbkhOTmY1NTcxRHRjMmdILVlRSzNwdW5QcXBZcHBBQTk0dldSeE1GRTZV?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-28-010",
+    "date": "2026-12-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "The Expanding Global Commercial Value of Upper 6 GHz - Telecom Review Asia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3Z5aUhqaGdGczNIc2I4Sk80cnNNUzk2ckxHZUk3cGhSam10Wk9IUU9KVDc4RUNwYXM3UWxBa2d0ZllXeWsyM0V5RVQxVXZFVzdGeWgyVUVtbncyVXVRYTJDREQ3bDFOdTRLTzJjcG",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3Z5aUhqaGdGczNIc2I4Sk80cnNNUzk2ckxHZUk3cGhSam10Wk9IUU9KVDc4RUNwYXM3UWxBa2d0ZllXeWsyM0V5RVQxVXZFVzdGeWgyVUVtbncyVXVRYTJDREQ3bDFOdTRLTzJjcGtQT0JMUVU1c1RYTVN0azNrbFk0MEkzV3ZwZ09IRXdJRmFMeVZJaDdJNjgyMHFfU0FiYUpNc3BPVlY1VkRmcXl6bFlFbGV3aUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-28-011",
+    "date": "2026-12-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "STC Group to acquire 96% stake in Jordan’s Umniah for $575m - SatellitePro ME",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPc1pBYlAzVTlJdXVkZnlhMzc5U3JTSnhKS1d6U3N0clNRUHlMU2pkdWhWb3ZLc3prcldQTXI5QTB6R3FjQXBlVmE5OUxUQ0ozc2NzMjNyVXhEUUlLU09fc1lzSlpCR3JfOGJQcFVaTm",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc1pBYlAzVTlJdXVkZnlhMzc5U3JTSnhKS1d6U3N0clNRUHlMU2pkdWhWb3ZLc3prcldQTXI5QTB6R3FjQXBlVmE5OUxUQ0ozc2NzMjNyVXhEUUlLU09fc1lzSlpCR3JfOGJQcFVaTmNnenUzNjVHQ3BVZFJ0d1l1d0hHeU55Uzk2TFdOMXBzcktBVEU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-28-012",
+    "date": "2026-12-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Telecom shifts: Vodafone hits 8-year high in active users but Jio slows to 21-month low - The Financial Express",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU0lIeEg3N2MtWjYyQ1I5bUVBV1RETllpSnFBVkdDNVdxNHgxcGpLTzk4SGtwdHJsM3Y3SG5WaV9pVEs3eE5NN0U4c3RhZGtwVlBlamQ1TUIwb3cycnBtQUFnNDN4U0MyenUwa0ZxUk",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU0lIeEg3N2MtWjYyQ1I5bUVBV1RETllpSnFBVkdDNVdxNHgxcGpLTzk4SGtwdHJsM3Y3SG5WaV9pVEs3eE5NN0U4c3RhZGtwVlBlamQ1TUIwb3cycnBtQUFnNDN4U0MyenUwa0ZxUkt0UVJxb053dVBuN19kZE5QQjJCY0RwUjV3ZnNYV0NLTjlLZ3hGMHNkTmhoTERiR19KWXVHV1RTR1U4Rmstd0VlQUZEQ3cwRmExemp0cG1NUDdycmJqMzUzc3NoSmJvTWFuRkNZb0p6a3dITzJXUktj0gHmAUFVX3lxTE1jejMxNDlFdTdXeElrQXlINU0wZkQ3VGZyX3ZjOE1lamN2LXE4RFJkcTlMZmR1blZIb2wteF8tZzJwdDdONlNybTB2ZjBGTDFTRS1mRlpUbmNiZVdmOFU2TEhGSWtyeE02dmJBMlM4aEdvTnNzYXliOFRGbkN5U3hjdXlzRHJER3MtYUd0YnpUZ1M2U3pCa013Z0dvOHdfa3VwQUIzTm5fb1hpQnlrd1FpdHl5N2FXb2JvYXhJZHlrRTU1M3EyTnc0TWFXYmsyUEhJWXZYUVJ1dWxCOVRDUmp2RTBpQ0Rn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-28-013",
+    "date": "2026-12-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "50+ Mobiel overtakes KPN for strongest ad reach in Dutch telecom market - Telecompaper",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2lOdEh5OUlyVWRtaWNwNnpBNkhpY01xQ3F0TEpzZHhlM1d2bDd0b1dFX1lNeTZpcjNwblZiNWxUMkx5bWktaUxOUndCSkltdXIyalRHbUNRYnQwdXI5cURYQl84ajRpRDB4ZFgwbT",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2lOdEh5OUlyVWRtaWNwNnpBNkhpY01xQ3F0TEpzZHhlM1d2bDd0b1dFX1lNeTZpcjNwblZiNWxUMkx5bWktaUxOUndCSkltdXIyalRHbUNRYnQwdXI5cURYQl84ajRpRDB4ZFgwbTk5eDUxU1NEczVVSHFFVEtUd0dYc0JTWkVqZHNUV3pMZWpKVUR2STl0U3dhQk1meGJ6ajRjajEyR1FTZ1FWSUc3V3VhQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-28-014",
+    "date": "2026-12-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "STC Group Acquires Umniah Telecommunications Company to expand Regional Operations - intlbm",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWFQUWdtOFR3UTFyd1k2TWg0NG00NUY1MXVFd3Y1Y2hoN1Z1cUo1Y0N1SHNiekN2N3dGeEJDbl9PZVNZdlZqZ1A3OV9HQW5MYUNjTUhCeVZCMUNMbHVUTGw1RUd4cnZ5NngwWkRXRz",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWFQUWdtOFR3UTFyd1k2TWg0NG00NUY1MXVFd3Y1Y2hoN1Z1cUo1Y0N1SHNiekN2N3dGeEJDbl9PZVNZdlZqZ1A3OV9HQW5MYUNjTUhCeVZCMUNMbHVUTGw1RUd4cnZ5NngwWkRXRzQxV1JtVkpYaWdIUkZDcTIzWjdQa0ttSGs5VFQwWUhKYTJVaC1PYjdvdWg4djJzZjRoZElzV1o3eU5aVnNyblVDM0NuRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "nokia-2026-12-27-001",
     "date": "2026-12-27",
     "companies": [
@@ -95,6 +354,81 @@
     ]
   },
   {
+    "id": "ceragon-2026-12-27-006",
+    "date": "2026-12-27",
+    "companies": [
+      "ceragon"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Q3 2026 Ceragon Networks Ltd Earnings Call Transcript - GuruFocus",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EMmt2UV80ZW9iVGs3WnktSExFZUZCekpXaG1ya2tEaVNVNEFKam9Zc0dRTGVEMzU5ODlKNHJJOXh3VzhKNXNvTTV5MVlPSHF2ZEJ5UExRYmlubGcyNVNfaGE3UzdhMHM?oc=5\" targ",
+    "sources": [
+      {
+        "name": "ceragon",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EMmt2UV80ZW9iVGs3WnktSExFZUZCekpXaG1ya2tEaVNVNEFKam9Zc0dRTGVEMzU5ODlKNHJJOXh3VzhKNXNvTTV5MVlPSHF2ZEJ5UExRYmlubGcyNVNfaGE3UzdhMHM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-27-007",
+    "date": "2026-12-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Texas lawmakers target data center tax breaks, water use and growth - Dallas News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEloUThkaFhUMGROS1dlV0RNVUc1cGFYRnRrcmpRX0NJQ0hLM2RhY2FwMy1hc0hOZFZKcFlicnItSDhMRC1lZU40U3U0VXhSalpPMmlLeEpOcS00d290MmRvTEpxZXBVaUszNEY4eE",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEloUThkaFhUMGROS1dlV0RNVUc1cGFYRnRrcmpRX0NJQ0hLM2RhY2FwMy1hc0hOZFZKcFlicnItSDhMRC1lZU40U3U0VXhSalpPMmlLeEpOcS00d290MmRvTEpxZXBVaUszNEY4eEFkbjFkemtwWHhRTDZabk1HZUNNOXhjc29mTnFVZ0VfMTFKTjJULW9wYjlHR01wWU92NUk0T2puM3RNcUk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-27-008",
+    "date": "2026-12-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "UK telecommunications company Vodafone says digital business hit by a cyberattack - AP News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTX",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTXVmUXU1Z0h0d0lCSUN1bW5wcjNuU3QzM3FkcTBLYWMtUlpHdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-27-009",
+    "date": "2026-12-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "UK's biggest telecom company Vodafone hit by cyberattack, around 25,000 people affected; company says: Ou - The Times of India",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgJBVV95cUxOanl1QmNVWDF5TFkxT3NtaHRmV1h4bFZPOUJFVUJvUE5OaFJPQVl5NEY3dmFPOUFab3RUUzRmLXphTk1vV0JrRnVlbm5UaldmY0NqTFdZUTl3SEE2dEk2VlJKNmxINThoT2FkSmtGS3",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOanl1QmNVWDF5TFkxT3NtaHRmV1h4bFZPOUJFVUJvUE5OaFJPQVl5NEY3dmFPOUFab3RUUzRmLXphTk1vV0JrRnVlbm5UaldmY0NqTFdZUTl3SEE2dEk2VlJKNmxINThoT2FkSmtGS3Q0WEZHWnpaWC1MYi1sckNXYlJQamQ0MkhJSzM0ekZhYTREemVCMUtlY1hObW9pY21aZXBwNHYydjVTM29qNnZBczF0UUhMQXVzNXhBQ0ZIV3BSTks2aVVBSFFKWDd0UXVTbG9VUWk3SVVpekd5aF9zWldhcHFqQnJGb2tDb0c3MFpiaUkzSEhhNE1mNDJ2dGwxdGtaY2dIcC1MWmFHTUQ3aUxoamxJYjNoMTF4X2w3WUJlbDhIZS01ckZUSTJRaEFBWXJhV3FzOGlTNTR0RVHSAcMCQVVfeXFMTXFhd2RDUm9XUkhJazFUUWhGOXZwWV95R1lzbmlrMVgzaF9Oc0JCSjdCRTVkUmNJMTBEZjV4dEtlRXhnOFFPM0NfdUUxM3RQWWNfMkFrN3B1OVJpQXhwbnlHdUV0Y1dka1pVVTcwYVlpSERvTWZVdTdYNGpmRFlVVUF5V0F6bnRjSEFta2x1ZWpIZjBjXzVNV3RsT2VDR1ZOaHpISTAtWTlqUXJFZE5ZTjZOMjI1SkpLMmRSek96dmdWQW53b0lNQ0VvOFJLeGlMeEFKQlI4djN1WDVaNkF5MjRRNmFfRjJ5TmRnckI5TkRkOVZSVG9WUjZtLUVVQUJvM2xXVHEwSzlCY2NRTm5IRXcwV25nUzVrQnNvbjFPd1lPdklNcXVkWTltYTl5T0VuTUlLX2lNX0tEU2NLMGFpUk1yUkk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-26-001",
     "date": "2026-12-26",
     "companies": [],
@@ -165,6 +499,44 @@
       {
         "name": "google_news_telecom",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSFZjdE95MVVlbVJxUi1pWldsVnU3Wk9GejE1Y0V1SDk2VzBpUzIxNGxmWFlrckZ5OUJYenpjcExweUlGSTBYN1JBYzlYVHVDaFVwdDNxTXVsMDhwWExVQTRzdlNKQmNYMmFKVzltVWZSUkZkR05HaWJJSmZzbl8tbXVxcmw4RFVnbWJFbHd3aXltUdIBlwFBVV95cUxPMUI5RVB2RWg4SDB6MXpwN2JMNGowODE2QllzV2RrSFVnVnMweHp6cERoZHFIcnFMQTZzYUxXSXc3N080TVo0SGV0WVhpanZUMU8zSkc2M1YwaWdEUlFlRVF3UTk1aWRGSVI2N3psbkFDOEZXaFg5WU41MVQ5UmVaWW84ZGhmMXh0QnFvRFZTSE5ydzNiVm04?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-26-005",
+    "date": "2026-12-26",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower (AMT) Reached A Proposed Lease Dispute Settlement - Webull",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRSlNYdWdINEw3OExTZ3o2cnIwcVZUT3RFYVNrV2hlVlpicnlUNFltalJpWGtuWHhNU0JOV2lVRjliNC01UWEtZG5yeXo0MVBaMW1CVVc5dXY?oc=5\" target=\"_blank\">American",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRSlNYdWdINEw3OExTZ3o2cnIwcVZUT3RFYVNrV2hlVlpicnlUNFltalJpWGtuWHhNU0JOV2lVRjliNC01UWEtZG5yeXo0MVBaMW1CVVc5dXY?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-26-006",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Canadian telecom company Rogers reports possible access to customer data — Channel NewsAsia - UA.NEWS",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQ0lIaEJzZFM2Z1EtaV9sTTkxWFNqNGh0VnE4akFJdm41N3pzbHlPUmRCVzZON04yRXFCdFdLSmpoWVFpYmRxVXQ1UFBTSU4yRDJwUnpFb040RkllWGhUdUJNd3ZSZjRYUU1DTkFxVG",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQ0lIaEJzZFM2Z1EtaV9sTTkxWFNqNGh0VnE4akFJdm41N3pzbHlPUmRCVzZON04yRXFCdFdLSmpoWVFpYmRxVXQ1UFBTSU4yRDJwUnpFb040RkllWGhUdUJNd3ZSZjRYUU1DTkFxVGtnSTdSdEFvQUFCRkNxd0MwV1lUNm8wZEdiVDJlVTZoUHpFbjBRcm9KX3o3RUF5eXJlMl9JT1hCN3MtZXFTWmdYZ2l2NVlhaVNZckdOSTVvMXZBbnd3V2FtWW4tLTdnWFdGRUw1WjFLMk1TQ2Zl?oc=5",
         "type": "rss"
       }
     ]
@@ -315,6 +687,24 @@
       {
         "name": "google_news_telecom",
         "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNLXFaMjdSZXdxZXVQWGwwT2ZDU2RReElwd0RnV3N1UUhrOVhLQ1JGTTBST3M1b0tNc2pSMGs0Umg0SGRNNG5JeDBTX05FSHUxR29za3Qzb0RKQncyamRwZzBtdU5wdzVtT2cwbVBWbFlmRERfby1IekdEMWxvLUlvZ3kzTkJ4NU11bnpUdkNVZ1Q5WHRXQW5VdzB6c0p5RWVSQndTUXFEQ2g0aVhqcVptbEEtNVk3TEFuMWlaTGhwUmcyUjF5bDFDSTUtZGU0Z3RMNVFqSkdENWF3dmo0cWwtRWhTeFFRclczRlExMEtSeHNmRTlrQmcxbdIBlgJBVV95cUxON3ExajNSQnlWRmcwdk1RUzhXWXRNTWh6OHM1V0pnOGxQRmU3RzBiWHJvS0JJNTVGQ3lGaEZZQnN1N1ZYcHRFb3hMMmdNVE5TNmRyempENVBwaFFDWnJVeUhQRWYyM2w3YWNBbzdobGdpN3RwQzJvdzV6WDR6Njd5NHMyS1l2UGZmYjB6YmlRMURhM2o4N01hdnRQRi1XYWJKd1VEMHlYNHZZY0pRbFYxNTdudVZ6WnJBVXJEdDAyZDFtYzZ6a0htREItWHozdmxrd2dnRW5ZcU14eHMxWnJ4WVBVQUtnQ2s5X0RCWDVId1pJWFh6cHpSZi1PQmRVWE44MUE1Mm1OT09qblNodnh3OXJ5WFFyUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "softbank-2026-12-25-009",
+    "date": "2026-12-25",
+    "companies": [
+      "softbank"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "软银集团旗下Softbank Corp.与SpaceX就星链移动V2签署协议。 - Webull",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE96NEJ6QkVKM01IWFE2NnBaOXRfV1NadUpnR0VuVENQZUZ0a0ZvZW1xU1RjQ1NyNUFtV1V3T0FUNkxHeGxoa0E5YjhFTVpEOUJPcmhKZ3doMGQ?oc=5\" target=\"_blank\">软银集团旗下So",
+    "sources": [
+      {
+        "name": "softbank",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96NEJ6QkVKM01IWFE2NnBaOXRfV1NadUpnR0VuVENQZUZ0a0ZvZW1xU1RjQ1NyNUFtV1V3T0FUNkxHeGxoa0E5YjhFTVpEOUJPcmhKZ3doMGQ?oc=5",
         "type": "rss"
       }
     ]
@@ -585,6 +975,26 @@
       {
         "name": "google_news_telecom",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rbkJYLUt6cGNnTnJ2MS1WbmNpQ2htUFk5NjBTSElwc09MZUhJUFBjRm1GcnNlSElJaXpiVHJ2ZERFdWNQNFRIdnJKZUdibWdDQy1iV0lUSHpJWGFlcFlGXzlB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ceragon-2026-12-24-015",
+    "date": "2026-12-24",
+    "companies": [
+      "ceragon"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ceragon Networks (CRNT) Stock Price, News & Analysis $CRNT - MarketBeat",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOSTBYRkZNbDc0WmxlNHU2WUMwWnhmS3VrWGRuWXdFZzA5UXVmQmRFQ2d3bjhSMHBQU2JVV1BkRGJsdTRHSDBOYVBpbUJKY3dFblZzOFZfTlc2dw?oc=5\" target=\"_blank\">Cerag",
+    "sources": [
+      {
+        "name": "ceragon",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOSTBYRkZNbDc0WmxlNHU2WUMwWnhmS3VrWGRuWXdFZzA5UXVmQmRFQ2d3bjhSMHBQU2JVV1BkRGJsdTRHSDBOYVBpbUJKY3dFblZzOFZfTlc2dw?oc=5",
         "type": "rss"
       }
     ]

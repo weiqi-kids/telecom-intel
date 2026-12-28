@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:22:49.805366Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "ericsson-2026-12-28-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "2027 India telecom outlook: COAI, Ericsson, HFCL & others highlight 5G monetisation, AI, post-quantum - ET Telecom",
+      "companies": [
+        "ericsson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUXE1SkdpN1RVbGFOelFfc3F2YUptczBXZFRoblBhNUdudTlrRUJIUzBQR08zamd3b1BVN2VpRmc5Ykw2M1duRFE3eGlMb0RNem96by1tSGc3MUN0NmJLXzZtbVltY1pQc0hFOWdPalJjRkE4WnlQMUlhQmFnSndiWXJxY2lxd2pGR3Fyb1JPQUd6dXZyd3l4VW1xMEw4dG1aajhTejNVbTRUNUJUUElaZE42dzB0Wkt2Y0V6UUlLRFpyWGdVRFRpdFhxREFhZFlLci11MEVXR2t0V2N5cmF3eWt6S1MxTUNFSFF0Z2lnVdIB-wFBVV95cUxQSG1jVk55LW0zUG93ai0wMm01T2RocEJoOFgyQm10V3Z5SFUtcnlNbFN4eXQ1dUhuVG5JenM1WEdZWHdvYWlnbzVQMTVUQnBOcmkyeG9tZmc4cVNfS2pmYWl4RFl1RTB2Q0ZmMEdLdjJYOUUtSFdoUTVqVlNoVnFRaDFQUUN6RTVvS1F3ZGYtSHFUSUhWNTRvcXVaaGNrUjJmNFBkVktjX2NNRWdnUnNLZjhCZEk0eWsyd3N1QnV4R0pOemV1QWx2bTh6N293cTliM3lrU0xmZDUyYm1HT3ZQemZxOUlyal9helh1bWl0LUhaWU1DYXZjUVpXVQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "softbank-2026-12-28-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Nvidia's AI Boom Could Benefit These Telecom Stocks - SOFTBANK GRP UNSP/ADR by Softbank Group Corp (OTC:S - Benzinga",
+      "companies": [
+        "softbank"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHlFWXpPYmt3M2lZeFB6MVhHcjBsUzR5TVlZUG5VamROUDktOVJkVHFVRkhDeXhXZ3NJQU9JS2hrS2ZkeUFUbTN4cG5RSTM4SGk5MTV0UWZRY3BBbFFLX0x2Tm9TOXZlUnpDcnlwdFQ2Q2s5OG9JemNXaEh0cW92Mk5fVGZQb0tjc25ldC1KOHFfN1U?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "equinix-2026-12-28-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Equinix Stock And Other AI Data Center Names Facing Higher Rate Pressure - Yahoo Finance",
+      "companies": [
+        "equinix"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOThTLW1zRTVja2pkaTRoTC1pMW9rTEVOS2JhRnVxNTBzRFhURmVwQWhTNTc3eGdVVTFndlhMV0p2bnI3QWlydm1BZnlkRDdZT3RJVmltcUtfSlJoN1UxV19wMFMwMGdlZXRkVnJfUHlpUlNNOTFvdnE3R0pwN3dILUFRUDdZLUo0Z2FZMkRiYjdTbXlyNk9J?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-28-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Amid opposition on land, tech firms look to build data centers at sea - The Japan Times",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMnRFcDNNRmd0TGZtZU05Mk5uMlgwMHhPbUR2d01UNTQ1S2dMeWVrV0g3N19FMTdXQXRpNDd4N2FoY3dac1RFdU5SNjJCRS1XUUFLdDhjTXZ6SkZnRFVzeGMzSWVoZ2J4X29TMGhiM09WZ1N5SkgwYTJSaXIxR3RkTXdB?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-28-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Nvidia And 3 US AI Data Center Stocks For Investors Watching Infrastructure Spending - Simply Wall St",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWWVtSTRlcW4tUklPYW9xTWwzS0FZd1pZdWttTjRoelVMRUFiQTlZN1hFa3l1djZFcVY4VjFKN2tSaWhfM3hiSFZaOWI4VHp6NDJJNUhTbHBabXROMFA3VGE4bVdjR3BRYUE2NWp5U0p1eXdneWNyOWtpdEM2dkNRTDBoYmtMU2VuZ0szQkRFVzRXUlhkbU5rQklWVHgzaU9obng4UkFEd3pvTDhOUG1XWmpXbEl6NFV4dlgydFJsa3NQOWd0cWtxRQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 14,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 14,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 10,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "softbank",
+        "count": 1
+      },
+      {
+        "id": "equinix",
+        "count": 1
+      },
+      {
+        "id": "ericsson",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 14
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 288,
+    "dup_title": 168,
+    "too_old": 86,
+    "gate1_blocked": 5,
+    "gate2_blocked": 7,
+    "passed": 22,
+    "pass_rate": "18.3%",
+    "gate2_block_rate": "5.8%",
+    "gate2_samples": [
+      "Ciena Corporation Dips 0.44% to $266.18 During Monday Session - 재경일보",
+      "Maryland roots, global reach - Ciena Corporation exemplifies Maryland-India business connection - bu",
+      "InvestingPro’s Fair Value called Ciena’s 43% drop six months early By Investing.com - Investing.com",
+      "Ciena Corporation (CIEN) - Yahoo! Finance Canada",
+      "Deutsche Telekom AG (DEUTSCHETEL.BD) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 14 則事件，焦點為軟銀、Equinix、愛立信相關動態：「2027 India telecom outlook: COAI, Ericsson, HFCL & others...」。主要關注主題為產業通用、法說會，市場情緒中性。",
+    "signals": [
+      {
+        "text": "2027 India telecom outlook: COAI, Ericsson, HFCL & others highlight 5G moneti...（法說會、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Nvidia's AI Boom Could Benefit These Telecom Stocks - SOFTBANK GRP UNSP/ADR b...（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

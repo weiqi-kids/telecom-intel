@@ -1,0 +1,16 @@
+{
+  "total_raw": 288,
+  "dup_title": 168,
+  "no_date": 0,
+  "too_old": 86,
+  "gate1_fail": 5,
+  "gate2_fail": 7,
+  "passed": 22,
+  "gate2_samples": [
+    "Ciena Corporation Dips 0.44% to $266.18 During Monday Session - 재경일보",
+    "Maryland roots, global reach - Ciena Corporation exemplifies Maryland-India business connection - bu",
+    "InvestingPro’s Fair Value called Ciena’s 43% drop six months early By Investing.com - Investing.com",
+    "Ciena Corporation (CIEN) - Yahoo! Finance Canada",
+    "Deutsche Telekom AG (DEUTSCHETEL.BD) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
