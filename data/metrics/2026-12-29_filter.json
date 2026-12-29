@@ -1,0 +1,16 @@
+{
+  "total_raw": 298,
+  "dup_title": 186,
+  "no_date": 0,
+  "too_old": 87,
+  "gate1_fail": 6,
+  "gate2_fail": 6,
+  "passed": 13,
+  "gate2_samples": [
+    "Ciena Corporation Dips 0.44% to $266.18 During Monday Session - 재경일보",
+    "Form 144 CIENA CORPORATION For: 28 December By Investing.com - Investing.com India",
+    "InvestingPro’s Fair Value called Ciena’s 43% drop six months early By Investing.com - Investing.com",
+    "Ciena Corporation (CIEN) - Yahoo! Finance Canada",
+    "Global Listed Infrastructure Fund's SBA Communications Corp(SBAC) Holding History - GuruFocus"
+  ]
+}
