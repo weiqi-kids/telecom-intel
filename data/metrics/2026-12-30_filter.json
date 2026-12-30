@@ -1,0 +1,16 @@
+{
+  "total_raw": 287,
+  "dup_title": 177,
+  "no_date": 0,
+  "too_old": 89,
+  "gate1_fail": 6,
+  "gate2_fail": 5,
+  "passed": 10,
+  "gate2_samples": [
+    "Form 144 CIENA CORPORATION For: 28 December By Investing.com - Investing.com Nigeria",
+    "Ciena Corporation Dips 0.44% to $266.18 During Monday Session - 재경일보",
+    "InvestingPro’s Fair Value called Ciena’s 43% drop six months early By Investing.com - Investing.com",
+    "Global Listed Infrastructure Fund's SBA Communications Corp(SBAC) Holding History - GuruFocus",
+    "Wednesday Roundup: Southern Cross, Ericsson, Telefonica"
+  ]
+}
