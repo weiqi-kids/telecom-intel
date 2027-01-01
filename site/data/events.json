@@ -1,5 +1,60 @@
 [
   {
+    "id": "unknown-2027-01-01-001",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "spectrum_auction",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Telecom news: Beeline Kazakhstan, Starlink Mobile, Benya Towers - TelecomLead",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPaXhvQTlpSUVzcEtmcDZ0eXBMRDlhaEY2T3lOZVEwWDVLZGtvSFZ3czdDdUFjREJCRW1ncC1qREhJa21BVzhMZTFsM1o5NE1NaENzZTQ4c004MVlMRUZMc0daazNoRmtnemJEY1FtUl",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaXhvQTlpSUVzcEtmcDZ0eXBMRDlhaEY2T3lOZVEwWDVLZGtvSFZ3czdDdUFjREJCRW1ncC1qREhJa21BVzhMZTFsM1o5NE1NaENzZTQ4c004MVlMRUZMc0daazNoRmtnemJEY1FtUlFSd3hrUjE5Y0xmNS1RRU4yNjJzd3hWalVpalRBOFB4Mko0UFptMkVSQi15WnHSAaQBQVVfeXFMUHRaa3R6Qmd6QW81TzBlTnNSQVo3dy1YcWVQRjRjZG04UVdKbDZZckZoZ2xEejVsTjFMWTdYTHlZZjJ5bU1wS2Y3YVdndGlCNHB3WU1UcXc4Z1FWMG5YRy1xN0xQZmViQkt2QkVhaVZ5S3AtNWNvcVBjbzlvaHItQWJSRjFzQk95SC1wNzVpaEdVQUVxYWFNTnZkMlB0UlJnbTMzczM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-002",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SK Telecom CEO vows to accelerate AI shift in telecom business - The Korea Herald",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ncGV5cnlrcEkzLTJRbVlybDYzQ0pyVVV2YXRYR1RlWGNHaV9GMkxYSHU2cE96YkNFWmlxZnhVOUhsSkYyVWRSWkRRYzJXZW1RSkFFdmYzSQ?oc=5\" target=\"_blank\">SK Teleco",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ncGV5cnlrcEkzLTJRbVlybDYzQ0pyVVV2YXRYR1RlWGNHaV9GMkxYSHU2cE96YkNFWmlxZnhVOUhsSkYyVWRSWkRRYzJXZW1RSkFFdmYzSQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-003",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Telecom sector sees major reforms, tech breakthroughs in 2026 - The Financial Express",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQSE5BclgtenU0a2RsZ0w0dXBtUDNOSi1INk5SZ0YzY192Zi1kdVo4WUJHZjJUeVQxWk9XZ1lwaURBU1VHXzlRdElOdkNxQjhocXBOZ2JRbWZGMVR6eU9YendFcEwxa0VZMlJKOFN1aV",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSE5BclgtenU0a2RsZ0w0dXBtUDNOSi1INk5SZ0YzY192Zi1kdVo4WUJHZjJUeVQxWk9XZ1lwaURBU1VHXzlRdElOdkNxQjhocXBOZ2JRbWZGMVR6eU9YendFcEwxa0VZMlJKOFN1aVh6ZFJQQ2pmYnpCMWpqazhTTGdzanB5OERweUdlYWZvOW1UQnV4UmZnLU4taFllTm9tdXpR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "ciena-2026-12-31-001",
     "date": "2026-12-31",
     "companies": [
@@ -107,6 +162,24 @@
       {
         "name": "google_news_telecom",
         "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWGxvLS1aU3VMcDVYeGdKdDlsbVBYaWxTdTZjd1g4SW9MUnVnbEQ3VHA4cWF0MmN1dEVDR0hxcVA4eUJ4Nk5VeTA2Ti11c0xDUUZrY3lzLTZzY24waGZBUy1ibERSVGUyMlRGcnc1dFVMVWdoOWNVZTgwZ3JieUk0U2FhMjVaODlJcnYzeXN1SDI0YVdldEJ6Y0ZyczdFcVZUNGdOMGtmUFA5YmhSS25tcDdTNDU4eTZiRFROd3MtcG9MaXJSUmhSeEFRNmN2NTA4YldaaldyWjFtLUFyM25tVw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-007",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "ATCON Projects Brighter Future For Telecom Industry Despite Years Of Lingering Challenges - Independent Newspaper Nigeria",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQNVlwQmI3RG5teGVEenJVdktDU2w1UEpOTDFpMHM1T0ZQQ213dHo0RVlWM1pNUVhFNTZjVlIyYkd6U1M1UG1JSUxiM2pnb3hVVUdzS3RPdTBSblR6X1hwWkNyenp4VUVOTFl3dE5rcF",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNVlwQmI3RG5teGVEenJVdktDU2w1UEpOTDFpMHM1T0ZQQ213dHo0RVlWM1pNUVhFNTZjVlIyYkd6U1M1UG1JSUxiM2pnb3hVVUdzS3RPdTBSblR6X1hwWkNyenp4VUVOTFl3dE5rcFRteEZ4V3phNmV1MGZ0bXE4d3paVzdldGlGdWc3ZWIyZVdMNWtiLUY5V3AwemFURjNnUkdveS0tVUk2b0pBTjNHMG1ETQ?oc=5",
         "type": "rss"
       }
     ]
@@ -255,6 +328,24 @@
       {
         "name": "telecom_ramblings",
         "url": "https://www.telecomramblings.com/2026/12/wednesday-bytes-123net-all-west-fiber-new-era/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-009",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "FlexMobile enters Nigerian telecom market with youth-focused services - Tech In Africa",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQVlBBVDRPODJlVVUxaTZtSFN4NUJwWGR3N0V2TmxtckJ3eVRSaUUweXdGNTBzVm9hanR3M1NsZHpKb0lrTWRRR0tXMURqa2t5aTBOMnhxaVdNbnpIV0lUYVV3eklTNGRuM2hqN05LNE",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVlBBVDRPODJlVVUxaTZtSFN4NUJwWGR3N0V2TmxtckJ3eVRSaUUweXdGNTBzVm9hanR3M1NsZHpKb0lrTWRRR0tXMURqa2t5aTBOMnhxaVdNbnpIV0lUYVV3eklTNGRuM2hqN05LNEVvOG9mR09FY0d1UktPR1lIak5oWlVfakxEQzF4VlZsczItV0JXd0hhVmVtMzZ4SWdN?oc=5",
         "type": "rss"
       }
     ]
@@ -1368,6 +1459,26 @@
       {
         "name": "ciena",
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQVdnRmltLVRzNFJGWGhXOVFnM3R1Wks0N3doTmRlNGYwNmoyQldZMmNTcHRFbGFsR1Q3WW1kWlowM3RtYVFmMVpfd2FLd1BlVGhENFBrLWl5Z0k0dlE1MmkzRTR5b3VDeE1TeVotZDhvcFIyQ0lJVmNDNHNqVUZYU2p1NmtxQTgtWWxMaU15UEVLSW5Zb1FjdjYzckF3YWVpOGlwZVFQQVNpRjg3Q3RCbjB6NVFjeTZNQmNwT2FzWXJsTDJZZWNZTUE4Q3R0ak00MGZHaEctZDRBUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-25-011",
+    "date": "2026-12-25",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Ciena (CIEN) is an Incredible Growth Stock: 3 Reasons Why - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOeE9sWnB6WGNrOU90MWtrVlhaRzV6VFE2T3N3ZEhZTjZKM29kTGpCZFpRVEJSWDlhMTc5WlY1alF3TGJEcDB1cFpTU2pmejhWcy1VQUk1cEVWdkM1U0ItY245OGwxN1lQR1hSSlVxdG",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeE9sWnB6WGNrOU90MWtrVlhaRzV6VFE2T3N3ZEhZTjZKM29kTGpCZFpRVEJSWDlhMTc5WlY1alF3TGJEcDB1cFpTU2pmejhWcy1VQUk1cEVWdkM1U0ItY245OGwxN1lQR1hSSlVxdGVNRlp6WDg0cnA4d3hfVFp3TE9mX1JsRmpDSHZmdEFlbFhrNzE0bWl0X0tRZnVBX19f?oc=5",
         "type": "rss"
       }
     ]

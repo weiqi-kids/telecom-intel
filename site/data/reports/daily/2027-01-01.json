@@ -1,0 +1,144 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:16:28.174743Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2027-01-01-003",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Telecom sector sees major reforms, tech breakthroughs in 2026 - The Financial Express",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSE5BclgtenU0a2RsZ0w0dXBtUDNOSi1INk5SZ0YzY192Zi1kdVo4WUJHZjJUeVQxWk9XZ1lwaURBU1VHXzlRdElOdkNxQjhocXBOZ2JRbWZGMVR6eU9YendFcEwxa0VZMlJKOFN1aVh6ZFJQQ2pmYnpCMWpqazhTTGdzanB5OERweUdlYWZvOW1UQnV4UmZnLU4taFllTm9tdXpR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2027-01-01-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Telecom news: Beeline Kazakhstan, Starlink Mobile, Benya Towers - TelecomLead",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "spectrum_auction",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaXhvQTlpSUVzcEtmcDZ0eXBMRDlhaEY2T3lOZVEwWDVLZGtvSFZ3czdDdUFjREJCRW1ncC1qREhJa21BVzhMZTFsM1o5NE1NaENzZTQ4c004MVlMRUZMc0daazNoRmtnemJEY1FtUlFSd3hrUjE5Y0xmNS1RRU4yNjJzd3hWalVpalRBOFB4Mko0UFptMkVSQi15WnHSAaQBQVVfeXFMUHRaa3R6Qmd6QW81TzBlTnNSQVo3dy1YcWVQRjRjZG04UVdKbDZZckZoZ2xEejVsTjFMWTdYTHlZZjJ5bU1wS2Y3YVdndGlCNHB3WU1UcXc4Z1FWMG5YRy1xN0xQZmViQkt2QkVhaVZ5S3AtNWNvcVBjbzlvaHItQWJSRjFzQk95SC1wNzVpaEdVQUVxYWFNTnZkMlB0UlJnbTMzczM?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2027-01-01-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "SK Telecom CEO vows to accelerate AI shift in telecom business - The Korea Herald",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ncGV5cnlrcEkzLTJRbVlybDYzQ0pyVVV2YXRYR1RlWGNHaV9GMkxYSHU2cE96YkNFWmlxZnhVOUhsSkYyVWRSWkRRYzJXZW1RSkFFdmYzSQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "spectrum_auction": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.33,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      },
+      {
+        "id": "spectrum_auction",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 262,
+    "dup_title": 164,
+    "too_old": 84,
+    "gate1_blocked": 3,
+    "gate2_blocked": 5,
+    "passed": 6,
+    "pass_rate": "6.1%",
+    "gate2_block_rate": "5.1%",
+    "gate2_samples": [
+      "Ciena slips as investors continue to weigh margin pressure and a recent inventory charge - Quiver Qu",
+      "Form 144 CIENA CORPORATION For: 28 December By Investing.com - Investing.com Nigeria",
+      "Ciena Corporation Dips 0.44% to $266.18 During Monday Session - 재경일보",
+      "Ciena Corporation News — BOATS:CIEN - TradingView",
+      "Deutsche Telekom AG (DTEN.MX) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為產業通用、頻譜拍賣相關動態：「Telecom sector sees major reforms, tech breakthroughs in ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Telecom sector sees major reforms, tech breakthroughs in 2026 - The Financial...（產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Telecom news: Beeline Kazakhstan, Starlink Mobile, Benya Towers - TelecomLead（頻譜拍賣、產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
