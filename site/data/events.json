@@ -1,5 +1,64 @@
 [
   {
+    "id": "american_tower-2027-01-02-001",
+    "date": "2027-01-02",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower (AMT) Is Getting Fresh Attention, What Is Behind It? - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOZHVXaXhNRDFERTlSX1dyR2ZuT1JMZ2xRazlnUW5YRWFZX2FvQmV1Rl9jNWJnSEthNXRwYk1NQ2NoeGZ1YU1PT2JPelZIYTJqME5CRWlUemh2MHFSZGxUeWFXQ2JNU1FqZWdfc0k3Ml",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZHVXaXhNRDFERTlSX1dyR2ZuT1JMZ2xRazlnUW5YRWFZX2FvQmV1Rl9jNWJnSEthNXRwYk1NQ2NoeGZ1YU1PT2JPelZIYTJqME5CRWlUemh2MHFSZGxUeWFXQ2JNU1FqZWdfc0k3MllBVlhZYzJWdXVMSVRJZ0h1Rm1EQ3lPMkFtY201VXo5ZjdVOHVaUUJKVEppdFR0eHNmNTFpRmlzYkx6WHlrTGpHRlMzZE5LcHFOMkpreDFrRFV3ODlSSDJER01sTmtVUdIB0wFBVV95cUxQX2EydmNacmczNDBfUF9HRW5fd3FjY0huZTUxM05VSDlqLTRTT3JtcVhzZ2gwdmhDMjViaEJOM1RDWEpCa3dyMXBDQW9LQlJBZ2d5Q3hFVE9kNUppTmwzOWJ1QVJOZVlEc0R3VjNQTDhKZmFhcGl0QmdMMHBwR0dtZ1RYdE1haGRPWUNBUUlNaE1xa1FYYmpSQjh1VGd6Y2tuSFdhUXZHTG14bmxFbVJoaUlqM0lER1pfb2VJRnQ2M3hBMU9GT0o2UHY2VllOT0M1RWs4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "equinix-2027-01-02-002",
+    "date": "2027-01-02",
+    "companies": [
+      "equinix"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Equinix (EQIX) Stock Could Be 37% Undervalued As Debt Funding Looms - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNmhDbGVSbTNaMVFaaWoyNTF4aWJuVTlQZm5RS3BFb2RENF9GVmtVX2s0TkwxM2RVTHZsVzRTZDYyWU00Nk43dUV3WUpwM1FwTlJfQ1lnRXViZUowWHVQTkxCRzRWLTVoeUhYVmp1RE",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNmhDbGVSbTNaMVFaaWoyNTF4aWJuVTlQZm5RS3BFb2RENF9GVmtVX2s0TkwxM2RVTHZsVzRTZDYyWU00Nk43dUV3WUpwM1FwTlJfQ1lnRXViZUowWHVQTkxCRzRWLTVoeUhYVmp1REM0NmpOc0djSElkaHk4ai0yOWxabmxHSGpVZmo1UEZzdXNTM3ZBSTRCM2dPQW1PeFJpSFBGTEJ4MUM5bkhBb2ppVU5LOC1WWFltTjJTbmlQMl9pTEFwOEVkaNIBzgFBVV95cUxQRU1WQ2RBaWVJa244SFlXZHYwcWd2N3ZMaTlPdkRmUXp5aTAyN193Z2U4VWx0OC1DMnVLVTMxdEVaWXhtLVBRbHJLcjRvU2xvNEhJZkNVVW5pWEs4T1lhOUJCR0NtRmM0amU5bFhNNkE5YUtTb1ZEUHMzdS11eTNjRm5Gam1GT3NFSldLODRDaWxSdnJXejVUSVZXWm44emJaeElfdDAwb2JycGk5eWV2WFRnQ2wzMmNPbUU1WWJCNkgzZzBmbndjVGJHT1A5UQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-003",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Budget 2027: What Telecom Companies Want On 5G, Satellite Internet And Levies - NDTV Profit",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQV2loU0p3RTNHR2FXdXktUjZiSE9BZWhrSTZkOUNGdVpRSTNpaW02YkxwYndyWjVNdjdsUnQwT3d6V1RwTHpPYWR5SUtXNDVxaFNGWXRYd180c0kwSWU1S2lXWmhYWDFKTE5UbGdYZD",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV2loU0p3RTNHR2FXdXktUjZiSE9BZWhrSTZkOUNGdVpRSTNpaW02YkxwYndyWjVNdjdsUnQwT3d6V1RwTHpPYWR5SUtXNDVxaFNGWXRYd180c0kwSWU1S2lXWmhYWDFKTE5UbGdYZDk1MEM3dDJvTVZpelg2Zkt4dVgtTmd4UkdsZTN5MDJGVE9pRzFfdEpvSFdVUjdFVmJBVTlWNWt4QUZQRzE2WUdyMzM5LS1leFNUTHQxVdIBxAFBVV95cUxNWHZyMUtzMlpSTTAyNkNkY0Z5WHJLMl9XM00wSF82WTk0OVBLYXFXbDZXcC1tWlBTUVlpbU9Kdy1FeTZmb1BWY2dmWXlITVUwOF9WcDhHZm1LaGt3UkV5RDhtNUJ0MWplQUtJTklCT2J5Z0xKT2tJLUJuLTlUQmMxOUFQTHJHWVFxdlVfd1pYa2ZRTFlVel9fQmstM2R4YlBoRF9zbkJlQ0tUZXpRSFBGTVVJOFlGTmhUU0hHUUc4UkNjM1Yz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2027-01-01-001",
     "date": "2027-01-01",
     "companies": [],
@@ -50,6 +109,42 @@
       {
         "name": "google_news_telecom",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSE5BclgtenU0a2RsZ0w0dXBtUDNOSi1INk5SZ0YzY192Zi1kdVo4WUJHZjJUeVQxWk9XZ1lwaURBU1VHXzlRdElOdkNxQjhocXBOZ2JRbWZGMVR6eU9YendFcEwxa0VZMlJKOFN1aVh6ZFJQQ2pmYnpCMWpqazhTTGdzanB5OERweUdlYWZvOW1UQnV4UmZnLU4taFllTm9tdXpR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-004",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Dallas still hasn't decided how to deal with data centers amid zoning reform - Dallas News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPdG15T21tcTRnbG11b1dvZW9rbmE4MHdrbDF2UWJvN1hBbFhiYllPbGRNb2d3S0NIUVdwUDVHamZHaTl6M09EdjFzYmk5WXdaTXIyNGkyeEdKSldqdVpsd2p0V2JleEU5dzVpLWloVV",
+    "sources": [
+      {
+        "name": "equinix",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdG15T21tcTRnbG11b1dvZW9rbmE4MHdrbDF2UWJvN1hBbFhiYllPbGRNb2d3S0NIUVdwUDVHamZHaTl6M09EdjFzYmk5WXdaTXIyNGkyeEdKSldqdVpsd2p0V2JleEU5dzVpLWloVVM1QWZPemF6U2paQmhsVmRPZVpHRzJkYjNFMkVjQXZyLVN6REt0QmlzUUxpUlVHcHRHc1BRRDI0dVVuVDhUbjV3UlFTNENFWjg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-005",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "India’s Telecom Network Expands Rapidly as 5G Reaches 99.9% of Districts - boldnewsonline.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxObnpmMXppRDRFeW12U3Bvdk0xb2wtQ2tvcHRyTU05V0E2ZUFVdUxaWEN3VG4xM20yZnRjQWlpVnpNNTVZRUJ6ZmFuY2lWcDhHWXNTYWcxa2hsT1RhbmR0TTZQZXFxaXViczgxRUhNaH",
+    "sources": [
+      {
+        "name": "google_news_5g",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObnpmMXppRDRFeW12U3Bvdk0xb2wtQ2tvcHRyTU05V0E2ZUFVdUxaWEN3VG4xM20yZnRjQWlpVnpNNTVZRUJ6ZmFuY2lWcDhHWXNTYWcxa2hsT1RhbmR0TTZQZXFxaXViczgxRUhNaHduMnkwNFBDdkNTbElfVkQxS2l6RFJtODYxTHBCWk13YkpyeXBCZmdicURSam1kWUE?oc=5",
         "type": "rss"
       }
     ]
@@ -180,6 +275,63 @@
       {
         "name": "google_news_telecom",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNVlwQmI3RG5teGVEenJVdktDU2w1UEpOTDFpMHM1T0ZQQ213dHo0RVlWM1pNUVhFNTZjVlIyYkd6U1M1UG1JSUxiM2pnb3hVVUdzS3RPdTBSblR6X1hwWkNyenp4VUVOTFl3dE5rcFRteEZ4V3phNmV1MGZ0bXE4d3paVzdldGlGdWc3ZWIyZVdMNWtiLUY5V3AwemFURjNnUkdveS0tVUk2b0pBTjNHMG1ETQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-31-008",
+    "date": "2026-12-31",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Convert USD to AMT — US dollar to American Tower Corp Tokenized Stock Converter - CoinCodex",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1pQlNRSjlDUk9IT1Bid2V6blBMVkVYTVFsVXBMbjlfdnJTM0VSQnB5ZXVSaGNkaERZOXI4aFRMTVVJcXhSVnpNUlpadURvVDJDekd5SGhHS1JfSWtaQ0hlZW1xdklMdmgyTUctdS1GYT",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pQlNRSjlDUk9IT1Bid2V6blBMVkVYTVFsVXBMbjlfdnJTM0VSQnB5ZXVSaGNkaERZOXI4aFRMTVVJcXhSVnpNUlpadURvVDJDekd5SGhHS1JfSWtaQ0hlZW1xdklMdmgyTUctdS1GYTdvQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-009",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "tower_consolidation",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "3 Cell Tower Dividend Stocks to Buy in January Including One That Has More Than Tripled Its Payout Since 2019 - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWjhlc0VZLW1jX3dkc1VfZTJpdU10NjNLbzRZanh0bDNhN3BKMmlDQWJ6R2lEcTdyOHVfY05YNllSREF5aWpWYllyM2k0OFpoNFZLa2NORVVBV29fcWlKdDliTVo4c3V4N25Yc2h1Q1",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWjhlc0VZLW1jX3dkc1VfZTJpdU10NjNLbzRZanh0bDNhN3BKMmlDQWJ6R2lEcTdyOHVfY05YNllSREF5aWpWYllyM2k0OFpoNFZLa2NORVVBV29fcWlKdDliTVo4c3V4N25Yc2h1Q1N0WGNvamloRHl2OW5vbTZYeFdUdzJweTRpcjVyX09lSjFPbjNxUHNJaGpGaUMzenF3TDB3c1REamxXdDh6N0RUbXl1ZXVwbFFFSVRmSzhtYWJNcGM3blc1QURUeFhVUGJZUllXdGlReUZPR2pzLVZoOWJrUkJrQWZV?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-010",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "NVIDIA Faces Growing Financial Pressure Amid Mounting AI Market Challenges - Telecom Review Asia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTVdDNlQyUUlDRWl2aml2MzhJc2dweV94b2tCb1lwblotWFJnVk9PU1REVm9OYnFuelp4X1ZvMFIwMGZtRy1rTlQ3dXVuV0FXLVkxdGJXN3o5WkNBdUloMWc0cTZENF9xYUVuZkpqU2",
+    "sources": [
+      {
+        "name": "google_news_telecom",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTVdDNlQyUUlDRWl2aml2MzhJc2dweV94b2tCb1lwblotWFJnVk9PU1REVm9OYnFuelp4X1ZvMFIwMGZtRy1rTlQ3dXVuV0FXLVkxdGJXN3o5WkNBdUloMWc0cTZENF9xYUVuZkpqU2wxQ0NjTVcybTFLaDFHcGZGbl80eUFiYlo1cFFaQnZzYUNNU3pybmJTdWpsNjZCeTJqR0NPTWgzVnh1SW5rMkl4N0lZSXBTdDNYWXQ0eHdDS0RRdmxrVGlvUTBLUG83MjBIUHVfMg?oc=5",
         "type": "rss"
       }
     ]
@@ -346,6 +498,85 @@
       {
         "name": "google_news_telecom",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVlBBVDRPODJlVVUxaTZtSFN4NUJwWGR3N0V2TmxtckJ3eVRSaUUweXdGNTBzVm9hanR3M1NsZHpKb0lrTWRRR0tXMURqa2t5aTBOMnhxaVdNbnpIV0lUYVV3eklTNGRuM2hqN05LNEVvOG9mR09FY0d1UktPR1lIak5oWlVfakxEQzF4VlZsczItV0JXd0hhVmVtMzZ4SWdN?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ciena-2026-12-30-010",
+    "date": "2026-12-30",
+    "companies": [
+      "ciena"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Possible Bearish Signals With Ciena Insiders Disposing Stock - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPaVBfVW5ULW5iUU5QODhsblpXSlBuY3FZMVRQTWh4TXVCbHRjOWhaUWpiUy1Qb3NxQ0Y4MGxqOTQzRGRTQm1udjgyR29IZnVVT0tWMTZfTUpqMXpUdWhJZVI3Q05nQlpWZWt1T1B3OW",
+    "sources": [
+      {
+        "name": "ciena",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaVBfVW5ULW5iUU5QODhsblpXSlBuY3FZMVRQTWh4TXVCbHRjOWhaUWpiUy1Qb3NxQ0Y4MGxqOTQzRGRTQm1udjgyR29IZnVVT0tWMTZfTUpqMXpUdWhJZVI3Q05nQlpWZWt1T1B3OWtVZ05QeE5CdXh3UlRvbWJvNGwybVNMeWpDWTFEV0NQbTRvcS1RazFlSEpULXU1TlpOY25hS0tXNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "softbank-2026-12-30-011",
+    "date": "2026-12-30",
+    "companies": [
+      "softbank"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "SoftBank Launches SB Neo to Enter U.S. 'Neocloud' Market, Deepens OpenAI Ties to Challenge AWS - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5JZ0hfTDgwR0hnT0VMWF9uTHVHVnB4b3ZfQS1tM0RQdWF6WnlZVGR6VGRQTWZUcUVMcW9CUFlFN2trRzBEZjE2eHQ2TTJCWjIxc25VZEdyMUViWmtvMVJPZ0lBSVVhYWxqQnAwMENtQn",
+    "sources": [
+      {
+        "name": "softbank",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JZ0hfTDgwR0hnT0VMWF9uTHVHVnB4b3ZfQS1tM0RQdWF6WnlZVGR6VGRQTWZUcUVMcW9CUFlFN2trRzBEZjE2eHQ2TTJCWjIxc25VZEdyMUViWmtvMVJPZ0lBSVVhYWxqQnAwMENtQno3SDFZZXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "american_tower-2026-12-30-012",
+    "date": "2026-12-30",
+    "companies": [
+      "american_tower"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Tower Corporation (TAH) Earnings and Revenue – EURONEXT:2AMT - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9qTlJwYlkyNFV4R1QtTktCTHl2ZzZTMzd6bzFGSXpfUS1KYnBrcy1FSzdzeXJSbEgxbC01c3ZNaWR3aElTd05kWW9uMW55cUlqRE4yUkxmVnVzaGZmTDNzR1RlSmE2TTVoaHBQb29Mcl",
+    "sources": [
+      {
+        "name": "american_tower",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qTlJwYlkyNFV4R1QtTktCTHl2ZzZTMzd6bzFGSXpfUS1KYnBrcy1FSzdzeXJSbEgxbC01c3ZNaWR3aElTd05kWW9uMW55cUlqRE4yUkxmVnVzaGZmTDNzR1RlSmE2TTVoaHBQb29MclgzZzU5eEVpelZB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sba_comm-2026-12-30-013",
+    "date": "2026-12-30",
+    "companies": [
+      "sba_comm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SBA Communications Corp. Class A Stock | Price | Dividend | News (A2DKP8, US78410G1040) - extraETF",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PUzRjZklQZzB3VVhIWjdyUllVNjZ4WkcyTnFxUklUbUlzQUU4NS1YS0t6dmVpZnlhTDV4V2V5ZWpES0ZzbzF3Q29KR2tzMHhWaElhM2xvN0liNTBjRk1v?oc=5\" target=\"_blank\"",
+    "sources": [
+      {
+        "name": "sba_comm",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PUzRjZklQZzB3VVhIWjdyUllVNjZ4WkcyTnFxUklUbUlzQUU4NS1YS0t6dmVpZnlhTDV4V2V5ZWpES0ZzbzF3Q29KR2tzMHhWaElhM2xvN0liNTBjRk1v?oc=5",
         "type": "rss"
       }
     ]

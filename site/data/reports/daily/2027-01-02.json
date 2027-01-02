@@ -1,0 +1,157 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T15:00:03.919716Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2027-01-02-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Budget 2027: What Telecom Companies Want On 5G, Satellite Internet And Levies - NDTV Profit",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV2loU0p3RTNHR2FXdXktUjZiSE9BZWhrSTZkOUNGdVpRSTNpaW02YkxwYndyWjVNdjdsUnQwT3d6V1RwTHpPYWR5SUtXNDVxaFNGWXRYd180c0kwSWU1S2lXWmhYWDFKTE5UbGdYZDk1MEM3dDJvTVZpelg2Zkt4dVgtTmd4UkdsZTN5MDJGVE9pRzFfdEpvSFdVUjdFVmJBVTlWNWt4QUZQRzE2WUdyMzM5LS1leFNUTHQxVdIBxAFBVV95cUxNWHZyMUtzMlpSTTAyNkNkY0Z5WHJLMl9XM00wSF82WTk0OVBLYXFXbDZXcC1tWlBTUVlpbU9Kdy1FeTZmb1BWY2dmWXlITVUwOF9WcDhHZm1LaGt3UkV5RDhtNUJ0MWplQUtJTklCT2J5Z0xKT2tJLUJuLTlUQmMxOUFQTHJHWVFxdlVfd1pYa2ZRTFlVel9fQmstM2R4YlBoRF9zbkJlQ0tUZXpRSFBGTVVJOFlGTmhUU0hHUUc4UkNjM1Yz?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "american_tower-2027-01-02-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "American Tower (AMT) Is Getting Fresh Attention, What Is Behind It? - Simply Wall St",
+      "companies": [
+        "american_tower"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZHVXaXhNRDFERTlSX1dyR2ZuT1JMZ2xRazlnUW5YRWFZX2FvQmV1Rl9jNWJnSEthNXRwYk1NQ2NoeGZ1YU1PT2JPelZIYTJqME5CRWlUemh2MHFSZGxUeWFXQ2JNU1FqZWdfc0k3MllBVlhZYzJWdXVMSVRJZ0h1Rm1EQ3lPMkFtY201VXo5ZjdVOHVaUUJKVEppdFR0eHNmNTFpRmlzYkx6WHlrTGpHRlMzZE5LcHFOMkpreDFrRFV3ODlSSDJER01sTmtVUdIB0wFBVV95cUxQX2EydmNacmczNDBfUF9HRW5fd3FjY0huZTUxM05VSDlqLTRTT3JtcVhzZ2gwdmhDMjViaEJOM1RDWEpCa3dyMXBDQW9LQlJBZ2d5Q3hFVE9kNUppTmwzOWJ1QVJOZVlEc0R3VjNQTDhKZmFhcGl0QmdMMHBwR0dtZ1RYdE1haGRPWUNBUUlNaE1xa1FYYmpSQjh1VGd6Y2tuSFdhUXZHTG14bmxFbVJoaUlqM0lER1pfb2VJRnQ2M3hBMU9GT0o2UHY2VllOT0M1RWs4?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "equinix-2027-01-02-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Equinix (EQIX) Stock Could Be 37% Undervalued As Debt Funding Looms - Simply Wall St",
+      "companies": [
+        "equinix"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNmhDbGVSbTNaMVFaaWoyNTF4aWJuVTlQZm5RS3BFb2RENF9GVmtVX2s0TkwxM2RVTHZsVzRTZDYyWU00Nk43dUV3WUpwM1FwTlJfQ1lnRXViZUowWHVQTkxCRzRWLTVoeUhYVmp1REM0NmpOc0djSElkaHk4ai0yOWxabmxHSGpVZmo1UEZzdXNTM3ZBSTRCM2dPQW1PeFJpSFBGTEJ4MUM5bkhBb2ppVU5LOC1WWFltTjJTbmlQMl9pTEFwOEVkaNIBzgFBVV95cUxQRU1WQ2RBaWVJa244SFlXZHYwcWd2N3ZMaTlPdkRmUXp5aTAyN193Z2U4VWx0OC1DMnVLVTMxdEVaWXhtLVBRbHJLcjRvU2xvNEhJZkNVVW5pWEs4T1lhOUJCR0NtRmM0amU5bFhNNkE5YUtTb1ZEUHMzdS11eTNjRm5Gam1GT3NFSldLODRDaWxSdnJXejVUSVZXWm44emJaeElfdDAwb2JycGk5eWV2WFRnQ2wzMmNPbUU1WWJCNkgzZzBmbndjVGJHT1A5UQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "american_tower",
+        "count": 1
+      },
+      {
+        "id": "equinix",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 308,
+    "dup_title": 194,
+    "too_old": 93,
+    "gate1_blocked": 3,
+    "gate2_blocked": 6,
+    "passed": 12,
+    "pass_rate": "10.5%",
+    "gate2_block_rate": "5.3%",
+    "gate2_samples": [
+      "Nokia Corporation (NOK) options chain - Yahoo Finance UK",
+      "Nokia Slips 0% After Hours - Timothy Sykes",
+      "Ciena Corporation (CIEN) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+      "Form 144 CIENA CORPORATION For: 28 December By Investing.com - Investing.com Nigeria",
+      "Ciena Corporation News — BOATS:CIEN - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為AMT、Equinix相關動態：「Budget 2027: What Telecom Companies Want On 5G, Satellite...」。主要關注主題為產業通用、法說會，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Budget 2027: What Telecom Companies Want On 5G, Satellite Internet And Levies...（法說會、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "American Tower (AMT) Is Getting Fresh Attention, What Is Behind It? - Simply ...（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

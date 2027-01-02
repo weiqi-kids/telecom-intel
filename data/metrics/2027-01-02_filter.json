@@ -1,0 +1,16 @@
+{
+  "total_raw": 308,
+  "dup_title": 194,
+  "no_date": 0,
+  "too_old": 93,
+  "gate1_fail": 3,
+  "gate2_fail": 6,
+  "passed": 12,
+  "gate2_samples": [
+    "Nokia Corporation (NOK) options chain - Yahoo Finance UK",
+    "Nokia Slips 0% After Hours - Timothy Sykes",
+    "Ciena Corporation (CIEN) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+    "Form 144 CIENA CORPORATION For: 28 December By Investing.com - Investing.com Nigeria",
+    "Ciena Corporation News — BOATS:CIEN - TradingView"
+  ]
+}
